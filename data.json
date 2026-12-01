@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:43:02.675Z",
+  "generatedAt": "2026-12-01T09:43:11.463Z",
   "managers": [
     {
       "name": "Ben",
@@ -11056,24 +11056,24 @@
           "position": "WR",
           "name": "Makai Lemon",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 2
         },
         {
           "round": 10,
           "position": "QB",
           "name": "Jaxson Dart",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 3
         },
         {
           "round": 11,
           "position": "QB",
           "name": "Matthew Stafford",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 12
         },
         {
           "round": 12,
@@ -11088,8 +11088,8 @@
           "position": "RB",
           "name": "Isiah Pacheco",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 4
         },
         {
           "round": 14,
@@ -11104,11 +11104,165 @@
           "position": "DEF",
           "name": "Philadelphia Eagles",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 3
         }
       ],
-      "final": [],
+      "final": [
+        {
+          "position": "QB",
+          "name": "Geno Smith",
+          "tag": "waiver",
+          "tagWeek": 12,
+          "points": 13.52,
+          "projectedPoints": 98.95,
+          "isStarter": true
+        },
+        {
+          "position": "QB",
+          "name": "Brock Purdy",
+          "tag": "waiver",
+          "tagWeek": 2,
+          "points": 179.58,
+          "projectedPoints": 296.54,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Ashton Jeanty",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 191.4,
+          "projectedPoints": 243.22,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Chuba Hubbard",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 250.8,
+          "projectedPoints": 274.44,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Jahmyr Gibbs",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 329.4,
+          "projectedPoints": 437.16,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Chase Brown",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 142.3,
+          "projectedPoints": 250.8,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Emeka Egbuka",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 102.2,
+          "projectedPoints": 156.75,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Omar Cooper",
+          "tag": "waiver",
+          "tagWeek": 6,
+          "points": 36.3,
+          "projectedPoints": 92.57,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Davante Adams",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 102,
+          "projectedPoints": 159.9,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Deebo Samuel",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 110.9,
+          "projectedPoints": 136.5,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Jakobi Meyers",
+          "tag": "waiver",
+          "tagWeek": 12,
+          "points": 12,
+          "projectedPoints": 68.09,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Christian Watson",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 200.1,
+          "projectedPoints": 277.44,
+          "isStarter": true
+        },
+        {
+          "position": "TE",
+          "name": "Sam LaPorta",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 119.3,
+          "projectedPoints": 212.11,
+          "isStarter": true
+        },
+        {
+          "position": "TE",
+          "name": "Juwan Johnson",
+          "tag": "waiver",
+          "tagWeek": 1,
+          "points": 83.7,
+          "projectedPoints": 156.29,
+          "isStarter": true
+        },
+        {
+          "position": "DEF",
+          "name": "Jacksonville Jaguars",
+          "tag": "waiver",
+          "tagWeek": 8,
+          "points": 42,
+          "projectedPoints": 81.45,
+          "isStarter": true
+        },
+        {
+          "position": "DEF",
+          "name": "Kansas City Chiefs",
+          "tag": "waiver",
+          "tagWeek": 10,
+          "points": 37,
+          "projectedPoints": 73.17,
+          "isStarter": true
+        },
+        {
+          "position": "K",
+          "name": "Jake Bates",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 101,
+          "projectedPoints": 140.87,
+          "isStarter": true
+        }
+      ],
       "hasBenchSplit": false,
       "seasonGrade": {
         "score": 0,
@@ -11169,16 +11323,16 @@
           "position": "RB",
           "name": "Josh Jacobs",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "traded",
+          "exitWeek": 6
         },
         {
           "round": 6,
           "position": "QB",
           "name": "Jalen Hurts",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 6
         },
         {
           "round": 7,
@@ -11225,35 +11379,171 @@
           "position": "RB",
           "name": "MarShawn Lloyd",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 4
         },
         {
           "round": 13,
           "position": "K",
           "name": "Ka'imi Fairbairn",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 7
         },
         {
           "round": 14,
           "position": "DEF",
           "name": "Jacksonville Jaguars",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 6
         },
         {
           "round": 15,
           "position": "RB",
           "name": "Adam Randall",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 1
         }
       ],
-      "final": [],
+      "final": [
+        {
+          "position": "QB",
+          "name": "Jordan Love",
+          "tag": "waiver",
+          "tagWeek": 5,
+          "points": 120.32,
+          "projectedPoints": 230.64,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Bucky Irving",
+          "tag": "trade",
+          "tagWeek": 6,
+          "points": 122.2,
+          "projectedPoints": 198.79,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Blake Corum",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 144,
+          "projectedPoints": 156.78,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Emmett Johnson",
+          "tag": "waiver",
+          "tagWeek": 10,
+          "points": 79,
+          "projectedPoints": 98.19,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Derrick Henry",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 189.98,
+          "projectedPoints": 263.88,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Tony Pollard",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 165.6,
+          "projectedPoints": 229.03,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Ladd McConkey",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 57.4,
+          "projectedPoints": 157.7,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Stefon Diggs",
+          "tag": "waiver",
+          "tagWeek": 7,
+          "points": 63.3,
+          "projectedPoints": 142.01,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "DK Metcalf",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 107.1,
+          "projectedPoints": 182.23,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Ja'Marr Chase",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 204.4,
+          "projectedPoints": 307.1,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Jaxon Smith-Njigba",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 289.96,
+          "projectedPoints": 399.88,
+          "isStarter": true
+        },
+        {
+          "position": "TE",
+          "name": "Tyler Warren",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 102,
+          "projectedPoints": 173.59,
+          "isStarter": true
+        },
+        {
+          "position": "TE",
+          "name": "Travis Kelce",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 140.8,
+          "projectedPoints": 207.64,
+          "isStarter": true
+        },
+        {
+          "position": "DEF",
+          "name": "Denver Broncos",
+          "tag": "waiver",
+          "tagWeek": 10,
+          "points": 21,
+          "projectedPoints": 64.64,
+          "isStarter": true
+        },
+        {
+          "position": "K",
+          "name": "Cam Little",
+          "tag": "waiver",
+          "tagWeek": 9,
+          "points": 47,
+          "projectedPoints": 78.79,
+          "isStarter": true
+        }
+      ],
       "hasBenchSplit": false,
       "seasonGrade": {
         "score": 43,
@@ -11370,16 +11660,16 @@
           "position": "WR",
           "name": "Stefon Diggs",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 6
         },
         {
           "round": 13,
           "position": "K",
           "name": "Cam Little",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 6
         },
         {
           "round": 14,
@@ -11394,11 +11684,147 @@
           "position": "DEF",
           "name": "Los Angeles Chargers",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 1
         }
       ],
-      "final": [],
+      "final": [
+        {
+          "position": "QB",
+          "name": "Jayden Daniels",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 163.12,
+          "projectedPoints": 292.01,
+          "isStarter": true
+        },
+        {
+          "position": "QB",
+          "name": "Patrick Mahomes",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 213.52,
+          "projectedPoints": 332.69,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Cam Skattebo",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 110.7,
+          "projectedPoints": 196.07,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Kaelon Black",
+          "tag": "waiver",
+          "tagWeek": 10,
+          "points": 48.4,
+          "projectedPoints": 78.89,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Christian McCaffrey",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 246.3,
+          "projectedPoints": 346.59,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Travis Etienne",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 56.8,
+          "projectedPoints": 130.25,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Zach Charbonnet",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 34.9,
+          "projectedPoints": 104.65,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Malik Nabers",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 167.4,
+          "projectedPoints": 254.53,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Carnell Tate",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 113.2,
+          "projectedPoints": 178.42,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Jordyn Tyson",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 32.8,
+          "projectedPoints": 102.72,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Chris Olave",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 186.5,
+          "projectedPoints": 272.29,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Garrett Wilson",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 147.6,
+          "projectedPoints": 245.96,
+          "isStarter": true
+        },
+        {
+          "position": "TE",
+          "name": "Trey McBride",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 205,
+          "projectedPoints": 275.7,
+          "isStarter": true
+        },
+        {
+          "position": "DEF",
+          "name": "Minnesota Vikings",
+          "tag": "waiver",
+          "tagWeek": 2,
+          "points": 118,
+          "projectedPoints": 119.09,
+          "isStarter": true
+        },
+        {
+          "position": "K",
+          "name": "Tyler Bass",
+          "tag": "waiver",
+          "tagWeek": 9,
+          "points": 48,
+          "projectedPoints": 80.79,
+          "isStarter": true
+        }
+      ],
       "hasBenchSplit": false,
       "seasonGrade": {
         "score": 72,
@@ -11493,8 +11919,8 @@
           "position": "RB",
           "name": "J.K. Dobbins",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 3
         },
         {
           "round": 10,
@@ -11517,35 +11943,180 @@
           "position": "QB",
           "name": "Bo Nix",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 5
         },
         {
           "round": 13,
           "position": "RB",
           "name": "Mike Washington",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 8
         },
         {
           "round": 14,
           "position": "K",
           "name": "Tyler Loop",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 8
         },
         {
           "round": 15,
           "position": "WR",
           "name": "Tyreek Hill",
           "isKeeper": false,
-          "exitTag": null,
-          "exitWeek": null
+          "exitTag": "dropped",
+          "exitWeek": 1
         }
       ],
-      "final": [],
+      "final": [
+        {
+          "position": "QB",
+          "name": "Caleb Williams",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 155.98,
+          "projectedPoints": 259.36,
+          "isStarter": true
+        },
+        {
+          "position": "QB",
+          "name": "Jared Goff",
+          "tag": "waiver",
+          "tagWeek": 3,
+          "points": 162.74,
+          "projectedPoints": 286.11,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Chris Rodriguez",
+          "tag": "waiver",
+          "tagWeek": 11,
+          "points": 21.8,
+          "projectedPoints": 52.26,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Braelon Allen",
+          "tag": "waiver",
+          "tagWeek": 3,
+          "points": 111.2,
+          "projectedPoints": 152.68,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Omarion Hampton",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 115.9,
+          "projectedPoints": 181.57,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Kenneth Walker",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 196.4,
+          "projectedPoints": 287.53,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Breece Hall",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 90.3,
+          "projectedPoints": 152.84,
+          "isStarter": true
+        },
+        {
+          "position": "RB",
+          "name": "Jordan Mason",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 51,
+          "projectedPoints": 128.23,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Rashee Rice",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 94.6,
+          "projectedPoints": 214.42,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Michael Wilson",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 120.68,
+          "projectedPoints": 104.69,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Luther Burden",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 147.1,
+          "projectedPoints": 233.45,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Antonio Williams",
+          "tag": "waiver",
+          "tagWeek": 11,
+          "points": 7.2,
+          "projectedPoints": 38.34,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
+          "name": "Justin Jefferson",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 140.7,
+          "projectedPoints": 289.57,
+          "isStarter": true
+        },
+        {
+          "position": "TE",
+          "name": "George Kittle",
+          "tag": "kept",
+          "tagWeek": null,
+          "points": 159.6,
+          "projectedPoints": 231.84,
+          "isStarter": true
+        },
+        {
+          "position": "DEF",
+          "name": "Pittsburgh Steelers",
+          "tag": "waiver",
+          "tagWeek": 11,
+          "points": 119,
+          "projectedPoints": 119.06,
+          "isStarter": true
+        },
+        {
+          "position": "K",
+          "name": "Ka'imi Fairbairn",
+          "tag": "waiver",
+          "tagWeek": 8,
+          "points": 47,
+          "projectedPoints": 88.99,
+          "isStarter": true
+        }
+      ],
       "hasBenchSplit": false,
       "seasonGrade": {
         "score": 100,
