@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-01T03:43:05.285Z",
+  "generatedAt": "2026-12-01T04:43:09.343Z",
   "managers": [
     {
       "name": "Ben",
       "totalStandingsPoints": 16.5,
       "sleeperPprSeasonPoints": 1504.22,
       "sleeperFinalPlacement": 2,
-      "pickemTotalCorrect": 91,
+      "pickemTotalCorrect": 98,
       "fdWins": 1,
       "fdTop5Total": 654.5,
-      "fdTop10Total": 1162.74,
-      "fdSeasonTotal": 1242.3400000000001,
+      "fdTop10Total": 1164.56,
+      "fdSeasonTotal": 1336.0800000000002,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
       "overallLeagueRank": 4,
@@ -25,11 +25,11 @@
       "totalStandingsPoints": 19.5,
       "sleeperPprSeasonPoints": 1556.1,
       "sleeperFinalPlacement": 1,
-      "pickemTotalCorrect": 80,
+      "pickemTotalCorrect": 86,
       "fdWins": 2,
-      "fdTop5Total": 711.98,
-      "fdTop10Total": 1265.6799999999998,
-      "fdSeasonTotal": 1360.12,
+      "fdTop5Total": 737.8,
+      "fdTop10Total": 1318.1399999999999,
+      "fdSeasonTotal": 1513.2599999999998,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
       "overallLeagueRank": 3,
@@ -44,11 +44,11 @@
       "totalStandingsPoints": 20.5,
       "sleeperPprSeasonPoints": 1430.84,
       "sleeperFinalPlacement": 3,
-      "pickemTotalCorrect": 81,
+      "pickemTotalCorrect": 90,
       "fdWins": 3,
       "fdTop5Total": 781.38,
       "fdTop10Total": 1341.1799999999998,
-      "fdSeasonTotal": 1419.7399999999998,
+      "fdSeasonTotal": 1517.0399999999997,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
       "overallLeagueRank": 2,
@@ -65,11 +65,11 @@
       "totalStandingsPoints": 23.5,
       "sleeperPprSeasonPoints": 1365.66,
       "sleeperFinalPlacement": 4,
-      "pickemTotalCorrect": 90,
-      "fdWins": 6,
-      "fdTop5Total": 820.88,
-      "fdTop10Total": 1383.3,
-      "fdSeasonTotal": 1481.6599999999999,
+      "pickemTotalCorrect": 97,
+      "fdWins": 7,
+      "fdTop5Total": 837.26,
+      "fdTop10Total": 1437.58,
+      "fdSeasonTotal": 1640.9999999999998,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
       "overallLeagueRank": 1,
@@ -716,7 +716,7 @@
       79.6,
       150.78,
       127.22,
-      0,
+      93.74,
       0,
       0,
       0,
@@ -736,7 +736,7 @@
       105.52,
       158.78,
       127.36,
-      0,
+      153.14,
       0,
       0,
       0,
@@ -756,7 +756,7 @@
       99.8,
       176.18,
       143.62,
-      0,
+      97.3,
       0,
       0,
       0,
@@ -776,7 +776,7 @@
       106.82,
       176.18,
       157.92,
-      0,
+      159.34,
       0,
       0,
       0,
@@ -885,6 +885,15 @@
           "Kyle": 143.62,
           "Mason": 157.92
         }
+      },
+      {
+        "week": 12,
+        "scores": {
+          "Ben": 93.74,
+          "Caleb": 153.14,
+          "Kyle": 97.3,
+          "Mason": 159.34
+        }
       }
     ],
     "fdTop5": {
@@ -897,10 +906,10 @@
       ],
       "Caleb": [
         158.78,
+        153.14,
         150.12,
         148.4,
-        127.36,
-        127.32
+        127.36
       ],
       "Kyle": [
         176.18,
@@ -912,9 +921,9 @@
       "Mason": [
         192.5,
         176.18,
+        159.34,
         157.92,
-        151.32,
-        142.96
+        151.32
       ]
     },
     "fdTop10": {
@@ -928,10 +937,11 @@
         102.88,
         102.02,
         100.64,
-        91.92
+        93.74
       ],
       "Caleb": [
         158.78,
+        153.14,
         150.12,
         148.4,
         127.36,
@@ -939,8 +949,7 @@
         121.88,
         116.5,
         109.12,
-        105.52,
-        100.68
+        105.52
       ],
       "Kyle": [
         176.18,
@@ -957,14 +966,14 @@
       "Mason": [
         192.5,
         176.18,
+        159.34,
         157.92,
         151.32,
         142.96,
         124.68,
         117.94,
         107.92,
-        106.82,
-        105.06
+        106.82
       ]
     },
     "fdAllWeeks": {
@@ -978,11 +987,13 @@
         102.88,
         102.02,
         100.64,
+        93.74,
         91.92,
         79.6
       ],
       "Caleb": [
         158.78,
+        153.14,
         150.12,
         148.4,
         127.36,
@@ -1005,11 +1016,13 @@
         112.88,
         99.8,
         97.96,
+        97.3,
         78.56
       ],
       "Mason": [
         192.5,
         176.18,
+        159.34,
         157.92,
         151.32,
         142.96,
@@ -1035,7 +1048,7 @@
       9,
       9,
       9,
-      0,
+      7,
       0,
       0,
       0,
@@ -1055,7 +1068,7 @@
       7,
       8,
       6,
-      0,
+      6,
       0,
       0,
       0,
@@ -1075,7 +1088,7 @@
       10,
       7,
       6,
-      0,
+      9,
       0,
       0,
       0,
@@ -1095,7 +1108,7 @@
       6,
       10,
       6,
-      0,
+      7,
       0,
       0,
       0,
@@ -11128,7 +11141,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 225.8,
+          "points": 250.8,
           "projectedPoints": 274.29,
           "isStarter": true
         },
@@ -11155,7 +11168,7 @@
           "name": "Emeka Egbuka",
           "tag": "kept",
           "tagWeek": null,
-          "points": 98.7,
+          "points": 102.2,
           "projectedPoints": 156.71,
           "isStarter": true
         },
@@ -11266,7 +11279,7 @@
       "starterPoints": {
         "pointsFor": 1504.22,
         "pointsAgainst": 1281.76,
-        "pointsProjected": 125.22999999999999
+        "pointsProjected": 133.08
       }
     },
     {
@@ -11409,7 +11422,7 @@
           "name": "Bucky Irving",
           "tag": "trade",
           "tagWeek": 6,
-          "points": 109.8,
+          "points": 122.2,
           "projectedPoints": 198.6,
           "isStarter": true
         },
@@ -11547,7 +11560,7 @@
       "starterPoints": {
         "pointsFor": 1556.1,
         "pointsAgainst": 1201.28,
-        "pointsProjected": 139.66
+        "pointsProjected": 141.55
       }
     },
     {
@@ -11830,7 +11843,7 @@
       "starterPoints": {
         "pointsFor": 1430.84,
         "pointsAgainst": 1349.6,
-        "pointsProjected": 133.67000000000002
+        "pointsProjected": 134.14
       }
     },
     {
@@ -12122,7 +12135,7 @@
       "starterPoints": {
         "pointsFor": 1365.66,
         "pointsAgainst": 1352.44,
-        "pointsProjected": 123.67000000000002
+        "pointsProjected": 125.02
       }
     }
   ],
@@ -12131,19 +12144,19 @@
   "weeklyRoasts": [
     {
       "manager": "Ben",
-      "roast": "D+ : Beat Mason 121.3 to 104.34, but started Chase Brown's 8.6 over Ashton Jeanty's 27.9, which left 19.3 points on the bench. Fixing that lineup would have made it a 36-point win. A real-life football coach benching a 27.9 for his own keeper is something he'd flag in a player. He was dead last in FanDuel (127.22, 0.14 behind Caleb) for the third week in a row. The best Pick'em of the week (9 correct) put him in front of Mason in that category, which makes him the league's best at predicting winners and the worst at picking players. He's 9-2 and still last in the overall standings (16.5)."
+      "roast": "C- : The best Sleeper score of the four (165.62), 32.5 over projection and a 35-point win for a 10-2 record, with no bench blunder to hide behind. A real-life football coach coaching his own roster to the top and then going dead last in FanDuel for the fourth straight week (93.74) is the most Ben thing possible. He's second in Pick'em (98 total) and still last in the overall standings. The man who can build a roster and can't pick six players for one slate has now been last place for weeks."
     },
     {
       "manager": "Caleb",
-      "roast": "B- : Lost 139.8 to 135.8 by four points and finished 3.9 under projection with no bench blunder. That's a loss he gets to claim as unlucky for once. He still has the best Sleeper score of the four and sits at 9-2. He got only 6 Pick'em picks right, he's last in that category, and his FanDuel (127.36) beat Ben's by 0.14. He's complaining about the right week, but four points isn't going to fix the rest of his contest."
+      "roast": "B- : Beat his opponent 131.92 to 126.52, 9.6 under projection, and still started Derrick Henry's 9.6 over Blake Corum's 28.5, leaving 18.9 on the bench. That's his round 3 pick starting over his round 10 pick, and he won by 5.4 anyway, so the screwed meter reads zero this week. He's 10-2 with a second-best FanDuel score (153.14) and 6 Pick'em picks, the lowest of the four again. His Pick'em total is last, and that's what's holding him to 3rd overall."
     },
     {
       "manager": "Kyle",
-      "roast": "C- : Lost 141.16 to 121.36 and finished 12.3 under projection, which puts him at 5-6 after the 5-1 run. The second-best FanDuel score of the week (143.62) is nice, but it adds to his total points and nothing to his record. With 6 Pick'em picks he's 4th in a category that's supposed to reward the hot streaks he keeps claiming. The train is slowing down at exactly the wrong time."
+      "roast": "C- : Lost 149.94 to 126.2, which is 5-7 after the hot streak, and missed projection by 7.9. He started Garrett Wilson's 11.4 over Carnell Tate's 22.1 for the third time the sheet has caught him doing it. A 9 in Pick'em was the best of the week and nothing else was, with a 97.3 in FanDuel that was second-worst. His FanDuel total is now only 3.8 ahead of Caleb's, so he could drop another spot in that category. The train is in the station, and nobody's riding it."
     },
     {
       "manager": "Mason",
-      "roast": "D : A 104.34 is the lowest Sleeper score of the four for the second week running, 19.3 under projection and a loss to Ben. That's three straight losses and a 4-7 record. The best FanDuel score of the week (157.92) and a lead in that category are the only reasons he's still first overall, but the lead is down to 3 points over Kyle. Fantasy is mostly luck, but luck doesn't write a lineup this bad three weeks in a row. The wheel is closer than he thinks."
+      "roast": "B : Snapped the losing streak with a 134.7 to 110.92 win, 9.7 over projection, and still started Breece Hall's 2.3 over Omarion Hampton's 19.9, leaving 17.6 on the bench. That's the same lineup bug with a different player. A 159.34 was the best FanDuel score of the week, and his FanDuel lead is now more than 120 points, which is the only reason he leads the contest. He's 5-7, last in points for, and \"fantasy is mostly luck\" doesn't cover this many empty benches. He's up 3 on Kyle overall, and the wheel is quiet for now."
     }
   ]
 }
