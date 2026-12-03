@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:43:01.362Z",
+  "generatedAt": "2026-12-03T20:43:11.784Z",
   "managers": [
     {
       "name": "Ben",
@@ -11073,7 +11073,7 @@
           "name": "Matthew Stafford",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": 12
+          "exitWeek": null
         },
         {
           "round": 12,
@@ -11113,7 +11113,7 @@
           "position": "QB",
           "name": "Sam Darnold",
           "tag": "waiver",
-          "tagWeek": 13,
+          "tagWeek": null,
           "points": 0,
           "projectedPoints": 97.11,
           "isStarter": true
@@ -11203,7 +11203,7 @@
           "position": "WR",
           "name": "Jakobi Meyers",
           "tag": "waiver",
-          "tagWeek": 12,
+          "tagWeek": null,
           "points": 12,
           "projectedPoints": 69.73,
           "isStarter": true
@@ -11239,7 +11239,7 @@
           "position": "DEF",
           "name": "Kansas City Chiefs",
           "tag": "waiver",
-          "tagWeek": 10,
+          "tagWeek": 6,
           "points": 37,
           "projectedPoints": 72.85,
           "isStarter": true
@@ -11248,7 +11248,7 @@
           "position": "DEF",
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
-          "tagWeek": 12,
+          "tagWeek": null,
           "points": 0,
           "projectedPoints": 42.85,
           "isStarter": true
@@ -11270,11 +11270,11 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 54,
+      "faabSpent": 42,
       "transactions": {
-        "adds": 16,
+        "adds": 11,
         "trades": 0,
-        "total": 16
+        "total": 11
       },
       "starterPoints": {
         "pointsFor": 1669.84,
@@ -11439,7 +11439,7 @@
           "position": "RB",
           "name": "Emmett Johnson",
           "tag": "waiver",
-          "tagWeek": 10,
+          "tagWeek": null,
           "points": 79,
           "projectedPoints": 99.3,
           "isStarter": true
@@ -11529,7 +11529,7 @@
           "position": "DEF",
           "name": "Denver Broncos",
           "tag": "waiver",
-          "tagWeek": 10,
+          "tagWeek": null,
           "points": 21,
           "projectedPoints": 65.95,
           "isStarter": true
@@ -11551,11 +11551,11 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 80,
+      "faabSpent": 48,
       "transactions": {
-        "adds": 28,
+        "adds": 24,
         "trades": 1,
-        "total": 29
+        "total": 25
       },
       "starterPoints": {
         "pointsFor": 1688.02,
@@ -11720,7 +11720,7 @@
           "position": "RB",
           "name": "Kaelon Black",
           "tag": "waiver",
-          "tagWeek": 10,
+          "tagWeek": 8,
           "points": 48.4,
           "projectedPoints": 77.45,
           "isStarter": true
@@ -11836,9 +11836,9 @@
       "gradeNote": "Spent big on waivers and it paid off",
       "faabSpent": 66,
       "transactions": {
-        "adds": 22,
+        "adds": 21,
         "trades": 0,
-        "total": 22
+        "total": 21
       },
       "starterPoints": {
         "pointsFor": 1557.04,
@@ -11994,7 +11994,7 @@
           "position": "RB",
           "name": "Chris Rodriguez",
           "tag": "waiver",
-          "tagWeek": 11,
+          "tagWeek": null,
           "points": 21.8,
           "projectedPoints": 54.02,
           "isStarter": true
@@ -12075,7 +12075,7 @@
           "position": "WR",
           "name": "Antonio Williams",
           "tag": "waiver",
-          "tagWeek": 11,
+          "tagWeek": null,
           "points": 7.2,
           "projectedPoints": 38.34,
           "isStarter": true
@@ -12102,7 +12102,7 @@
           "position": "DEF",
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
-          "tagWeek": 11,
+          "tagWeek": 1,
           "points": 119,
           "projectedPoints": 119.37,
           "isStarter": true
@@ -12126,11 +12126,11 @@
         ]
       },
       "gradeNote": "Spent big on waivers and it paid off",
-      "faabSpent": 79,
+      "faabSpent": 66,
       "transactions": {
-        "adds": 17,
+        "adds": 12,
         "trades": 0,
-        "total": 17
+        "total": 12
       },
       "starterPoints": {
         "pointsFor": 1500.36,
