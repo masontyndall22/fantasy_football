@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:43:08.402Z",
+  "generatedAt": "2026-12-03T22:43:08.551Z",
   "managers": [
     {
       "name": "Ben",
@@ -11169,7 +11169,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102.2,
-          "projectedPoints": 156.08,
+          "projectedPoints": 156.17,
           "isStarter": true
         },
         {
@@ -11250,7 +11250,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 0,
-          "projectedPoints": 42.85,
+          "projectedPoints": 42.92,
           "isStarter": true
         },
         {
@@ -11423,7 +11423,7 @@
           "tag": "trade",
           "tagWeek": 6,
           "points": 122.2,
-          "projectedPoints": 200.4,
+          "projectedPoints": 200.52,
           "isStarter": true
         },
         {
@@ -11468,7 +11468,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 57.4,
-          "projectedPoints": 156.74,
+          "projectedPoints": 156.89,
           "isStarter": true
         },
         {
@@ -11477,7 +11477,7 @@
           "tag": "waiver",
           "tagWeek": 7,
           "points": 63.3,
-          "projectedPoints": 140.88,
+          "projectedPoints": 140.97,
           "isStarter": true
         },
         {
@@ -11695,7 +11695,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 163.12,
-          "projectedPoints": 289.25,
+          "projectedPoints": 289.46,
           "isStarter": true
         },
         {
@@ -12014,7 +12014,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 115.9,
-          "projectedPoints": 184.57,
+          "projectedPoints": 184.71,
           "isStarter": true
         },
         {
@@ -12041,7 +12041,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 51,
-          "projectedPoints": 127.99,
+          "projectedPoints": 127.8,
           "isStarter": true
         },
         {
@@ -12113,7 +12113,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 47,
-          "projectedPoints": 88.46,
+          "projectedPoints": 88.38,
           "isStarter": true
         }
       ],
