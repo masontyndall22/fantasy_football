@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:42:59.666Z",
+  "generatedAt": "2026-12-03T08:43:04.764Z",
   "managers": [
     {
       "name": "Ben",
@@ -11111,6 +11111,15 @@
       "final": [
         {
           "position": "QB",
+          "name": "Sam Darnold",
+          "tag": "waiver",
+          "tagWeek": 13,
+          "points": 0,
+          "projectedPoints": 97.13,
+          "isStarter": true
+        },
+        {
+          "position": "QB",
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
@@ -11218,15 +11227,6 @@
           "isStarter": true
         },
         {
-          "position": "TE",
-          "name": "Juwan Johnson",
-          "tag": "waiver",
-          "tagWeek": 1,
-          "points": 83.7,
-          "projectedPoints": 153.05,
-          "isStarter": true
-        },
-        {
           "position": "DEF",
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
@@ -11272,9 +11272,9 @@
       "gradeNote": "Performance matched the season's standings.",
       "faabSpent": 54,
       "transactions": {
-        "adds": 15,
+        "adds": 16,
         "trades": 0,
-        "total": 15
+        "total": 16
       },
       "starterPoints": {
         "pointsFor": 1669.84,
