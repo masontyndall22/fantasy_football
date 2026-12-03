@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:43:11.784Z",
+  "generatedAt": "2026-12-03T21:43:08.402Z",
   "managers": [
     {
       "name": "Ben",
@@ -11073,7 +11073,7 @@
           "name": "Matthew Stafford",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 12
         },
         {
           "round": 12,
@@ -11113,9 +11113,9 @@
           "position": "QB",
           "name": "Sam Darnold",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 13,
           "points": 0,
-          "projectedPoints": 97.11,
+          "projectedPoints": 97.13,
           "isStarter": true
         },
         {
@@ -11124,7 +11124,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 179.58,
-          "projectedPoints": 295.49,
+          "projectedPoints": 295.53,
           "isStarter": true
         },
         {
@@ -11142,7 +11142,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 250.8,
-          "projectedPoints": 274.69,
+          "projectedPoints": 274.71,
           "isStarter": true
         },
         {
@@ -11160,7 +11160,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 142.3,
-          "projectedPoints": 247.42,
+          "projectedPoints": 247.45,
           "isStarter": true
         },
         {
@@ -11169,7 +11169,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102.2,
-          "projectedPoints": 156.11,
+          "projectedPoints": 156.08,
           "isStarter": true
         },
         {
@@ -11178,7 +11178,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 36.3,
-          "projectedPoints": 92.56,
+          "projectedPoints": 92.54,
           "isStarter": true
         },
         {
@@ -11187,7 +11187,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102,
-          "projectedPoints": 159.31,
+          "projectedPoints": 159.34,
           "isStarter": true
         },
         {
@@ -11196,16 +11196,16 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 110.9,
-          "projectedPoints": 136.19,
+          "projectedPoints": 136.22,
           "isStarter": true
         },
         {
           "position": "WR",
           "name": "Jakobi Meyers",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 12,
           "points": 12,
-          "projectedPoints": 69.73,
+          "projectedPoints": 69.52,
           "isStarter": true
         },
         {
@@ -11214,7 +11214,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 200.1,
-          "projectedPoints": 276.94,
+          "projectedPoints": 277.17,
           "isStarter": true
         },
         {
@@ -11239,7 +11239,7 @@
           "position": "DEF",
           "name": "Kansas City Chiefs",
           "tag": "waiver",
-          "tagWeek": 6,
+          "tagWeek": 10,
           "points": 37,
           "projectedPoints": 72.85,
           "isStarter": true
@@ -11248,7 +11248,7 @@
           "position": "DEF",
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 12,
           "points": 0,
           "projectedPoints": 42.85,
           "isStarter": true
@@ -11270,11 +11270,11 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 42,
+      "faabSpent": 54,
       "transactions": {
-        "adds": 11,
+        "adds": 16,
         "trades": 0,
-        "total": 11
+        "total": 16
       },
       "starterPoints": {
         "pointsFor": 1669.84,
@@ -11414,7 +11414,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 120.32,
-          "projectedPoints": 229.91,
+          "projectedPoints": 230.06,
           "isStarter": true
         },
         {
@@ -11423,7 +11423,7 @@
           "tag": "trade",
           "tagWeek": 6,
           "points": 122.2,
-          "projectedPoints": 200.38,
+          "projectedPoints": 200.4,
           "isStarter": true
         },
         {
@@ -11432,14 +11432,14 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 144,
-          "projectedPoints": 180.48,
+          "projectedPoints": 180.46,
           "isStarter": true
         },
         {
           "position": "RB",
           "name": "Emmett Johnson",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 10,
           "points": 79,
           "projectedPoints": 99.3,
           "isStarter": true
@@ -11450,7 +11450,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 189.98,
-          "projectedPoints": 264.98,
+          "projectedPoints": 265.01,
           "isStarter": true
         },
         {
@@ -11459,7 +11459,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 165.6,
-          "projectedPoints": 227.63,
+          "projectedPoints": 227.55,
           "isStarter": true
         },
         {
@@ -11477,7 +11477,7 @@
           "tag": "waiver",
           "tagWeek": 7,
           "points": 63.3,
-          "projectedPoints": 140.98,
+          "projectedPoints": 140.88,
           "isStarter": true
         },
         {
@@ -11495,7 +11495,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 204.4,
-          "projectedPoints": 306.65,
+          "projectedPoints": 306.81,
           "isStarter": true
         },
         {
@@ -11504,7 +11504,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 289.96,
-          "projectedPoints": 398.02,
+          "projectedPoints": 398.05,
           "isStarter": true
         },
         {
@@ -11513,7 +11513,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102,
-          "projectedPoints": 173.41,
+          "projectedPoints": 173.39,
           "isStarter": true
         },
         {
@@ -11529,7 +11529,7 @@
           "position": "DEF",
           "name": "Denver Broncos",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 10,
           "points": 21,
           "projectedPoints": 65.95,
           "isStarter": true
@@ -11551,11 +11551,11 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 48,
+      "faabSpent": 80,
       "transactions": {
-        "adds": 24,
+        "adds": 28,
         "trades": 1,
-        "total": 25
+        "total": 29
       },
       "starterPoints": {
         "pointsFor": 1688.02,
@@ -11695,7 +11695,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 163.12,
-          "projectedPoints": 289.44,
+          "projectedPoints": 289.25,
           "isStarter": true
         },
         {
@@ -11704,7 +11704,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 213.52,
-          "projectedPoints": 332.3,
+          "projectedPoints": 332.31,
           "isStarter": true
         },
         {
@@ -11720,9 +11720,9 @@
           "position": "RB",
           "name": "Kaelon Black",
           "tag": "waiver",
-          "tagWeek": 8,
+          "tagWeek": 10,
           "points": 48.4,
-          "projectedPoints": 77.45,
+          "projectedPoints": 77.44,
           "isStarter": true
         },
         {
@@ -11731,7 +11731,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 246.3,
-          "projectedPoints": 345.13,
+          "projectedPoints": 345.1,
           "isStarter": true
         },
         {
@@ -11740,7 +11740,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 56.8,
-          "projectedPoints": 132.86,
+          "projectedPoints": 132.87,
           "isStarter": true
         },
         {
@@ -11749,7 +11749,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 34.9,
-          "projectedPoints": 105.92,
+          "projectedPoints": 105.9,
           "isStarter": true
         },
         {
@@ -11758,7 +11758,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 167.4,
-          "projectedPoints": 253.83,
+          "projectedPoints": 253.85,
           "isStarter": true
         },
         {
@@ -11767,7 +11767,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 113.2,
-          "projectedPoints": 185.28,
+          "projectedPoints": 185.17,
           "isStarter": true
         },
         {
@@ -11776,7 +11776,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 32.8,
-          "projectedPoints": 98.22,
+          "projectedPoints": 98.2,
           "isStarter": true
         },
         {
@@ -11785,7 +11785,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 186.5,
-          "projectedPoints": 267.73,
+          "projectedPoints": 267.7,
           "isStarter": true
         },
         {
@@ -11794,7 +11794,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 147.6,
-          "projectedPoints": 245.88,
+          "projectedPoints": 245.85,
           "isStarter": true
         },
         {
@@ -11821,7 +11821,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 48,
-          "projectedPoints": 80.79,
+          "projectedPoints": 80.86,
           "isStarter": true
         }
       ],
@@ -11836,9 +11836,9 @@
       "gradeNote": "Spent big on waivers and it paid off",
       "faabSpent": 66,
       "transactions": {
-        "adds": 21,
+        "adds": 22,
         "trades": 0,
-        "total": 21
+        "total": 22
       },
       "starterPoints": {
         "pointsFor": 1557.04,
@@ -11978,7 +11978,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 155.98,
-          "projectedPoints": 259.54,
+          "projectedPoints": 259.26,
           "isStarter": true
         },
         {
@@ -11994,9 +11994,9 @@
           "position": "RB",
           "name": "Chris Rodriguez",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 11,
           "points": 21.8,
-          "projectedPoints": 54.02,
+          "projectedPoints": 54.13,
           "isStarter": true
         },
         {
@@ -12005,7 +12005,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 111.2,
-          "projectedPoints": 152.96,
+          "projectedPoints": 152.97,
           "isStarter": true
         },
         {
@@ -12041,7 +12041,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 51,
-          "projectedPoints": 128.07,
+          "projectedPoints": 127.99,
           "isStarter": true
         },
         {
@@ -12050,7 +12050,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 94.6,
-          "projectedPoints": 214.14,
+          "projectedPoints": 214.15,
           "isStarter": true
         },
         {
@@ -12068,14 +12068,14 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 147.1,
-          "projectedPoints": 233.15,
+          "projectedPoints": 232.79,
           "isStarter": true
         },
         {
           "position": "WR",
           "name": "Antonio Williams",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 11,
           "points": 7.2,
           "projectedPoints": 38.34,
           "isStarter": true
@@ -12086,7 +12086,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 140.7,
-          "projectedPoints": 288.12,
+          "projectedPoints": 288.31,
           "isStarter": true
         },
         {
@@ -12095,16 +12095,16 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 159.6,
-          "projectedPoints": 231.24,
+          "projectedPoints": 231.28,
           "isStarter": true
         },
         {
           "position": "DEF",
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
-          "tagWeek": 1,
+          "tagWeek": 11,
           "points": 119,
-          "projectedPoints": 119.37,
+          "projectedPoints": 119.34,
           "isStarter": true
         },
         {
@@ -12113,7 +12113,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 47,
-          "projectedPoints": 88.5,
+          "projectedPoints": 88.46,
           "isStarter": true
         }
       ],
@@ -12126,11 +12126,11 @@
         ]
       },
       "gradeNote": "Spent big on waivers and it paid off",
-      "faabSpent": 66,
+      "faabSpent": 79,
       "transactions": {
-        "adds": 12,
+        "adds": 17,
         "trades": 0,
-        "total": 12
+        "total": 17
       },
       "starterPoints": {
         "pointsFor": 1500.36,
