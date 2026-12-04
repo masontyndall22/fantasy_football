@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:43:10.025Z",
+  "generatedAt": "2026-12-04T04:43:01.440Z",
   "managers": [
     {
       "name": "Ben",
@@ -11240,7 +11240,7 @@
           "name": "Kansas City Chiefs",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 42,
+          "points": 44,
           "projectedPoints": 73.92,
           "isStarter": true
         },
@@ -11431,7 +11431,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 152.7,
+          "points": 157,
           "projectedPoints": 180.38,
           "isStarter": true
         },
@@ -11440,7 +11440,7 @@
           "name": "Emmett Johnson",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 85.2,
+          "points": 85,
           "projectedPoints": 99.12,
           "isStarter": true
         },
@@ -11521,7 +11521,7 @@
           "name": "Travis Kelce",
           "tag": "kept",
           "tagWeek": null,
-          "points": 143.4,
+          "points": 147.2,
           "projectedPoints": 207.28,
           "isStarter": true
         },
@@ -11703,7 +11703,7 @@
           "name": "Patrick Mahomes",
           "tag": "kept",
           "tagWeek": null,
-          "points": 222.04,
+          "points": 228.72,
           "projectedPoints": 331.61,
           "isStarter": true
         },
@@ -12022,7 +12022,7 @@
           "name": "Kenneth Walker",
           "tag": "kept",
           "tagWeek": null,
-          "points": 203.2,
+          "points": 215.4,
           "projectedPoints": 284.54,
           "isStarter": true
         },
@@ -12049,7 +12049,7 @@
           "name": "Rashee Rice",
           "tag": "kept",
           "tagWeek": null,
-          "points": 102.1,
+          "points": 103.8,
           "projectedPoints": 214,
           "isStarter": true
         },
