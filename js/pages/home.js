@@ -141,7 +141,7 @@ function renderWeeklyUpdate(data) {
   const roasts = data.weeklyRoasts || [];
   if (!roasts.length) { label.style.display = "none"; list.innerHTML = ""; return; }
   label.style.display = "";
-  label.textContent = "Weekly update" + (data.currentWeekLabel ? ` — ${data.currentWeekLabel}` : "");
+  label.textContent = "Weekly Update" + (data.currentWeekLabel ? ` — ${data.currentWeekLabel}` : "");
 
   list.innerHTML = roasts.map(w => {
     const { grade, text } = parseRoast_(w.roast);
