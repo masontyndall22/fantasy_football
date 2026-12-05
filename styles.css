@@ -1452,3 +1452,64 @@ table.data-table td, table.breakdown-table td,
 .streak-icon--hot { stroke: var(--accent-light); }
 .streak-icon--cold { stroke: var(--text-muted); }
 .legend__item .streak-icon { width: 12px; height: 12px; margin: 0; vertical-align: 0; }
+
+/* ============================================================
+   FACELIFT (additive, Home first): "softer Nocturne"
+   Same layout and palette. Surfaces step up in tone instead of being
+   boxed in by hairline rings; radii grow; spacing opens up. The gold
+   leader ring + glow and all-caps labels are kept on purpose.
+   ============================================================ */
+:root {
+  --lift: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --drop: 0 8px 20px -10px rgba(0, 0, 0, 0.5);
+  --surface: linear-gradient(180deg, #252839, #202334);
+}
+
+main { padding-top: 8px; }
+.section-label { margin: 28px 0 12px; letter-spacing: 0.1em; }
+.section-label:first-child { margin-top: 20px; }
+
+/* Leader: still the one bright moment */
+.leader-card {
+  padding: 20px 20px 22px 22px;
+  border-radius: 20px;
+  background: linear-gradient(160deg, #2a2e44, #1f2233);
+  box-shadow: 0 0 0 1px #5d4e1f, 0 0 32px rgba(230, 199, 102, 0.14), var(--lift);
+}
+.leader-card::before { top: 16px; bottom: 16px; width: 3px; border-radius: 0 3px 3px 0; }
+.leader-card__name { font-size: 40px; letter-spacing: -0.025em; margin: 8px 0 4px; }
+.leader-card__points { font-size: 14px; }
+.leader-card__points b { font-size: 18px; }
+
+/* Supporting cards: tonal surface, no ring */
+.mini-standings-card,
+.on-notice,
+.preseason-card,
+.weekly-update-card {
+  background: var(--surface);
+  box-shadow: var(--lift), var(--drop);
+}
+.mini-standings-row { gap: 10px; margin-top: 12px; }
+.mini-standings-card { padding: 12px 14px 12px 16px; border-radius: 16px; }
+.mini-standings-card.is-last { box-shadow: var(--lift), inset 0 0 0 1px rgba(232, 8, 74, 0.35), var(--drop); }
+.mini-standings-card__accent { top: 12px; bottom: 12px; width: 3px; border-radius: 0 3px 3px 0; }
+.mini-standings-card__name { font-size: 14px; }
+.mini-standings-card__score { font-size: 16px; }
+
+.on-notice { margin-top: 16px; padding: 16px 18px; border-radius: 18px; }
+.on-notice__body { font-size: 14px; margin-top: 8px; color: rgba(233, 233, 237, 0.8); }
+
+.preseason-card { border-radius: 18px; margin: 20px 0 8px; }
+
+/* Weekly update: roomier, the tier stripe becomes a short inset bar */
+.weekly-update-list { gap: 12px; margin-top: 12px; }
+.weekly-update-card { padding: 16px 16px 16px 20px; border-radius: 20px; gap: 14px; }
+.weekly-update-card::before { top: 16px; bottom: 16px; width: 3px; border-radius: 0 3px 3px 0; }
+.weekly-update-card__badge { width: 36px; height: 36px; border-radius: 11px; font-size: 14px; }
+.weekly-update-card__name { font-size: 15px; }
+.weekly-update-card__roast { font-size: 13.5px; line-height: 1.55; margin-top: 4px; text-wrap: pretty; }
+
+/* Press feedback on the few things you can actually tap */
+.nav-btn, .refresh-btn, .preseason-card__header { transition: transform 0.15s ease-out, background-color 0.15s ease-out; }
+.nav-btn:active, .refresh-btn:active { transform: scale(0.94); }
+.preseason-card__header:active { transform: scale(0.99); }
