@@ -14,6 +14,10 @@ export function setLastUpdated(iso, refreshing) {
   if (refreshing) { el.textContent = "Updating…"; return; }
   if (!iso) { el.textContent = "Last updated: unknown"; return; }
   const d = new Date(iso);
+  // The publish script commits at least once a day (heartbeat), so data older
+  // than 48h means the pipeline has stopped, not that nothing changed.
+  const stale = (Date.now() - d.getTime()) / 36e5 > 48;
   el.textContent = "Updated " + d.toLocaleDateString([], { month: "short", day: "numeric" }) +
-    " at " + d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+    " at " + d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) +
+    (stale ? " · data may be out of date" : "");
 }
