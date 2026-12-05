@@ -152,9 +152,8 @@ main { padding: 4px 20px 24px; }
 .screen.is-active { display: block; }
 
 .section-label {
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
   margin: 16px 0 10px;
 }
@@ -182,8 +181,7 @@ main { padding: 4px 20px 24px; }
   align-items: center;
   gap: 5px;
   font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--accent-light);
   font-weight: 500;
 }
@@ -218,8 +216,7 @@ main { padding: 4px 20px 24px; }
 .on-notice__head svg { width: 16px; height: 16px; flex: none; stroke: var(--accent-muted); }
 .on-notice__title {
   font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--accent-muted);
   font-weight: 500;
 }
@@ -346,8 +343,7 @@ main { padding: 4px 20px 24px; }
 .preseason-card__label {
   flex: 1;
   font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
 }
 .new-badge {
@@ -359,7 +355,7 @@ main { padding: 4px 20px 24px; }
   background: var(--wrong);
   color: #fff;
   font-size: 10px;
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   letter-spacing: 0;
   text-transform: none;
@@ -411,7 +407,7 @@ main { padding: 4px 20px 24px; }
 .weekly-update-card__badge {
   width: 34px; height: 34px;
   border-radius: 9px;
-  font-weight: 700;
+  font-weight: 600;
   font-size: 13px;
   display: flex; align-items: center; justify-content: center;
   flex: none;
@@ -473,7 +469,7 @@ main { padding: 4px 20px 24px; }
 }
 .bio-card.is-champion {
   background: #262a3f;
-  box-shadow: 0 0 0 1.5px var(--accent), 0 0 24px rgba(145, 132, 217, 0.35);
+  box-shadow: 0 0 0 1.5px var(--accent);
 }
 .bio-flip-inner .bio-card:nth-child(2).is-champion { background: #20223a; }
 
@@ -485,8 +481,7 @@ main { padding: 4px 20px 24px; }
 }
 .bio-card__back-title {
   font-size: 11px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--accent-muted);
   font-weight: 500;
 }
@@ -527,9 +522,8 @@ main { padding: 4px 20px 24px; }
   box-shadow: 0 0 0 1px var(--accent);
   color: var(--accent-light);
   font-weight: 600;
-  font-size: 10px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.01em;
 }
 .bio-card__champion-badge svg { width: 11px; height: 11px; }
 
@@ -545,7 +539,7 @@ main { padding: 4px 20px 24px; }
   flex: none;
 }
 .bio-card__name { font-weight: 500; font-size: 18px; letter-spacing: -0.015em; color: var(--text); }
-.bio-card__team { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-muted); margin-top: 1px; }
+.bio-card__team { font-size: 11px; letter-spacing: 0.01em; color: var(--accent-muted); margin-top: 1px; }
 .bio-card__trophies { display: flex; gap: 3px; flex: none; }
 .bio-card__trophies svg { width: 14px; height: 14px; fill: #e0b24a; }
 
@@ -560,7 +554,7 @@ main { padding: 4px 20px 24px; }
 }
 .bio-card__stat-num { font-weight: 600; font-size: 17px; color: var(--text); white-space: nowrap; }
 .bio-card__stat-num.is-lifetime { color: var(--accent-light); }
-.bio-card__stat-label { font-size: 10px; color: var(--text-meta); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 1px; }
+.bio-card__stat-label { font-size: 11px; color: var(--text-meta); letter-spacing: 0.01em; margin-top: 1px; }
 
 .bio-card__row { font-size: 13px; line-height: 1.5; }
 .bio-card__row span.label { color: var(--text-muted); }
@@ -620,8 +614,7 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: 14px; }
 table.data-table th {
   text-align: right;
   font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
   font-weight: 500;
   padding: 8px 8px 10px;
@@ -646,9 +639,8 @@ table.breakdown-table th {
 }
 table.breakdown-table th:first-child {
   text-align: left;
-  font-size: 10px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
 }
 table.breakdown-table td {
@@ -665,15 +657,13 @@ table.breakdown-table tr.total-row td {
 }
 table.breakdown-table tr.total-row td:first-child {
   font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.01em;
 }
 
 /* ---------- Playoffs ---------- */
 .playoff-group-label {
   font-size: 11px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--accent-muted);
   font-weight: 500;
   margin: 16px 0 6px 2px;
@@ -903,7 +893,7 @@ table.breakdown-table tr.total-row td:first-child {
 }
 .rival-card__head { display: flex; align-items: baseline; justify-content: space-between; }
 .rival-card__name { font-size: 16px; font-weight: 500; color: var(--text); }
-.rival-card__record { font-size: 18px; font-weight: 700; color: var(--accent-light); white-space: nowrap; }
+.rival-card__record { font-size: 18px; font-weight: 600; color: var(--accent-light); white-space: nowrap; }
 
 .rival-card__opponents {
   margin-top: 10px;
@@ -953,14 +943,13 @@ table.breakdown-table tr.total-row td:first-child {
 .matchup-row__season { font-size: 9.5px; margin-top: 1px; }
 .matchup-row__scores { display: flex; align-items: center; gap: 8px; font-size: 14px; flex: 1; justify-content: flex-end; }
 .matchup-row__vs { font-size: 11px; color: var(--text-muted); }
-.matchup-row__scores .is-winner { font-weight: 700; color: var(--accent-light); }
+.matchup-row__scores .is-winner { font-weight: 600; color: var(--accent-light); }
 .matchup-row__scores .is-loser { color: rgba(233, 233, 237, 0.4); }
 
 /* ---------- Generic collapsible section (History tab) ---------- */
 .collapsible-toggle {
   font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
   margin: 16px 0 10px;
   display: flex;
@@ -1022,8 +1011,8 @@ table.breakdown-table tr.total-row td:first-child {
   background: var(--card);
   box-shadow: 0 0 0 1px var(--edge);
 }
-.record-card__label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
-.record-card__value { font-size: 22px; font-weight: 700; color: var(--gold); margin-top: 4px; }
+.record-card__label { font-size: 11px; color: var(--text-muted); letter-spacing: 0.01em; }
+.record-card__value { font-size: 22px; font-weight: 600; color: var(--gold); margin-top: 4px; }
 .record-card__value.is-low { color: #7dd3fc; filter: drop-shadow(0 0 6px rgba(125, 211, 252, 0.7)); }
 .record-card__value.is-punishment { color: var(--wrong); }
 .record-card__sub { font-size: 12px; color: rgba(233, 233, 237, 0.7); margin-top: 2px; }
@@ -1073,13 +1062,13 @@ table.breakdown-table tr.total-row td:first-child {
   width: 88px; height: 88px;
   border-radius: 50%;
   background: radial-gradient(circle, #262a3c, #1c1e2a);
-  box-shadow: 0 0 0 3px #f6d365, 0 0 24px rgba(246, 211, 101, 0.35);
+  box-shadow: 0 0 0 2px #f6d365;
   display: flex;
   align-items: center;
   justify-content: center;
   flex: none;
 }
-.grade-badge__letter { font-weight: 700; font-size: 34px; color: #f6d365; }
+.grade-badge__letter { font-weight: 600; font-size: 34px; color: #f6d365; }
 .grade-badge__label {
   font-size: 12px;
   color: var(--text-muted);
@@ -1107,9 +1096,8 @@ table.breakdown-table tr.total-row td:first-child {
   box-shadow: 0 0 0 1px var(--edge-subtle);
 }
 .stat-card__label {
-  font-size: 10px;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.01em;
   color: rgba(233, 233, 237, 0.45);
 }
 .stat-card__value { font-weight: 600; font-size: 18px; margin-top: 4px; color: var(--text); }
@@ -1180,8 +1168,7 @@ table.breakdown-table tr.total-row td:first-child {
 }
 .roster-face__title {
   font-size: 11px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--accent-muted);
   font-weight: 500;
   margin-bottom: 6px;
@@ -1235,8 +1222,7 @@ table.breakdown-table tr.total-row td:first-child {
 .roster-final-header {
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
-  text-transform: uppercase;
+  font-size: 11px;
   color: rgba(233, 233, 237, 0.4);
   padding-bottom: 4px;
 }
@@ -1252,9 +1238,8 @@ table.breakdown-table tr.total-row td:first-child {
 .delta-pill.is-negative { background: rgba(243, 139, 168, 0.14); color: #f38ba8; }
 
 .roster-bench-label {
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-size: 11px;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
   margin: 8px 0 2px;
 }
@@ -1298,8 +1283,8 @@ table.breakdown-table tr.total-row td:first-child {
   flex: none;
 }
 .weeks-left-card__icon svg { width: 22px; height: 22px; }
-.weeks-left-card__count { font-size: 22px; font-weight: 700; color: var(--text); }
-.weeks-left-card__label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px; }
+.weeks-left-card__count { font-size: 22px; font-weight: 600; color: var(--text); }
+.weeks-left-card__label { font-size: 11px; color: var(--text-muted); letter-spacing: 0.01em; margin-top: 2px; }
 
 .weeks-left-card.tier-green .weeks-left-card__icon { background: rgba(134, 217, 156, 0.16); color: #86d99c; }
 .weeks-left-card.tier-green::after { background: radial-gradient(circle, rgba(134, 217, 156, 0.16), transparent 70%); }
@@ -1431,3 +1416,24 @@ table.breakdown-table tr.total-row td:first-child {
   .app-header__row, .last-updated { max-width: 560px; margin-left: auto; margin-right: auto; }
   .bottom-nav { max-width: 560px; margin: 0 auto; left: 0; right: 0; }
 }
+
+/* ============================================================
+   UI polish pass 1 (additive)
+   ============================================================ */
+
+/* Scoreboard numerals: digits line up in score columns. Scoped on purpose:
+   Inter's tabular figures also widen hyphens, so records like "22-25" and
+   running text must stay out of it. */
+table.data-table td, table.breakdown-table td,
+.standings-row__pts, .mini-standings-card__score, .scoring-leaderboard-row__pts,
+.roster-row__points, .leader-card__points b { font-variant-numeric: tabular-nums; }
+
+/* Header: "Updated …" and "Weeks Left" read as one line */
+.last-updated, .app-header__countdown { display: inline; }
+.app-header__countdown:not(:empty)::before { content: " · "; color: var(--text-meta); font-weight: 400; }
+
+/* Streak icons (replace emoji) */
+.streak-icon { width: 18px; height: 18px; vertical-align: -2px; margin-left: 6px; flex: none; }
+.streak-icon--hot { stroke: var(--accent-light); }
+.streak-icon--cold { stroke: var(--text-muted); }
+.legend__item .streak-icon { width: 12px; height: 12px; margin: 0; vertical-align: 0; }

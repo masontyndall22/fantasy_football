@@ -19,14 +19,17 @@ function seasonYear(season) {
   return m ? Number(m[0]) : 0;
 }
 
-// Streak badge: looks at a manager's last 3 games in chronological order.
-// All wins → 🔥, all losses → 🧊, anything mixed → no badge.
+// Streak icons: look at a manager's last 3 games in chronological order.
+// All wins → flame, all losses → snowflake, anything mixed → no icon.
+const SVG_ATTRS = 'viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+const FLAME_ICON = `<svg class="streak-icon streak-icon--hot" ${SVG_ATTRS}><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>`;
+const SNOW_ICON = `<svg class="streak-icon streak-icon--cold" ${SVG_ATTRS}><path d="M12 3v18"></path><path d="m4.2 7.5 15.6 9"></path><path d="m4.2 16.5 15.6-9"></path></svg>`;
 function streakBadge(ownMatchupsChronological, name) {
   const last3 = ownMatchupsChronological.slice(-3);
   if (last3.length < 3) return "";
   const outcomes = last3.map(m => outcomeFor(m, name));
-  if (outcomes.every(o => o === "win")) return " 🔥";
-  if (outcomes.every(o => o === "loss")) return " 🧊";
+  if (outcomes.every(o => o === "win")) return FLAME_ICON;
+  if (outcomes.every(o => o === "loss")) return SNOW_ICON;
   return "";
 }
 
@@ -46,8 +49,8 @@ export function renderRivals(data) {
 
   slot.innerHTML = names.map(name => rivalCardHtml(name, names, matchups)).join("") + `
     <div class="legend">
-      <span class="legend__item">🔥 Won last 3</span>
-      <span class="legend__item">🧊 Lost last 3</span>
+      <span class="legend__item">${FLAME_ICON} Won last 3</span>
+      <span class="legend__item">${SNOW_ICON} Lost last 3</span>
     </div>`;
 
   names.forEach(name => {
