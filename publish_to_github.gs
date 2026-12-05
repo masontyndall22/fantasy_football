@@ -23,13 +23,15 @@ const MANAGER_ORDER = ['Ben', 'Caleb', 'Kyle', 'Mason'];
 function publishToGithub() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   const payload = buildDashboardJson_(ss);
-  commitFileToGithub_(JSON.stringify(payload, null, 2));
+  validatePayload_(payload);   // pipeline_hardening.gs — refuses to publish bad data
+  commitIfChanged_(payload);   // pipeline_hardening.gs — skips no-op commits
 }
  
 function onOpen() {
   SpreadsheetApp.getUi()
     .createMenu('The League')
     .addItem('Publish Now', 'publishToGithub')
+    .addItem('Run sync + publish', 'runPipelineNow')
     .addToUi();
 }
  
