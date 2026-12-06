@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:38:59.419Z",
+  "generatedAt": "2026-12-06T23:54:52.565Z",
   "managers": [
     {
       "name": "Ben",
@@ -11141,8 +11141,8 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 258,
-          "projectedPoints": 274.77,
+          "points": 258.8,
+          "projectedPoints": 274.87,
           "isStarter": true
         },
         {
@@ -11169,7 +11169,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 112.9,
-          "projectedPoints": 156.17,
+          "projectedPoints": 156.27,
           "isStarter": true
         },
         {
@@ -11178,7 +11178,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 36.3,
-          "projectedPoints": 92.69,
+          "projectedPoints": 92.59,
           "isStarter": true
         },
         {
@@ -11205,7 +11205,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 29.3,
-          "projectedPoints": 69.57,
+          "projectedPoints": 69.5,
           "isStarter": true
         },
         {
@@ -11232,7 +11232,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 44,
-          "projectedPoints": 82.72,
+          "projectedPoints": 82.65,
           "isStarter": true
         },
         {
@@ -11250,7 +11250,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 10,
-          "projectedPoints": 42.89,
+          "projectedPoints": 42.95,
           "isStarter": true
         },
         {
@@ -11423,7 +11423,7 @@
           "tag": "trade",
           "tagWeek": 6,
           "points": 143,
-          "projectedPoints": 200.39,
+          "projectedPoints": 200.49,
           "isStarter": true
         },
         {
@@ -11450,7 +11450,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 189.98,
-          "projectedPoints": 264.81,
+          "projectedPoints": 265.09,
           "isStarter": true
         },
         {
@@ -11486,7 +11486,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 107.1,
-          "projectedPoints": 178.26,
+          "projectedPoints": 178.17,
           "isStarter": true
         },
         {
@@ -11530,8 +11530,8 @@
           "name": "Denver Broncos",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 31,
-          "projectedPoints": 66.05,
+          "points": 28,
+          "projectedPoints": 65.99,
           "isStarter": true
         },
         {
@@ -11540,7 +11540,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 49,
-          "projectedPoints": 78.97,
+          "projectedPoints": 78.89,
           "isStarter": true
         }
       ],
@@ -11740,7 +11740,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 70.2,
-          "projectedPoints": 136.93,
+          "projectedPoints": 137,
           "isStarter": true
         },
         {
@@ -11776,7 +11776,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 38.6,
-          "projectedPoints": 101.5,
+          "projectedPoints": 101.58,
           "isStarter": true
         },
         {
@@ -11785,7 +11785,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 188.4,
-          "projectedPoints": 272.07,
+          "projectedPoints": 272.17,
           "isStarter": true
         },
         {
@@ -11794,7 +11794,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 147.6,
-          "projectedPoints": 246.06,
+          "projectedPoints": 245.93,
           "isStarter": true
         },
         {
@@ -11802,7 +11802,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 217.3,
+          "points": 220.3,
           "projectedPoints": 272.56,
           "isStarter": true
         },
@@ -11811,8 +11811,8 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 126,
-          "projectedPoints": 121.43,
+          "points": 123,
+          "projectedPoints": 120.97,
           "isStarter": true
         },
         {
@@ -11978,7 +11978,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 177.14,
-          "projectedPoints": 259.03,
+          "projectedPoints": 258.54,
           "isStarter": true
         },
         {
@@ -11996,7 +11996,7 @@
           "tag": "waiver",
           "tagWeek": 11,
           "points": 25,
-          "projectedPoints": 59.56,
+          "projectedPoints": 59.52,
           "isStarter": true
         },
         {
@@ -12005,7 +12005,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 111.2,
-          "projectedPoints": 152.94,
+          "projectedPoints": 152.91,
           "isStarter": true
         },
         {
@@ -12032,7 +12032,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 90.3,
-          "projectedPoints": 153.14,
+          "projectedPoints": 153.09,
           "isStarter": true
         },
         {
@@ -12040,8 +12040,8 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 58.7,
-          "projectedPoints": 128.3,
+          "points": 60.1,
+          "projectedPoints": 128.07,
           "isStarter": true
         },
         {
@@ -12068,7 +12068,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 155.6,
-          "projectedPoints": 232.82,
+          "projectedPoints": 232.53,
           "isStarter": true
         },
         {
@@ -12086,7 +12086,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 174.3,
-          "projectedPoints": 289.12,
+          "projectedPoints": 288.03,
           "isStarter": true
         },
         {
@@ -12104,7 +12104,7 @@
           "tag": "waiver",
           "tagWeek": 11,
           "points": 119,
-          "projectedPoints": 119.3,
+          "projectedPoints": 119.25,
           "isStarter": true
         },
         {
