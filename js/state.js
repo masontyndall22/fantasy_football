@@ -47,6 +47,7 @@ export const state = {
   summaryOpen: false,
   flippedBios: {},
   expandedRival: {},
+  expandedRoasts: {},
   recordsOpen: true,
   fantasyHistoryOpen: true,
   leagueHistoryOpen: true,

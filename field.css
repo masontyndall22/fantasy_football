@@ -1,0 +1,306 @@
+/* ============================================================
+   THE LEAGUE — "Field" theme
+   Loaded after styles.css. Dark field green, one first-down yellow
+   accent, red only for last place / bad news, green only for wins and
+   A grades. Big cards (leader, leaderboard) get yard lines; the page
+   background gets faint sideline hash marks.
+   To roll back to Nocturne: remove the <link> to this file in index.html.
+   ============================================================ */
+:root {
+  --bg: #0f1512;
+  --card: #161f1a;
+  --surface: #161f1a;
+  --surface-2: #1c2721;
+  --line: rgba(236, 241, 237, 0.07);
+
+  --text: #ecf1ed;
+  --text-muted: #b3beb6;
+  --text-meta: #7f8c83;
+
+  --accent: #f2cc0c;
+  --accent-light: #f2cc0c;
+  --accent-muted: #b3beb6;
+  --accent-dark: rgba(242, 204, 12, 0.12);
+  --accent-dark-2: rgba(242, 204, 12, 0.35);
+
+  --edge: rgba(236, 241, 237, 0.08);
+  --edge-subtle: rgba(236, 241, 237, 0.06);
+  --hairline: rgba(236, 241, 237, 0.08);
+  --hairline-soft: rgba(236, 241, 237, 0.06);
+
+  --gold: #f2cc0c;
+  --wrong: #e25a52;
+  --win: #5fbf7a;
+
+  --lift: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  --drop: none;
+
+  --yard-lines:
+    repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), var(--line) calc(10% - 1px) 10%),
+    repeating-linear-gradient(90deg, transparent 0 calc(2% - 1px), rgba(236, 241, 237, 0.05) calc(2% - 1px) 2%) top / 100% 6px no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 calc(2% - 1px), rgba(236, 241, 237, 0.05) calc(2% - 1px) 2%) bottom / 100% 6px no-repeat;
+}
+
+/* Inter's optical sizing gives the large names a tighter display cut */
+html, body { font-optical-sizing: auto; }
+::selection { background: var(--accent); color: #1a1400; }
+:focus-visible { outline-color: var(--accent); }
+
+/* ---------- Page background: faint sideline hash marks ---------- */
+body {
+  background-color: var(--bg);
+  background-image:
+    repeating-linear-gradient(180deg, rgba(236, 241, 237, 0.09) 0 1px, transparent 1px 60px),
+    repeating-linear-gradient(180deg, rgba(236, 241, 237, 0.06) 0 1px, transparent 1px 12px),
+    repeating-linear-gradient(180deg, rgba(236, 241, 237, 0.09) 0 1px, transparent 1px 60px),
+    repeating-linear-gradient(180deg, rgba(236, 241, 237, 0.06) 0 1px, transparent 1px 12px);
+  background-size: 14px 100%, 7px 100%, 14px 100%, 7px 100%;
+  background-position: 2px 0, 2px 0, calc(100% - 2px) 0, calc(100% - 2px) 0;
+  background-repeat: no-repeat;
+}
+
+/* ---------- Header ---------- */
+.app-header {
+  background: rgba(15, 21, 18, 0.94);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 0 var(--line);
+}
+.app-header__mark { width: 36px; height: 36px; opacity: 0.92; }
+.app-header__title { font-family: var(--font); font-size: 24px; font-weight: 600; letter-spacing: -0.015em; }
+.last-updated, .app-header__countdown { color: var(--text-meta); }
+.refresh-btn { width: 40px; height: 40px; border-radius: 12px; background: var(--card); }
+.refresh-btn svg { stroke: var(--text-muted); }
+
+/* ---------- Section labels ---------- */
+.section-label { color: var(--text-meta); letter-spacing: 0.1em; }
+
+/* ---------- Generic surfaces: flat field-green cards, no rings ---------- */
+.on-notice, .preseason-card, .mini-standings-card, .weekly-update-card,
+.bio-card, .table-card, .playoff-card, .rival-card, .stat-card,
+.roster-face, .scoring-flip-face, .collapsible-body, .empty-state,
+.weeks-left-card, .scoring-leaderboard-row {
+  background: var(--card);
+  box-shadow: var(--lift);
+}
+
+/* ---------- Home: leader card on the turf ---------- */
+.leader-card {
+  background: var(--card);
+  box-shadow: var(--lift);
+  border-radius: 18px;
+  padding: 20px 20px 16px;
+}
+.leader-card::before {
+  /* yard lines + hash marks instead of the gold side bar */
+  top: 0; bottom: 0; left: 0; right: 0;
+  width: auto;
+  border-radius: inherit;
+  background: var(--yard-lines);
+  pointer-events: none;
+}
+.leader-card > * { position: relative; }
+.leader-card__eyebrow { color: var(--accent); }
+.leader-card__trophy { fill: var(--accent); }
+.leader-card__name { font-size: 44px; font-weight: 600; letter-spacing: -0.025em; margin: 8px 0 6px; line-height: 1.05; }
+.leader-card__points { color: var(--text-muted); font-size: 14px; }
+.leader-card__points b { color: var(--text); font-size: 18px; }
+
+/* Race strip */
+.race { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+.race__track { position: relative; height: 28px; margin: 0 12px; }
+.race__track::before {
+  content: ""; position: absolute; left: -12px; right: -12px; top: 13px; height: 2px;
+  border-radius: 2px; background: rgba(236, 241, 237, 0.08);
+}
+.race__dot {
+  position: absolute; top: 2px; width: 24px; height: 24px; margin-left: -12px;
+  border-radius: 50%; background: var(--surface-2);
+  box-shadow: 0 0 0 2px var(--card), inset 0 0 0 1px rgba(236, 241, 237, 0.25);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 600; color: var(--text-muted);
+}
+.race__dot.is-leader { background: var(--accent); color: #1a1400; box-shadow: 0 0 0 2px var(--card); z-index: 1; }
+.race__dot.is-last { color: var(--wrong); box-shadow: 0 0 0 2px var(--card), inset 0 0 0 1px rgba(226, 90, 82, 0.7); }
+.race__safe { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--accent); opacity: 0.85; }
+.race__labels { position: relative; height: 14px; margin: 6px 12px 0; font-size: 11px; color: var(--text-meta); font-variant-numeric: tabular-nums; }
+.race__safe-label { position: absolute; top: 0; transform: translateX(-50%); color: var(--accent); white-space: nowrap; }
+
+/* Mini standings cards */
+.mini-standings-row { gap: 8px; }
+.mini-standings-card {
+  display: grid; grid-template-columns: 1fr; padding: 12px 12px 11px; border-radius: 14px;
+}
+.mini-standings-card__fill, .mini-standings-card__accent { display: none; }
+.mini-standings-card__name { font-size: 13px; font-weight: 400; color: var(--text-muted); }
+.mini-standings-card__score { font-size: 24px; font-weight: 600; margin: 4px 0 0; line-height: 1.1; letter-spacing: -0.01em; }
+.mini-standings-card__back { font-size: 11px; color: var(--text-meta); margin-top: 2px; font-variant-numeric: tabular-nums; }
+.mini-standings-card.is-last { box-shadow: var(--lift), inset 0 0 0 1px rgba(226, 90, 82, 0.4); }
+.mini-standings-card.is-last .mini-standings-card__back { color: var(--wrong); }
+
+/* Dog watch */
+.on-notice { border-radius: 14px; padding: 13px 16px; }
+.on-notice__head svg { stroke: var(--wrong); }
+.on-notice__title { color: var(--wrong); }
+.on-notice__body { color: var(--text); }
+
+/* Summary card */
+.preseason-card { border-radius: 14px; }
+.preseason-card__icon { background: var(--surface-2); color: var(--text-muted); }
+
+/* Weekly update: roasts sit on the field, dashed dividers, grade circles */
+.weekly-update-list { gap: 0; }
+.weekly-update-card {
+  background: none; box-shadow: none; border-radius: 0;
+  padding: 16px 0 10px; gap: 14px;
+}
+.weekly-update-card + .weekly-update-card { border-top: 1px dashed rgba(236, 241, 237, 0.1); }
+.weekly-update-card::before { display: none; }
+.weekly-update-card__badge {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: none !important; box-shadow: inset 0 0 0 1.5px currentColor; font-size: 13px;
+}
+.weekly-update-card.tier-a .weekly-update-card__badge { color: var(--win); }
+.weekly-update-card.tier-b .weekly-update-card__badge { color: var(--text); }
+.weekly-update-card.tier-c .weekly-update-card__badge { color: var(--accent); }
+.weekly-update-card.tier-d .weekly-update-card__badge { color: var(--wrong); }
+.weekly-update-card__name { font-size: 15px; margin: 2px 0 4px; }
+.weekly-update-card__roast { font-size: 14px; line-height: 1.55; color: var(--text-muted); }
+.weekly-update-card__roast.is-clamped {
+  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+}
+.weekly-update-card__more {
+  appearance: none; border: 0; background: none; cursor: pointer;
+  padding: 8px 0 2px; min-height: 36px;
+  font: 500 13px var(--font); color: var(--accent);
+}
+
+/* ---------- Bottom nav: yellow pill behind the active icon ---------- */
+.bottom-nav { background: rgba(12, 17, 14, 0.96); border-top-color: var(--line); }
+.nav-btn { color: var(--text-meta); min-height: 52px; justify-content: center; }
+.nav-btn svg { width: 22px; height: 22px; padding: 3px 14px; box-sizing: content-box; border-radius: 999px; transition: background-color 0.15s ease-out; }
+.nav-btn.is-active { color: var(--text); }
+.nav-btn.is-active svg { stroke: var(--accent); background: rgba(242, 204, 12, 0.1); }
+
+/* ---------- Scoring ---------- */
+.weeks-left-card { border-radius: 16px; }
+.weeks-left-card::after { display: none; }
+
+.scoring-flip-face { border-radius: 18px; }
+.scoring-flip-face:has(.scoring-leaderboard-list) { background-image: var(--yard-lines); }
+.scoring-leaderboard-list { gap: 4px; }
+.scoring-leaderboard-row { background: none; box-shadow: none; height: 48px; padding: 0 8px; }
+.scoring-leaderboard-row__track { position: absolute; top: 6px; bottom: 6px; left: 0; right: 64px; z-index: 0; }
+.scoring-leaderboard-row__fill {
+  z-index: 0; border-radius: 0 8px 8px 0;
+  background: rgba(236, 241, 237, 0.09); box-shadow: none;
+}
+.scoring-leaderboard-row.is-first .scoring-leaderboard-row__fill {
+  background: linear-gradient(90deg, rgba(242, 204, 12, 0.10), rgba(242, 204, 12, 0.28)); box-shadow: none;
+}
+.scoring-leaderboard-row:last-child .scoring-leaderboard-row__fill { background: rgba(226, 90, 82, 0.16); }
+.scoring-leaderboard-row__safe-marker {
+  top: -6px; bottom: -6px; width: 2px; margin-left: -1px; border-left: 0;
+  background: var(--accent); opacity: 0.9; z-index: 1;
+}
+.scoring-leaderboard-row__name { font-size: 15px; padding-left: 8px; }
+.scoring-leaderboard-row__pts { font-size: 18px; width: 56px; text-align: right; }
+.scoring-safe-legend { justify-content: space-between; padding: 0 8px; font-size: 12px; color: var(--text-meta); }
+.scoring-safe-legend > span { display: inline-flex; align-items: center; gap: 8px; }
+.scoring-safe-legend__swatch { width: 10px; height: 2px; border: 0; border-radius: 2px; background: var(--accent); }
+.scoring-caption { color: var(--text-meta); }
+
+.pillar-tabs { background: var(--card); box-shadow: var(--lift); }
+.pillar-tab { color: var(--text-meta); }
+.pillar-tab.is-active { background: var(--surface-2); color: var(--text); box-shadow: inset 0 -2px 0 var(--accent); }
+
+table.data-table th, table.breakdown-table th { color: var(--text-meta); }
+table.data-table td { border-top-color: var(--line); }
+table.data-table td.pts { color: var(--text); }
+table.data-table tbody tr:first-child td { background: rgba(242, 204, 12, 0.05); }
+table.data-table tbody tr:first-child td.pts { color: var(--accent); }
+
+/* ---------- Bios ---------- */
+.bio-card { border-radius: 18px; }
+.bio-card.is-champion { background: var(--card); box-shadow: inset 0 0 0 1px rgba(242, 204, 12, 0.45), 0 0 24px -8px rgba(242, 204, 12, 0.25); }
+.bio-flip-inner .bio-card:nth-child(2).is-champion { background: var(--card); }
+.bio-card__champion-badge { background: var(--accent); color: #1a1400; box-shadow: none; }
+.bio-card__champion-badge svg { fill: #1a1400; }
+.bio-card__avatar { border-radius: 50%; background: var(--surface-2); color: var(--text); box-shadow: inset 0 0 0 1px rgba(236, 241, 237, 0.12); }
+.bio-card__name { font-size: 20px; font-weight: 600; }
+.bio-card__team { color: var(--text-meta); }
+.bio-card__trophies svg { fill: var(--accent); }
+.bio-card__stats { justify-content: space-between; column-gap: 8px; padding: 14px 0; border-color: var(--line); }
+.bio-card__stat-num, .bio-card__stat-num.is-lifetime { color: var(--text); font-size: 19px; }
+.bio-card__row { display: grid; grid-template-columns: 104px 1fr; font-size: 14px; line-height: 1.6; }
+.bio-card__row span.label { color: var(--text-meta); }
+.bio-card__flip-hint {
+  display: flex; justify-content: space-between; align-items: center; text-align: left;
+  min-height: 44px; margin-top: 4px; border-top: 1px solid var(--line);
+  font-size: 13px; color: var(--text-muted);
+}
+.career-stat-row__value { color: var(--text); }
+
+/* ---------- Rivals ---------- */
+.rival-card { border-radius: 18px; padding: 16px 18px 6px; }
+.rival-card__head { align-items: flex-start; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.rival-card__name { font-size: 20px; font-weight: 600; }
+.rival-card__record { font-size: 26px; font-weight: 600; color: var(--text); }
+.rival-form { display: flex; gap: 4px; align-items: center; margin-top: 6px; }
+.rival-form i { width: 8px; height: 8px; border-radius: 50%; background: rgba(236, 241, 237, 0.15); }
+.rival-form i.is-w, .legend-dot.is-w { background: var(--win); }
+.rival-form i.is-l, .legend-dot.is-l { background: var(--wrong); }
+.rival-form span { font-size: 11px; color: var(--text-meta); margin-left: 6px; }
+.rival-card__opponents { border-top: 0; margin-top: 6px; padding-top: 0; gap: 0; }
+.rival-opponent-row {
+  display: grid; grid-template-columns: 84px 1fr 48px; gap: 12px; align-items: center;
+  height: 36px; font-size: 14px; color: var(--text-muted);
+}
+.rival-share { height: 6px; border-radius: 3px; background: rgba(226, 90, 82, 0.22); overflow: hidden; }
+.rival-share i { display: block; height: 100%; background: var(--win); opacity: 0.75; }
+.rival-opponent-row span.rival-opponent-row__rec { text-align: right; color: var(--text-muted); font-weight: 400; }
+.rival-opponent-row span.rival-opponent-row__rec.is-up { color: var(--text); font-weight: 600; }
+.rival-card__toggle { min-height: 44px; margin-top: 6px; border-top: 1px solid var(--line); font-size: 13px; color: var(--text-muted); }
+.matchup-row__scores .is-winner { color: var(--text); }
+.legend { flex-wrap: wrap; color: var(--text-meta); }
+.legend-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+
+/* ---------- History ---------- */
+.collapsible-toggle { color: var(--text-meta); }
+.collapsible-body { border-radius: 18px; }
+
+/* Records: one list instead of a tile grid */
+.records-grid { display: block; }
+.collapsible-body .record-card {
+  display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: 12px;
+  align-items: center; min-height: 60px; padding: 10px 0;
+  background: none; box-shadow: none; border-radius: 0;
+}
+.records-grid .record-card + .record-card { border-top: 1px solid var(--line); }
+.records-grid + .records-grid { border-top: 1px solid var(--line); }
+.record-card__label { grid-column: 1; grid-row: 1; font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--text); }
+.record-card__sub { grid-column: 1; grid-row: 2; font-size: 12px; color: var(--text-meta); }
+.record-card__value { grid-column: 2; grid-row: 1 / 3; margin: 0; font-size: 22px; color: var(--accent); text-align: right; }
+.record-card__value.is-low, .record-card__value.is-punishment { color: var(--wrong); filter: none; }
+
+/* Season timeline */
+.timeline::before { background: var(--line); }
+.timeline-item::before { background: var(--accent); box-shadow: 0 0 0 3px var(--card); }
+.timeline-item__season { color: var(--text-muted); }
+.timeline-item__champ .score, .timeline-item__meta { color: var(--text-meta); }
+.timeline-item__punishment { background: var(--surface-2); color: var(--text-muted); border-radius: 10px; }
+
+.fantasy-year-card__label { color: var(--text-muted); }
+.fantasy-year-row { border-top-color: var(--line); }
+.fantasy-year-row__place.is-gold { color: var(--accent); }
+
+/* ---------- Leftover Nocturne colors on secondary surfaces ---------- */
+.bio-flip-inner .bio-card:nth-child(2),
+.bio-flip-inner .bio-card:nth-child(2).is-champion { background: var(--card); }
+.year-review-overlay { background: var(--bg); }
+.grade-badge { background: var(--card); }
+.grade-badge__note { color: var(--text-muted); }
+.stat-card__sub.is-positive, .delta-pill.is-positive { color: var(--win); }
+.delta-pill.is-positive { background: rgba(95, 191, 122, 0.14); }
+.weeks-left-card.tier-purple .weeks-left-card__icon { background: var(--accent-dark); color: var(--accent); }
+.weekly-update-card.tier-b::before { background: var(--text); }

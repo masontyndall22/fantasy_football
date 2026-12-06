@@ -125,8 +125,10 @@ function renderLeaderboardFlipCard(managers) {
     const pct = Math.min(100, Math.max(4, (m.totalStandingsPoints / MAX_STANDINGS_POINTS) * 100));
     return `
       <div class="scoring-leaderboard-row ${i === 0 ? "is-first" : ""}">
-        <div class="scoring-leaderboard-row__fill" style="width:${pct}%"></div>
-        <div class="scoring-leaderboard-row__safe-marker" style="left:${safeLeftPct}%"></div>
+        <div class="scoring-leaderboard-row__track">
+          <div class="scoring-leaderboard-row__fill" style="width:${pct}%"></div>
+          <div class="scoring-leaderboard-row__safe-marker" style="left:${safeLeftPct}%"></div>
+        </div>
         <div class="scoring-leaderboard-row__name">${escapeHtml(m.name)}</div>
         <div class="scoring-leaderboard-row__pts">${fmt(m.totalStandingsPoints)}</div>
       </div>`;
@@ -134,7 +136,7 @@ function renderLeaderboardFlipCard(managers) {
 
   const frontHtml = `
     <div class="scoring-leaderboard-list">${rowsHtml}</div>
-    <div class="scoring-safe-legend"><span class="scoring-safe-legend__swatch"></span>Safe Score (${SAFE_SCORE} pts)</div>
+    <div class="scoring-safe-legend"><span><span class="scoring-safe-legend__swatch"></span>Safe Score (${SAFE_SCORE} pts)</span><span>${ranked.filter(m => m.totalStandingsPoints >= SAFE_SCORE).length} of ${ranked.length} past it</span></div>
     <div class="scoring-caption">Tap to see full breakdown</div>
   `;
   const backHtml = `

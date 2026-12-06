@@ -19,19 +19,6 @@ function seasonYear(season) {
   return m ? Number(m[0]) : 0;
 }
 
-// Streak icons: look at a manager's last 3 games in chronological order.
-// All wins → flame, all losses → snowflake, anything mixed → no icon.
-const SVG_ATTRS = 'viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
-const FLAME_ICON = `<svg class="streak-icon streak-icon--hot" ${SVG_ATTRS}><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>`;
-const SNOW_ICON = `<svg class="streak-icon streak-icon--cold" ${SVG_ATTRS}><path d="M12 3v18"></path><path d="m4.2 7.5 15.6 9"></path><path d="m4.2 16.5 15.6-9"></path></svg>`;
-function streakBadge(ownMatchupsChronological, name) {
-  const last3 = ownMatchupsChronological.slice(-3);
-  if (last3.length < 3) return "";
-  const outcomes = last3.map(m => outcomeFor(m, name));
-  if (outcomes.every(o => o === "win")) return FLAME_ICON;
-  if (outcomes.every(o => o === "loss")) return SNOW_ICON;
-  return "";
-}
 
 export function renderRivals(data) {
   const names = (data.managers || []).map(m => m.name);
@@ -48,10 +35,7 @@ export function renderRivals(data) {
   }
 
   slot.innerHTML = names.map(name => rivalCardHtml(name, names, matchups)).join("") + `
-    <div class="legend">
-      <span class="legend__item">${FLAME_ICON} Won last 3</span>
-      <span class="legend__item">${SNOW_ICON} Lost last 3</span>
-    </div>`;
+    <div class="legend"><span class="legend__item"><i class="legend-dot is-w"></i>Win</span><span class="legend__item"><i class="legend-dot is-l"></i>Loss</span><span class="legend__item">Bars show all-time win share</span></div>`;
 
   names.forEach(name => {
     const toggle = $(`#rivalToggle-${cssId(name)}`);
@@ -84,12 +68,19 @@ function rivalCardHtml(name, allNames, matchups) {
     if (yearDiff !== 0) return yearDiff;
     return (Number(a.week) || 0) - (Number(b.week) || 0);
   });
-  const recordWithStreak = totalRecord + streakBadge(chronological, name);
+  const recordWithStreak = totalRecord; // streak now shown as the last-5 form dots
+  const formHtml = chronological.slice(-5).map(m => {
+    const o = outcomeFor(m, name);
+    return `<i class="${o === "win" ? "is-w" : o === "loss" ? "is-l" : "is-t"}"></i>`;
+  }).join("");
 
   const opponentRowsHtml = allNames.filter(n => n !== name).map(opp => {
     const rec = byOpponent[opp] || { wins: 0, losses: 0, ties: 0 };
     const recStr = rec.ties > 0 ? `${rec.wins}-${rec.losses}-${rec.ties}` : `${rec.wins}-${rec.losses}`;
-    return `<div class="rival-opponent-row"><span>vs ${escapeHtml(opp)}</span><span>${recStr}</span></div>`;
+    const games = rec.wins + rec.losses;
+    const share = games ? Math.round((rec.wins / games) * 100) : 50;
+    const lead = rec.wins > rec.losses ? "is-up" : rec.wins < rec.losses ? "is-down" : "";
+    return `<div class="rival-opponent-row"><span>vs ${escapeHtml(opp)}</span><span class="rival-share" aria-hidden="true"><i style="width:${share}%"></i></span><span class="rival-opponent-row__rec ${lead}">${recStr}</span></div>`;
   }).join("");
 
   const expanded = !!state.expandedRival[name];
@@ -120,7 +111,10 @@ function rivalCardHtml(name, allNames, matchups) {
   return `
     <div class="rival-card">
       <div class="rival-card__head">
-        <div class="rival-card__name">${escapeHtml(name)}</div>
+        <div>
+          <div class="rival-card__name">${escapeHtml(name)}</div>
+          ${formHtml ? `<div class="rival-form" aria-label="Last ${Math.min(5, chronological.length)} games">${formHtml}<span>Last ${Math.min(5, chronological.length)}</span></div>` : ""}
+        </div>
         <div class="rival-card__record">${recordWithStreak}</div>
       </div>
       <div class="rival-card__opponents">${opponentRowsHtml}</div>

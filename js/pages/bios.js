@@ -60,7 +60,7 @@ export function renderBios(data) {
 
     const frontHtml = `
       <div class="bio-face bio-face--front">
-        ${isChampion ? `<div class="bio-card__champion-badge">${TROPHY_SVG}Current Champion</div>` : ""}
+        ${isChampion ? `<div class="bio-card__champion-badge">${TROPHY_SVG}Defending champion</div>` : ""}
         <div class="bio-card__head">
           <div class="bio-card__avatar">${escapeHtml((b.manager || "?").slice(0, 1).toUpperCase())}</div>
           <div style="flex:1">
@@ -70,16 +70,16 @@ export function renderBios(data) {
           ${wins > 0 ? `<div class="bio-card__trophies">${TROPHY_SVG.repeat(wins)}</div>` : ""}
         </div>
         <div class="bio-card__stats">
-          <div><div class="bio-card__stat-num">${fmt(b.leagueWins)}</div><div class="bio-card__stat-label">Wins</div></div>
-          <div><div class="bio-card__stat-num">${fmt(b.leagueLosses)}</div><div class="bio-card__stat-label">Losses</div></div>
+          <div><div class="bio-card__stat-num">${fmt(b.leagueWins)}</div><div class="bio-card__stat-label">Titles</div></div>
+          <div><div class="bio-card__stat-num">${fmt(b.leagueLosses)}</div><div class="bio-card__stat-label">Last place</div></div>
           <div><div class="bio-card__stat-num">${fmt(b.averagePlace)}</div><div class="bio-card__stat-label">Avg Place</div></div>
           <div><div class="bio-card__stat-num is-lifetime">${fmt(b.cumulativeScore)}</div><div class="bio-card__stat-label">Lifetime</div></div>
           <div><div class="bio-card__stat-num is-lifetime">${escapeHtml(b.allTimeRecord || "—")}</div><div class="bio-card__stat-label">Record</div></div>
         </div>
-        <div class="bio-card__row"><span class="label">Strength — </span><span class="value">${escapeHtml(b.strength || "—")}</span></div>
-        <div class="bio-card__row"><span class="label">Weakness — </span><span class="value">${escapeHtml(b.weakness || "—")}</span></div>
-        <div class="bio-card__row"><span class="label">Punishments served — </span><span class="value">${escapeHtml(b.punishmentsDone || "—")}</span></div>
-        <div class="bio-card__flip-hint">Tap for career highs &amp; lows</div>
+        <div class="bio-card__row"><span class="label">Strength</span><span class="value">${escapeHtml(b.strength || "—")}</span></div>
+        <div class="bio-card__row"><span class="label">Weakness</span><span class="value">${escapeHtml(b.weakness || "—")}</span></div>
+        <div class="bio-card__row"><span class="label">Punishments</span><span class="value">${escapeHtml(b.punishmentsDone || "—")}</span></div>
+        <div class="bio-card__flip-hint"><span>Career highs &amp; lows</span><span aria-hidden="true">›</span></div>
       </div>`;
 
     const backRowsHtml = careerStats.map(cs => {
@@ -99,7 +99,7 @@ export function renderBios(data) {
       <div class="bio-face bio-face--back">
         <div class="bio-card__back-title">Career Stats</div>
         <div class="career-stat-list ${gridClass}">${backRowsHtml}</div>
-        <div class="bio-card__flip-hint">Tap to flip back</div>
+        <div class="bio-card__flip-hint"><span>Back to bio</span><span aria-hidden="true">‹</span></div>
       </div>`;
 
     return `
