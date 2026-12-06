@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:24:33.525Z",
+  "generatedAt": "2026-12-06T22:39:20.877Z",
   "managers": [
     {
       "name": "Ben",
@@ -11141,7 +11141,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 252.4,
+          "points": 254.8,
           "projectedPoints": 274.79,
           "isStarter": true
         },
@@ -11530,7 +11530,7 @@
           "name": "Denver Broncos",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 28,
+          "points": 29,
           "projectedPoints": 66.05,
           "isStarter": true
         },
@@ -11802,7 +11802,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 214.9,
+          "points": 217.3,
           "projectedPoints": 272.56,
           "isStarter": true
         },
