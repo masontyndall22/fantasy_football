@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:10:46.145Z",
+  "generatedAt": "2026-12-06T22:24:33.525Z",
   "managers": [
     {
       "name": "Ben",
@@ -11141,7 +11141,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 252,
+          "points": 252.4,
           "projectedPoints": 274.79,
           "isStarter": true
         },
@@ -11811,7 +11811,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 128,
+          "points": 129,
           "projectedPoints": 121.43,
           "isStarter": true
         },
@@ -12040,7 +12040,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 52,
+          "points": 58.1,
           "projectedPoints": 128.25,
           "isStarter": true
         },
