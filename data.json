@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:25:31.096Z",
+  "generatedAt": "2026-12-06T20:40:17.977Z",
   "managers": [
     {
       "name": "Ben",
@@ -11115,7 +11115,7 @@
           "tag": "waiver",
           "tagWeek": 13,
           "points": 0,
-          "projectedPoints": 95.19,
+          "projectedPoints": 95.2,
           "isStarter": true
         },
         {
@@ -11123,7 +11123,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 199.78,
+          "points": 201.42,
           "projectedPoints": 296.23,
           "isStarter": true
         },
@@ -11150,7 +11150,7 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 352.8,
+          "points": 352.9,
           "projectedPoints": 438.48,
           "isStarter": true
         },
@@ -11159,7 +11159,7 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 150,
+          "points": 151.3,
           "projectedPoints": 247.55,
           "isStarter": true
         },
@@ -11168,7 +11168,7 @@
           "name": "Emeka Egbuka",
           "tag": "kept",
           "tagWeek": null,
-          "points": 109.9,
+          "points": 111.5,
           "projectedPoints": 156.09,
           "isStarter": true
         },
@@ -11231,7 +11231,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 44,
+          "points": 45,
           "projectedPoints": 82.72,
           "isStarter": true
         },
@@ -11258,7 +11258,7 @@
           "name": "Jake Bates",
           "tag": "kept",
           "tagWeek": null,
-          "points": 102,
+          "points": 105,
           "projectedPoints": 141.12,
           "isStarter": true
         }
@@ -11413,7 +11413,7 @@
           "name": "Jordan Love",
           "tag": "waiver",
           "tagWeek": 5,
-          "points": 141.44,
+          "points": 142.76,
           "projectedPoints": 230.78,
           "isStarter": true
         },
@@ -11422,7 +11422,7 @@
           "name": "Bucky Irving",
           "tag": "trade",
           "tagWeek": 6,
-          "points": 139.6,
+          "points": 140.2,
           "projectedPoints": 200.43,
           "isStarter": true
         },
@@ -11458,7 +11458,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 174.1,
+          "points": 176.8,
           "projectedPoints": 228.17,
           "isStarter": true
         },
@@ -11467,7 +11467,7 @@
           "name": "Ladd McConkey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 72.7,
+          "points": 74.5,
           "projectedPoints": 157.75,
           "isStarter": true
         },
@@ -11494,7 +11494,7 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 228.2,
+          "points": 231.9,
           "projectedPoints": 307.19,
           "isStarter": true
         },
@@ -11730,7 +11730,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 264.2,
+          "points": 267.4,
           "projectedPoints": 345.76,
           "isStarter": true
         },
@@ -11739,7 +11739,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 67.7,
+          "points": 70.1,
           "projectedPoints": 136.95,
           "isStarter": true
         },
@@ -11749,7 +11749,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 34.9,
-          "projectedPoints": 119.13,
+          "projectedPoints": 119.12,
           "isStarter": true
         },
         {
@@ -11977,7 +11977,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 170.14,
+          "points": 171.02,
           "projectedPoints": 259.02,
           "isStarter": true
         },
@@ -11986,7 +11986,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 175.34,
+          "points": 177.46,
           "projectedPoints": 286.37,
           "isStarter": true
         },
@@ -12041,7 +12041,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 51,
-          "projectedPoints": 128.22,
+          "projectedPoints": 128.26,
           "isStarter": true
         },
         {
@@ -12067,7 +12067,7 @@
           "name": "Luther Burden",
           "tag": "kept",
           "tagWeek": null,
-          "points": 152.7,
+          "points": 154,
           "projectedPoints": 232.81,
           "isStarter": true
         },
