@@ -179,25 +179,8 @@ function renderWeeklyUpdate(data) {
         <div class="weekly-update-card__badge">${escapeHtml(grade || "?")}</div>
         <div>
           <div class="weekly-update-card__name">${escapeHtml(w.manager)}</div>
-          <div class="weekly-update-card__roast ${state.expandedRoasts[w.manager] ? "" : "is-clamped"}">${formatRichText(text)}</div>
-          <button type="button" class="weekly-update-card__more" data-manager="${escapeHtml(w.manager)}">${state.expandedRoasts[w.manager] ? "Show less" : "Read more"}</button>
+          <div class="weekly-update-card__roast">${formatRichText(text)}</div>
         </div>
       </div>`;
   }).join("");
-
-  // Hide "Read more" on roasts short enough to fit, then wire the toggles.
-  // Toggles mutate classes in place (no re-render), same as the flip cards.
-  list.querySelectorAll(".weekly-update-card__more").forEach(btn => {
-    const roast = btn.previousElementSibling;
-    // (Skip the check while Home is hidden: everything measures 0 then.)
-    if (roast.clientHeight > 0 && roast.classList.contains("is-clamped") && roast.scrollHeight <= roast.clientHeight + 2) {
-      btn.hidden = true;
-    }
-    btn.onclick = () => {
-      const name = btn.dataset.manager;
-      state.expandedRoasts[name] = !state.expandedRoasts[name];
-      roast.classList.toggle("is-clamped", !state.expandedRoasts[name]);
-      btn.textContent = state.expandedRoasts[name] ? "Show less" : "Read more";
-    };
-  });
 }
