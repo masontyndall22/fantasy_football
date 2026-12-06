@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:40:38.099Z",
+  "generatedAt": "2026-12-06T19:54:47.699Z",
   "managers": [
     {
       "name": "Ben",
@@ -11123,7 +11123,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 198.86,
+          "points": 199.38,
           "projectedPoints": 296.23,
           "isStarter": true
         },
@@ -11413,7 +11413,7 @@
           "name": "Jordan Love",
           "tag": "waiver",
           "tagWeek": 5,
-          "points": 126.48,
+          "points": 128.6,
           "projectedPoints": 230.78,
           "isStarter": true
         },
@@ -11458,7 +11458,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 170.2,
+          "points": 172,
           "projectedPoints": 228.17,
           "isStarter": true
         },
@@ -11476,7 +11476,7 @@
           "name": "Stefon Diggs",
           "tag": "waiver",
           "tagWeek": 7,
-          "points": 66.2,
+          "points": 69.3,
           "projectedPoints": 139.96,
           "isStarter": true
         },
@@ -11721,7 +11721,7 @@
           "name": "Kaelon Black",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 48.4,
+          "points": 48.9,
           "projectedPoints": 77.76,
           "isStarter": true
         },
@@ -11739,7 +11739,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 63.3,
+          "points": 66.1,
           "projectedPoints": 136.95,
           "isStarter": true
         },
@@ -12013,7 +12013,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 119.7,
+          "points": 120.9,
           "projectedPoints": 184.69,
           "isStarter": true
         },
