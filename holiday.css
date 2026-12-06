@@ -36,7 +36,8 @@
     radial-gradient(20px 8px at 88% 100%, rgba(255,255,255,.18), transparent 70%);
 }
 
-/* ---- Candy-cane Safe Score line on Scoring ---- */
+/* ---- Candy-cane Safe Score line (Scoring leaderboard + Home race strip) ---- */
+.is-holiday .race__safe,
 .is-holiday .scoring-leaderboard-row__safe-marker {
   width: 4px;
   margin-left: -2px;
@@ -44,6 +45,7 @@
   background: repeating-linear-gradient(135deg, #f4f1ea 0 3px, #d93a3a 3px 6px);
   opacity: 0.9;
 }
+.is-holiday .race__safe-label { color: #f2786f; }
 .is-holiday .scoring-safe-legend__swatch {
   width: 14px; height: 4px; border: 0; border-radius: 2px;
   background: repeating-linear-gradient(135deg, #f4f1ea 0 3px, #d93a3a 3px 6px);

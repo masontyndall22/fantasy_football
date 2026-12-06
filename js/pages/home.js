@@ -21,6 +21,7 @@ export function renderHome(data) {
     <div class="leader-card__points"><b>${fmt(leader.totalStandingsPoints)}</b> standings points${
       isTied ? " — tied with the field" : ` — ${fmt(leader.totalStandingsPoints - ranked[1].totalStandingsPoints)} clear of 2nd`
     }</div>
+    ${raceStripHtml_(ranked)}
   `;
 
   const onNoticeSlot = $("#onNoticeSlot");
@@ -43,6 +44,32 @@ export function renderHome(data) {
   renderWeeklyUpdate(data);
 }
 
+// ---------------- Race strip (leader card) ----------------
+// All four managers as dots on one line, scaled by standings points, with
+// the Safe Score marked — same SAFE_SCORE the Scoring leaderboard uses.
+const SAFE_SCORE = 22;
+
+function raceStripHtml_(ranked) {
+  if (ranked.length < 2) return "";
+  const pts = ranked.map(m => Number(m.totalStandingsPoints) || 0);
+  const lo = Math.min(...pts) - 2;
+  const hi = Math.max(Math.max(...pts), SAFE_SCORE) + 1;
+  const pos = v => ((v - lo) / (hi - lo)) * 100;
+  const last = ranked.length - 1;
+  const dots = ranked.map((m, i) => `
+    <span class="race__dot ${i === 0 ? "is-leader" : ""} ${i === last ? "is-last" : ""}"
+      style="left:${pos(m.totalStandingsPoints).toFixed(1)}%" title="${escapeHtml(m.name)} — ${fmt(m.totalStandingsPoints)}">
+      ${escapeHtml((m.name || "?").charAt(0).toUpperCase())}
+    </span>`).join("");
+  const safeLeft = pos(SAFE_SCORE).toFixed(1);
+  const pastCount = pts.filter(v => v >= SAFE_SCORE).length;
+  return `
+    <div class="race" role="img" aria-label="${pastCount} of ${ranked.length} managers are at or past the Safe Score of ${SAFE_SCORE}">
+      <div class="race__track"><i class="race__safe" style="left:${safeLeft}%"></i>${dots}</div>
+      <div class="race__labels"><span>${fmt(Math.min(...pts))} pts</span><span class="race__safe-label" style="left:${safeLeft}%">Safe ${SAFE_SCORE}</span></div>
+    </div>`;
+}
+
 // Every manager except the leader (already shown in the leader card above),
 // as a row of compact mini score cards rather than the old vertical list.
 // The Scoring tab's "Full Leaderboard" is unrelated and untouched — it still
@@ -58,6 +85,7 @@ function renderOtherStandings(ranked, maxPts) {
         <div class="mini-standings-card__accent"></div>
         <div class="mini-standings-card__name">${escapeHtml(m.name)}</div>
         <div class="mini-standings-card__score">${fmt(m.totalStandingsPoints)}</div>
+        <div class="mini-standings-card__back">${fmt(m.totalStandingsPoints - ranked[0].totalStandingsPoints)} back</div>
       </div>`;
   }).join("");
 }
@@ -151,8 +179,25 @@ function renderWeeklyUpdate(data) {
         <div class="weekly-update-card__badge">${escapeHtml(grade || "?")}</div>
         <div>
           <div class="weekly-update-card__name">${escapeHtml(w.manager)}</div>
-          <div class="weekly-update-card__roast">${formatRichText(text)}</div>
+          <div class="weekly-update-card__roast ${state.expandedRoasts[w.manager] ? "" : "is-clamped"}">${formatRichText(text)}</div>
+          <button type="button" class="weekly-update-card__more" data-manager="${escapeHtml(w.manager)}">${state.expandedRoasts[w.manager] ? "Show less" : "Read more"}</button>
         </div>
       </div>`;
   }).join("");
+
+  // Hide "Read more" on roasts short enough to fit, then wire the toggles.
+  // Toggles mutate classes in place (no re-render), same as the flip cards.
+  list.querySelectorAll(".weekly-update-card__more").forEach(btn => {
+    const roast = btn.previousElementSibling;
+    // (Skip the check while Home is hidden: everything measures 0 then.)
+    if (roast.clientHeight > 0 && roast.classList.contains("is-clamped") && roast.scrollHeight <= roast.clientHeight + 2) {
+      btn.hidden = true;
+    }
+    btn.onclick = () => {
+      const name = btn.dataset.manager;
+      state.expandedRoasts[name] = !state.expandedRoasts[name];
+      roast.classList.toggle("is-clamped", !state.expandedRoasts[name]);
+      btn.textContent = state.expandedRoasts[name] ? "Show less" : "Read more";
+    };
+  });
 }
