@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:09:35.898Z",
+  "generatedAt": "2026-12-06T23:24:52.332Z",
   "managers": [
     {
       "name": "Ben",
@@ -11141,7 +11141,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 257.2,
+          "points": 258,
           "projectedPoints": 274.77,
           "isStarter": true
         },
@@ -11530,7 +11530,7 @@
           "name": "Denver Broncos",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 30,
+          "points": 31,
           "projectedPoints": 66.05,
           "isStarter": true
         },
@@ -11811,7 +11811,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 129,
+          "points": 126,
           "projectedPoints": 121.43,
           "isStarter": true
         },
