@@ -15,28 +15,42 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="field.css">
 <link rel="stylesheet" href="holiday.css">
 </head>
 <body>
 
-<header class="app-header">
-  <div class="app-header__row">
-    <div class="app-header__brand">
-      <img class="app-header__mark" src="assets/mark.png" alt="">
-      <h1 class="app-header__title">The League</h1>
-    </div>
-    <button class="refresh-btn" id="refreshBtn" aria-label="Refresh data">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M4 12a8 8 0 0 1 13.8-5.6L20 9"></path><path d="M20 4.5V9h-4.5"></path>
-        <path d="M20 12a8 8 0 0 1-13.8 5.6L4 15"></path><path d="M4 19.5V15h4.5"></path>
-      </svg>
-    </button>
-  </div>
-  <div class="last-updated" id="lastUpdated">Loading…</div>
-  <div class="app-header__countdown" id="seasonCountdown"></div>
+<!-- Paint texture for the end-zone lettering (rough edges, a little turf showing through) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="field-paint" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="4" result="n"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" result="d"></feDisplacementMap>
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="9" result="g"></feTurbulence>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 2.1" result="holes"></feColorMatrix>
+      <feComposite in="d" in2="holes" operator="in"></feComposite>
+    </filter>
+  </defs>
+</svg>
+
+<header class="app-header endzone">
+  <div class="endzone__hatch" aria-hidden="true"></div>
+  <h1 class="endzone__title" aria-label="The League">
+    <span class="endzone__word" aria-hidden="true">THE</span>
+    <span class="endzone__medallion" aria-hidden="true"><img src="assets/mark.png" alt=""></span>
+    <span class="endzone__word" aria-hidden="true">LEAGUE</span>
+  </h1>
+  <button class="refresh-btn" id="refreshBtn" aria-label="Refresh data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12a8 8 0 0 1 13.8-5.6L20 9"></path><path d="M20 4.5V9h-4.5"></path>
+      <path d="M20 12a8 8 0 0 1-13.8 5.6L4 15"></path><path d="M4 19.5V15h4.5"></path>
+    </svg>
+  </button>
+  <div class="endzone__goal" aria-hidden="true"></div>
+  <i class="endzone__pylon is-left" aria-hidden="true"></i>
+  <i class="endzone__pylon is-right" aria-hidden="true"></i>
 </header>
 
 <main>
@@ -86,6 +100,11 @@
   </section>
 
 </main>
+
+<footer class="app-footer">
+  <span class="last-updated" id="lastUpdated">Loading…</span>
+  <span class="app-header__countdown" id="seasonCountdown"></span>
+</footer>
 
 <nav class="bottom-nav" id="bottomNav">
   <button class="nav-btn is-active" data-screen="home">

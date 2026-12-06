@@ -59,18 +59,107 @@ body {
   background-repeat: no-repeat;
 }
 
-/* ---------- Header ---------- */
-.app-header {
-  background: rgba(15, 21, 18, 0.94);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 1px 0 var(--line);
+/* ---------- Header: the end zone ----------
+   Diagonal end-zone hatching, "THE ⦿ LEAGUE" painted in white block letters
+   with a yellow outline, the logo in a painted midfield-style circle, the goal
+   line along the bottom and an orange pylon at each end. It scrolls away with
+   the page; Updated / Weeks Left live in the footer instead. */
+.app-header.endzone {
+  position: relative;
+  top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(128px + var(--safe-top));
+  padding: calc(40px + var(--safe-top)) 12px 22px;
+  background: #111915;
+  box-shadow: none;
+  overflow: hidden;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
-.app-header__mark { width: 36px; height: 36px; opacity: 0.92; }
-.app-header__title { font-family: var(--font); font-size: 24px; font-weight: 600; letter-spacing: -0.015em; }
-.last-updated, .app-header__countdown { color: var(--text-meta); }
-.refresh-btn { width: 40px; height: 40px; border-radius: 12px; background: var(--card); }
+.endzone__hatch {
+  position: absolute;
+  inset: 0 0 5px;
+  background: repeating-linear-gradient(135deg, rgba(236, 241, 237, 0.045) 0 10px, transparent 10px 22px);
+  pointer-events: none;
+}
+.endzone__title {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 3vw, 12px);
+  margin: 0;
+}
+.endzone__word {
+  font: 400 clamp(22px, 8.2vw, 34px)/1 "Archivo Black", "Inter", sans-serif;
+  letter-spacing: 0.08em;
+  color: #ecf1ed;
+  -webkit-text-stroke: 1.5px var(--accent);
+  paint-order: stroke fill;
+  filter: url(#field-paint);
+}
+.endzone__word:last-child { margin-right: -0.08em; }
+.endzone__medallion {
+  flex: none;
+  width: clamp(46px, 15vw, 58px);
+  height: clamp(46px, 15vw, 58px);
+  border-radius: 50%;
+  background: var(--bg);
+  box-shadow: 0 0 0 2px rgba(242, 204, 12, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: url(#field-paint);
+}
+.endzone__medallion img { width: 76%; height: 76%; object-fit: contain; }
+.endzone__goal {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  background: #ecf1ed;
+  opacity: 0.88;
+  filter: url(#field-paint);
+}
+.endzone__pylon {
+  position: absolute;
+  bottom: 0;
+  width: 8px;
+  height: 16px;
+  border-radius: 1px;
+  background: #ff7a1a;
+  box-shadow: 0 0 8px rgba(255, 122, 26, 0.35);
+}
+.endzone__pylon.is-left { left: 0; }
+.endzone__pylon.is-right { right: 0; }
+
+/* Refresh: top-right corner of the end zone, 40px target */
+.app-header.endzone .refresh-btn {
+  position: absolute;
+  top: calc(6px + var(--safe-top));
+  right: 6px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(15, 21, 18, 0.8);
+  z-index: 1;
+}
 .refresh-btn svg { stroke: var(--text-muted); }
+
+/* The end zone runs up under the status bar, so the body no longer pads for it */
+body { padding-top: 0; }
+
+/* ---------- Footer: Updated · Weeks Left, on every tab ---------- */
+.app-footer {
+  padding: 8px 20px 20px;
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-meta);
+  font-variant-numeric: tabular-nums;
+}
+.app-footer .last-updated, .app-footer .app-header__countdown { margin: 0; color: var(--text-meta); }
+.app-footer .app-header__countdown.is-gameday { color: var(--win); }
 
 /* ---------- Section labels ---------- */
 .section-label { color: var(--text-meta); letter-spacing: 0.1em; }
