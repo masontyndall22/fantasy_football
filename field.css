@@ -70,8 +70,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: calc(128px + var(--safe-top));
-  padding: calc(40px + var(--safe-top)) 12px 22px;
+  min-height: calc(100px + var(--safe-top));
+  padding: calc(26px + var(--safe-top)) 12px 18px;
   background: #111915;
   box-shadow: none;
   overflow: hidden;
@@ -93,7 +93,7 @@ body {
   margin: 0;
 }
 .endzone__word {
-  font: 400 clamp(22px, 8.2vw, 34px)/1 "Archivo Black", "Inter", sans-serif;
+  font: 400 clamp(20px, 7.4vw, 30px)/1 "Archivo Black", "Inter", sans-serif;
   letter-spacing: 0.08em;
   color: #ecf1ed;
   -webkit-text-stroke: 1.5px var(--accent);
@@ -103,8 +103,8 @@ body {
 .endzone__word:last-child { margin-right: -0.08em; }
 .endzone__medallion {
   flex: none;
-  width: clamp(46px, 15vw, 58px);
-  height: clamp(46px, 15vw, 58px);
+  width: clamp(40px, 13vw, 50px);
+  height: clamp(40px, 13vw, 50px);
   border-radius: 50%;
   background: var(--bg);
   box-shadow: 0 0 0 2px rgba(242, 204, 12, 0.85);
@@ -137,10 +137,10 @@ body {
 /* Refresh: top-right corner of the end zone, 40px target */
 .app-header.endzone .refresh-btn {
   position: absolute;
-  top: calc(6px + var(--safe-top));
-  right: 6px;
-  width: 36px;
-  height: 36px;
+  top: calc(4px + var(--safe-top));
+  right: 4px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   background: rgba(15, 21, 18, 0.8);
   z-index: 1;
