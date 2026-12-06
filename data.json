@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:54:25.154Z",
+  "generatedAt": "2026-12-06T23:09:35.898Z",
   "managers": [
     {
       "name": "Ben",
@@ -11141,7 +11141,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 254.8,
+          "points": 257.2,
           "projectedPoints": 274.77,
           "isStarter": true
         },
@@ -11530,7 +11530,7 @@
           "name": "Denver Broncos",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 29,
+          "points": 30,
           "projectedPoints": 66.05,
           "isStarter": true
         },
@@ -11820,7 +11820,7 @@
           "name": "Tyler Bass",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 49,
+          "points": 53,
           "projectedPoints": 80.93,
           "isStarter": true
         }
