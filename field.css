@@ -166,14 +166,6 @@ body {
 .weekly-update-card.tier-d .weekly-update-card__badge { color: var(--wrong); }
 .weekly-update-card__name { font-size: 15px; margin: 2px 0 4px; }
 .weekly-update-card__roast { font-size: 14px; line-height: 1.55; color: var(--text-muted); }
-.weekly-update-card__roast.is-clamped {
-  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
-}
-.weekly-update-card__more {
-  appearance: none; border: 0; background: none; cursor: pointer;
-  padding: 8px 0 2px; min-height: 36px;
-  font: 500 13px var(--font); color: var(--accent);
-}
 
 /* ---------- Bottom nav: yellow pill behind the active icon ---------- */
 .bottom-nav { background: rgba(12, 17, 14, 0.96); border-top-color: var(--line); }
@@ -187,7 +179,8 @@ body {
 .weeks-left-card::after { display: none; }
 
 .scoring-flip-face { border-radius: 18px; }
-.scoring-flip-face:has(.scoring-leaderboard-list) { background-image: var(--yard-lines); }
+/* Leaderboard sits on the turf, like the Home leader card */
+#scoringLeaderboard-front { background: var(--yard-lines), var(--card); }
 .scoring-leaderboard-list { gap: 4px; }
 .scoring-leaderboard-row { background: none; box-shadow: none; height: 48px; padding: 0 8px; }
 .scoring-leaderboard-row__track { position: absolute; top: 6px; bottom: 6px; left: 0; right: 64px; z-index: 0; }
