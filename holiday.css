@@ -2,12 +2,12 @@
    (set by js/holiday.js, Dec 1 – Jan 1). Safe to delete with that file. */
 
 /* ---- String lights across the top of the header ---- */
-.is-holiday .app-header { padding-top: calc(58px + var(--safe-top)); min-height: calc(146px + var(--safe-top)); }
-.is-holiday .app-header.endzone .refresh-btn { top: calc(36px + var(--safe-top)); }
+.is-holiday .app-header { padding-top: calc(44px + var(--safe-top)); min-height: calc(118px + var(--safe-top)); }
+.is-holiday .app-header.endzone .refresh-btn { top: calc(30px + var(--safe-top)); }
 .holiday-lights { z-index: 2; }
 .holiday-lights {
   position: absolute;
-  top: 0; left: 0; right: 0;
+  top: var(--safe-top); left: 0; right: 0;
   height: 40px;
   pointer-events: none;
 }
