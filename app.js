@@ -8,6 +8,7 @@ import { renderRivals } from "./js/pages/rivalries.js";
 import { renderHistory } from "./js/pages/history.js";
 import { renderYearReview } from "./js/pages/year-review.js";
 import { initNav, initRefresh } from "./js/nav.js";
+import { initHoliday } from "./js/holiday.js";
 
 function renderAll(data) {
   store.data = data;
@@ -61,6 +62,7 @@ function renderSeasonCountdown() {
 }
 
 async function boot() {
+  initHoliday();
   initNav();
   initRefresh(renderAll);
   renderSeasonCountdown();
