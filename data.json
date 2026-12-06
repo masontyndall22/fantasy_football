@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:39:19.596Z",
+  "generatedAt": "2026-12-06T21:54:06.793Z",
   "managers": [
     {
       "name": "Ben",
@@ -11802,7 +11802,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 205,
+          "points": 214.9,
           "projectedPoints": 272.56,
           "isStarter": true
         },
@@ -11820,7 +11820,7 @@
           "name": "Tyler Bass",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 48,
+          "points": 49,
           "projectedPoints": 80.93,
           "isStarter": true
         }
@@ -12040,7 +12040,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 51,
+          "points": 51.4,
           "projectedPoints": 128.25,
           "isStarter": true
         },
@@ -12085,7 +12085,7 @@
           "name": "Justin Jefferson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 140.7,
+          "points": 155.9,
           "projectedPoints": 289.24,
           "isStarter": true
         },
