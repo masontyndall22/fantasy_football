@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:24:57.123Z",
+  "generatedAt": "2026-12-07T01:39:32.712Z",
   "managers": [
     {
       "name": "Ben",
@@ -11485,7 +11485,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 107.1,
+          "points": 109.8,
           "projectedPoints": 178.18,
           "isStarter": true
         },
@@ -12104,7 +12104,7 @@
           "tag": "waiver",
           "tagWeek": 11,
           "points": 129,
-          "projectedPoints": 119.22,
+          "projectedPoints": 119.25,
           "isStarter": true
         },
         {
@@ -12113,7 +12113,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 47,
-          "projectedPoints": 88.27,
+          "projectedPoints": 88.31,
           "isStarter": true
         }
       ],
