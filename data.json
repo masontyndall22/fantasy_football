@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:54:56.613Z",
+  "generatedAt": "2026-12-07T02:11:18.480Z",
   "managers": [
     {
       "name": "Ben",
@@ -12103,7 +12103,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 129,
+          "points": 131,
           "projectedPoints": 119.25,
           "isStarter": true
         },
