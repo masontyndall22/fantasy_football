@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:55:02.887Z",
+  "generatedAt": "2026-12-07T01:24:57.123Z",
   "managers": [
     {
       "name": "Ben",
@@ -11486,7 +11486,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 107.1,
-          "projectedPoints": 178.11,
+          "projectedPoints": 178.18,
           "isStarter": true
         },
         {
@@ -11802,7 +11802,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 220.3,
+          "points": 218.4,
           "projectedPoints": 272.56,
           "isStarter": true
         },
@@ -12103,7 +12103,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 119,
+          "points": 129,
           "projectedPoints": 119.22,
           "isStarter": true
         },
