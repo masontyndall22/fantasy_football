@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:54:52.565Z",
+  "generatedAt": "2026-12-07T00:09:37.020Z",
   "managers": [
     {
       "name": "Ben",
@@ -11141,7 +11141,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 258.8,
+          "points": 260.9,
           "projectedPoints": 274.87,
           "isStarter": true
         },
@@ -11486,7 +11486,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 107.1,
-          "projectedPoints": 178.17,
+          "projectedPoints": 178.1,
           "isStarter": true
         },
         {
@@ -11530,7 +11530,7 @@
           "name": "Denver Broncos",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 28,
+          "points": 29,
           "projectedPoints": 65.99,
           "isStarter": true
         },
@@ -11811,7 +11811,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 123,
+          "points": 120,
           "projectedPoints": 120.97,
           "isStarter": true
         },
@@ -11820,7 +11820,7 @@
           "name": "Tyler Bass",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 54,
+          "points": 55,
           "projectedPoints": 80.93,
           "isStarter": true
         }
@@ -12040,7 +12040,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 60.1,
+          "points": 62.1,
           "projectedPoints": 128.07,
           "isStarter": true
         },
@@ -12085,7 +12085,7 @@
           "name": "Justin Jefferson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 174.3,
+          "points": 178.3,
           "projectedPoints": 288.03,
           "isStarter": true
         },
@@ -12104,7 +12104,7 @@
           "tag": "waiver",
           "tagWeek": 11,
           "points": 119,
-          "projectedPoints": 119.25,
+          "projectedPoints": 119.22,
           "isStarter": true
         },
         {
@@ -12113,7 +12113,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 47,
-          "projectedPoints": 88.31,
+          "projectedPoints": 88.27,
           "isStarter": true
         }
       ],
