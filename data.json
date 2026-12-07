@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:54:37.384Z",
+  "generatedAt": "2026-12-07T14:54:58.068Z",
   "managers": [
     {
       "name": "Ben",
@@ -9,8 +9,8 @@
       "pickemTotalCorrect": 98,
       "fdWins": 1,
       "fdTop5Total": 654.5,
-      "fdTop10Total": 1164.56,
-      "fdSeasonTotal": 1336.0800000000002,
+      "fdTop10Total": 1167.4199999999998,
+      "fdSeasonTotal": 1432.68,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
       "overallLeagueRank": 4,
@@ -22,42 +22,42 @@
     },
     {
       "name": "Caleb",
-      "totalStandingsPoints": 19.5,
+      "totalStandingsPoints": 21,
       "sleeperPprSeasonPoints": 1688.02,
       "sleeperFinalPlacement": 1,
       "pickemTotalCorrect": 86,
-      "fdWins": 2,
+      "fdWins": 3,
       "fdTop5Total": 737.8,
-      "fdTop10Total": 1318.1399999999999,
-      "fdSeasonTotal": 1513.2599999999998,
+      "fdTop10Total": 1337.12,
+      "fdSeasonTotal": 1637.7599999999998,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
-      "overallLeagueRank": 3,
+      "overallLeagueRank": 2,
       "seasonGrade": {
-        "score": 43,
-        "letter": "F",
-        "reasons": []
+        "score": 79,
+        "letter": "C+",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       }
     },
     {
       "name": "Kyle",
-      "totalStandingsPoints": 20.5,
+      "totalStandingsPoints": 19,
       "sleeperPprSeasonPoints": 1557.04,
       "sleeperFinalPlacement": 3,
       "pickemTotalCorrect": 90,
       "fdWins": 3,
       "fdTop5Total": 781.38,
-      "fdTop10Total": 1341.1799999999998,
-      "fdSeasonTotal": 1517.0399999999997,
+      "fdTop10Total": 1348.4199999999998,
+      "fdSeasonTotal": 1622.2399999999998,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
-      "overallLeagueRank": 2,
+      "overallLeagueRank": 3,
       "seasonGrade": {
-        "score": 72,
-        "letter": "C-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 36,
+        "letter": "F",
+        "reasons": []
       }
     },
     {
@@ -69,7 +69,7 @@
       "fdWins": 7,
       "fdTop5Total": 837.26,
       "fdTop10Total": 1437.58,
-      "fdSeasonTotal": 1640.9999999999998,
+      "fdSeasonTotal": 1741.1999999999998,
       "playoffBracketScore": 0,
       "mvpBonus": 0,
       "overallLeagueRank": 1,
@@ -717,7 +717,7 @@
       150.78,
       127.22,
       93.74,
-      0,
+      96.6,
       0,
       0,
       0,
@@ -737,7 +737,7 @@
       158.78,
       127.36,
       153.14,
-      0,
+      124.5,
       0,
       0,
       0,
@@ -757,7 +757,7 @@
       176.18,
       143.62,
       97.3,
-      0,
+      105.2,
       0,
       0,
       0,
@@ -777,7 +777,7 @@
       176.18,
       157.92,
       159.34,
-      0,
+      100.2,
       0,
       0,
       0,
@@ -894,6 +894,15 @@
           "Kyle": 97.3,
           "Mason": 159.34
         }
+      },
+      {
+        "week": 13,
+        "scores": {
+          "Ben": 96.6,
+          "Caleb": 124.5,
+          "Kyle": 105.2,
+          "Mason": 100.2
+        }
       }
     ],
     "fdTop5": {
@@ -937,7 +946,7 @@
         102.88,
         102.02,
         100.64,
-        93.74
+        96.6
       ],
       "Caleb": [
         158.78,
@@ -946,10 +955,10 @@
         148.4,
         127.36,
         127.32,
+        124.5,
         121.88,
         116.5,
-        109.12,
-        105.52
+        109.12
       ],
       "Kyle": [
         176.18,
@@ -960,8 +969,8 @@
         134.9,
         114.26,
         112.88,
-        99.8,
-        97.96
+        105.2,
+        99.8
       ],
       "Mason": [
         192.5,
@@ -987,6 +996,7 @@
         102.88,
         102.02,
         100.64,
+        96.6,
         93.74,
         91.92,
         79.6
@@ -998,6 +1008,7 @@
         148.4,
         127.36,
         127.32,
+        124.5,
         121.88,
         116.5,
         109.12,
@@ -1014,6 +1025,7 @@
         134.9,
         114.26,
         112.88,
+        105.2,
         99.8,
         97.96,
         97.3,
@@ -1031,6 +1043,7 @@
         107.92,
         106.82,
         105.06,
+        100.2,
         98.36
       ]
     }
@@ -11546,11 +11559,13 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 43,
-        "letter": "F",
-        "reasons": []
+        "score": 79,
+        "letter": "C+",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       },
-      "gradeNote": "Performance matched the season's standings.",
+      "gradeNote": "Spent big on waivers and it paid off",
       "faabSpent": 80,
       "transactions": {
         "adds": 28,
@@ -11827,13 +11842,11 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 72,
-        "letter": "C-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 36,
+        "letter": "F",
+        "reasons": []
       },
-      "gradeNote": "Spent big on waivers and it paid off",
+      "gradeNote": "Performance matched the season's standings.",
       "faabSpent": 66,
       "transactions": {
         "adds": 22,
