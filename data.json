@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:39:44.306Z",
+  "generatedAt": "2026-12-07T03:54:03.635Z",
   "managers": [
     {
       "name": "Ben",
@@ -11485,7 +11485,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 115.8,
+          "points": 117,
           "projectedPoints": 177.65,
           "isStarter": true
         },
