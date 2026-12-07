@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:24:47.518Z",
+  "generatedAt": "2026-12-07T02:39:27.010Z",
   "managers": [
     {
       "name": "Ben",
@@ -11485,7 +11485,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 112.9,
+          "points": 115.8,
           "projectedPoints": 178.18,
           "isStarter": true
         },
@@ -12103,7 +12103,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 131,
+          "points": 128,
           "projectedPoints": 119.25,
           "isStarter": true
         },
@@ -12112,7 +12112,7 @@
           "name": "Ka'imi Fairbairn",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 47,
+          "points": 50,
           "projectedPoints": 88.31,
           "isStarter": true
         }
