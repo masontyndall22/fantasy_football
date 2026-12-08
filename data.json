@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:09:46.018Z",
+  "generatedAt": "2026-12-08T03:40:08.861Z",
   "managers": [
     {
       "name": "Ben",
@@ -11127,7 +11127,7 @@
           "name": "Sam Darnold",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 5.48,
+          "points": 6.28,
           "projectedPoints": 94.85,
           "isStarter": true
         },
@@ -11763,7 +11763,7 @@
           "name": "Zach Charbonnet",
           "tag": "kept",
           "tagWeek": null,
-          "points": 60.1,
+          "points": 61.4,
           "projectedPoints": 118.97,
           "isStarter": true
         },
