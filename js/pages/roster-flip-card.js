@@ -70,6 +70,38 @@ function renderDots_(orderedManagers, activeManager) {
   ).join("");
 }
 
+// Desktop stand-ins for the swipe: a ‹ › button on each side of the dots.
+// They're always in the DOM but display:none unless the device has a real
+// hover-capable mouse (see desktop.css), so phones render exactly as before.
+function renderStepButton_(dir, disabled) {
+  const label = dir < 0 ? "Previous manager" : "Next manager";
+  const path = dir < 0 ? "M15 6l-6 6 6 6" : "M9 6l6 6-6 6";
+  return `<button type="button" class="roster-step-btn" data-dir="${dir}" aria-label="${label}" ${disabled ? "disabled" : ""}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"></path></svg>
+  </button>`;
+}
+
+// ←/→ keys: one document listener for every roster card on the page. Each
+// card registers its step function here; the key goes to whichever visible
+// card is on top (Year Review overlay first, then the Scoring card).
+const keyTargets_ = new Map();
+let keyListenerBound_ = false;
+function bindArrowKeys_(zone, step) {
+  keyTargets_.set(zone, step);
+  if (keyListenerBound_) return;
+  keyListenerBound_ = true;
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+    const visible = [...keyTargets_].filter(([z]) => z.isConnected && z.getClientRects().length > 0);
+    if (!visible.length) return;
+    const [, fn] = visible.find(([z]) => z.closest(".year-review-overlay")) || visible[0];
+    e.preventDefault();
+    fn(e.key === "ArrowLeft" ? -1 : 1);
+  });
+}
+
 
 // The one shared flip-card component: dots + the drafted/final flip card +
 // legend, plus all its flip-tap and swipe-to-change-manager wiring.
@@ -113,7 +145,11 @@ export function renderRosterFlipCard({
         </div>
       </div>
     </div>
-    <div class="year-review-dots">${renderDots_(orderedManagers, currentManager)}</div>
+    <div class="year-review-dots">
+      ${renderStepButton_(-1, orderedManagers.indexOf(currentManager) <= 0)}
+      ${renderDots_(orderedManagers, currentManager)}
+      ${renderStepButton_(1, orderedManagers.indexOf(currentManager) >= orderedManagers.length - 1)}
+    </div>
     <div class="roster-legend">
       <span class="legend-dot" style="background:#f38ba8"></span><span>Dropped</span>
       <span class="legend-dot" style="background:#7dd3fc"></span><span>Trade</span>
@@ -144,6 +180,14 @@ export function renderRosterFlipCard({
   // (A blanket preventDefault on every touchmove, regardless of
   // direction, was an actual regression here: it blocked vertical
   // scrolling for the whole overlay, not just horizontal swipes.)
+  // One clamped step (-1 / +1), shared by touch swipe, buttons and keys.
+  const step = (dir) => {
+    const idx = orderedManagers.indexOf(currentManager);
+    const nextIdx = Math.max(0, Math.min(orderedManagers.length - 1, idx + dir));
+    if (nextIdx === idx) return;
+    requestAnimationFrame(() => onSwipeManager(orderedManagers[nextIdx]));
+  };
+
   let touchStartX = null, touchStartY = null, swipeDirection = null;
   zone.ontouchstart = (e) => {
     touchStartX = e.touches[0].clientX;
@@ -166,9 +210,15 @@ export function renderRosterFlipCard({
     touchStartY = null;
     swipeDirection = null;
     if (Math.abs(dx) < 40) return;
-    const idx = orderedManagers.indexOf(currentManager);
-    const nextIdx = Math.max(0, Math.min(orderedManagers.length - 1, idx + (dx < 0 ? 1 : -1)));
-    if (nextIdx === idx) return;
-    requestAnimationFrame(() => onSwipeManager(orderedManagers[nextIdx]));
+    step(dx < 0 ? 1 : -1);
   };
+
+  // Desktop: the ‹ › buttons and arrow keys take the same clamped step.
+  renderTarget.querySelectorAll(".roster-step-btn").forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation(); // don't also flip the card
+      step(Number(btn.dataset.dir));
+    };
+  });
+  bindArrowKeys_(zone, step);
 }

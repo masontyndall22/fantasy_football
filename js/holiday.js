@@ -22,7 +22,10 @@ export function initHoliday() {
     const el = document.createElement("div");
     el.className = "holiday-lights";
     el.setAttribute("aria-hidden", "true");
-    el.innerHTML = LIGHTS_SVG;
+    // Phones show one strand stretched edge to edge, as before. Wide screens
+    // repeat the strand at its natural 390px width instead of stretching one
+    // copy into ovals; the extra copies are display:none below 1024px.
+    el.innerHTML = LIGHTS_SVG.repeat(8);
     header.prepend(el);
   }
 }
