@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T04:24:57.574Z",
+  "generatedAt": "2026-12-08T04:28:52.714Z",
   "managers": [
     {
       "name": "Ben",
       "totalStandingsPoints": 16.5,
-      "sleeperPprSeasonPoints": 1669.84,
+      "sleeperPprSeasonPoints": 1799.46,
       "sleeperFinalPlacement": 2,
       "pickemTotalCorrect": 105,
       "fdWins": 1,
@@ -23,7 +23,7 @@
     {
       "name": "Caleb",
       "totalStandingsPoints": 21,
-      "sleeperPprSeasonPoints": 1688.02,
+      "sleeperPprSeasonPoints": 1809.08,
       "sleeperFinalPlacement": 1,
       "pickemTotalCorrect": 97,
       "fdWins": 3,
@@ -44,7 +44,7 @@
     {
       "name": "Kyle",
       "totalStandingsPoints": 18,
-      "sleeperPprSeasonPoints": 1557.04,
+      "sleeperPprSeasonPoints": 1670.44,
       "sleeperFinalPlacement": 4,
       "pickemTotalCorrect": 99,
       "fdWins": 3,
@@ -63,7 +63,7 @@
     {
       "name": "Mason",
       "totalStandingsPoints": 24.5,
-      "sleeperPprSeasonPoints": 1500.36,
+      "sleeperPprSeasonPoints": 1628.82,
       "sleeperFinalPlacement": 3,
       "pickemTotalCorrect": 103,
       "fdWins": 7,
@@ -11308,7 +11308,7 @@
         "total": 16
       },
       "starterPoints": {
-        "pointsFor": 1669.84,
+        "pointsFor": 1799.46,
         "pointsAgainst": 1412.3,
         "pointsProjected": 133.53
       }
@@ -11591,7 +11591,7 @@
         "total": 29
       },
       "starterPoints": {
-        "pointsFor": 1688.02,
+        "pointsFor": 1809.08,
         "pointsAgainst": 1327.8,
         "pointsProjected": 147.34
       }
@@ -11872,7 +11872,7 @@
         "total": 22
       },
       "starterPoints": {
-        "pointsFor": 1557.04,
+        "pointsFor": 1670.44,
         "pointsAgainst": 1499.54,
         "pointsProjected": 132.76
       }
@@ -12164,7 +12164,7 @@
         "total": 17
       },
       "starterPoints": {
-        "pointsFor": 1500.36,
+        "pointsFor": 1628.82,
         "pointsAgainst": 1463.36,
         "pointsProjected": 122.46000000000001
       }
