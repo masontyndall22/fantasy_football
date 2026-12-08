@@ -1,10 +1,11 @@
-const CACHE_NAME = "the-league-shell-v11";
+const CACHE_NAME = "the-league-shell-v12";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./field.css",
   "./holiday.css",
+  "./desktop.css",
   "./js/holiday.js",
   "./app.js",
   "./js/dom.js",

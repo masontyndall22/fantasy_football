@@ -1,0 +1,300 @@
+/* ============================================================
+   THE LEAGUE — desktop / web layout
+   Loaded last. Everything that changes layout lives inside
+   @media (min-width: 1024px), so phones render exactly as before.
+   The only rules outside it hide desktop-only extras on small screens.
+   ============================================================ */
+
+/* Desktop-only extras, hidden everywhere by default */
+.roster-step-btn { display: none; }
+.holiday-lights svg + svg { display: none; }
+
+/* Swipe stand-ins: only on devices with a real mouse */
+@media (hover: hover) and (pointer: fine) {
+  .roster-step-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin: 0 10px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(236, 241, 237, 0.14);
+    background: var(--card);
+    color: var(--text);
+    cursor: pointer;
+    transition: border-color 0.15s ease-out, color 0.15s ease-out;
+  }
+  .roster-step-btn svg { width: 18px; height: 18px; }
+  .roster-step-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+  .roster-step-btn:disabled { opacity: 0.35; cursor: default; }
+}
+
+@media (min-width: 1024px) {
+  :root { --desk-max: 1200px; --desk-pad: 32px; }
+
+  body { padding-bottom: 0; }
+
+  /* ---------- Masthead: the end zone, a little taller ---------- */
+  .app-header.endzone { min-height: 120px; padding-top: 24px; padding-bottom: 20px; }
+  .is-holiday .app-header.endzone { min-height: 164px; padding-top: 48px; }
+  .endzone__title { gap: 16px; }
+  .endzone__word { font-size: 34px; }
+  .endzone__medallion { width: 56px; height: 56px; }
+  .app-header.endzone .refresh-btn {
+    top: 50%;
+    right: max(var(--desk-pad), calc((100% - var(--desk-max)) / 2 + var(--desk-pad)));
+    transform: translateY(-50%);
+    width: 40px; height: 40px;
+  }
+  .is-holiday .app-header.endzone .refresh-btn { top: calc(50% + 22px); }
+
+  /* Holiday strand repeats at natural size instead of stretching */
+  .holiday-lights { display: flex; overflow: hidden; }
+  .holiday-lights svg,
+  .holiday-lights svg + svg { display: block; flex: none; width: 390px; height: 40px; }
+
+  /* ---------- Nav: bottom bar becomes a sticky top bar ---------- */
+  .bottom-nav {
+    position: sticky;
+    top: 0;
+    bottom: auto;
+    max-width: none;
+    margin: 0;
+    gap: 4px;
+    justify-content: flex-start;
+    padding: 0 max(var(--desk-pad), calc((100% - var(--desk-max)) / 2 + var(--desk-pad)));
+    border-top: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-btn {
+    flex: none;
+    flex-direction: row;
+    gap: 8px;
+    min-height: 56px;
+    padding: 0 16px;
+    font-size: 14px;
+    border-radius: 0;
+  }
+  .nav-btn svg { width: 20px; height: 20px; padding: 0; background: none; }
+  .nav-btn:hover { color: var(--text); }
+  .nav-btn.is-active { box-shadow: inset 0 -2px 0 var(--accent); }
+  .nav-btn.is-active svg { background: none; }
+
+  /* ---------- Page column ---------- */
+  main {
+    max-width: var(--desk-max);
+    margin: 0 auto;
+    padding: 12px var(--desk-pad) 48px;
+    box-sizing: border-box;
+  }
+  .section-label { margin: 32px 0 12px; }
+  .app-footer { padding: 8px 20px 32px; }
+
+  /* ---------- Home: leader + the chase, then summary + roasts ---------- */
+  #screen-home.is-active {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto auto auto;
+    column-gap: 24px;
+    grid-template-areas:
+      "lbl   ."
+      "lead  mini"
+      "lead  dog"
+      "sum   sum"
+      "wlbl  wlbl"
+      "wlist wlist";
+  }
+  #screen-home > .section-label:first-child { grid-area: lbl; }
+  #leaderCard { grid-area: lead; display: flex; flex-direction: column; }
+  #leaderCard .race { margin-top: auto; }
+  #leaderCard .leader-card__name { font-size: 64px; }
+  #homeStandingsList { grid-area: mini; margin-top: 0; grid-template-columns: 1fr; gap: 8px; }
+  #onNoticeSlot { grid-area: dog; display: flex; flex-direction: column; }
+  #onNoticeSlot .on-notice { flex: 1; margin-top: 8px; }
+  #preseasonSlot { grid-area: sum; }
+  #preseasonSlot .preseason-card { margin: 32px 0 0; }
+  #weeklyUpdateLabel { grid-area: wlbl; }
+  #weeklyUpdateList { grid-area: wlist; }
+
+  .mini-standings-card {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "name score" "back score";
+    align-items: center;
+    padding: 12px 16px;
+  }
+  .mini-standings-card__name { grid-area: name; font-size: 15px; color: var(--text); font-weight: 500; }
+  .mini-standings-card__back { grid-area: back; }
+  .mini-standings-card__score { grid-area: score; margin: 0; font-size: 26px; }
+
+  .weekly-update-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 48px;
+    margin-top: 0;
+  }
+  .weekly-update-card,
+  .weekly-update-card + .weekly-update-card { border-top: 1px dashed rgba(236, 241, 237, 0.1); padding: 20px 0 16px; }
+  .weekly-update-card:nth-child(-n+2) { border-top: 0; padding-top: 8px; }
+
+  /* ---------- Scoring ---------- */
+  #screen-scoring.is-active {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Leaderboard and its breakdown side by side instead of a flip */
+  #scoringLeaderboard .scoring-flip-wrapper { perspective: none; }
+  #scoringLeaderboard .scoring-flip-inner,
+  #pickemFlipCard .scoring-flip-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 24px;
+    align-items: stretch;
+    height: auto !important;
+    transform: none !important;
+    transition: none;
+  }
+  #pickemFlipCard .scoring-flip-inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; }
+  #scoringLeaderboard .scoring-flip-face,
+  #pickemFlipCard .scoring-flip-face {
+    position: relative;
+    transform: none !important;
+    backface-visibility: visible;
+    -webkit-backface-visibility: visible;
+    cursor: default;
+  }
+  #scoringLeaderboard .scoring-caption:last-child,
+  #pickemFlipCard .scoring-caption:last-child { visibility: hidden; height: 0; margin: 0; overflow: hidden; }
+  #scoringLeaderboard-front { display: flex; flex-direction: column; }
+  #scoringLeaderboard-front .scoring-leaderboard-list { flex: 1; justify-content: space-evenly; }
+
+  /* By Category: tabs become the header of one panel, content its body */
+  #pillarTabs {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4px;
+    margin: 0;
+    padding: 0 16px;
+    border-radius: 18px 18px 0 0;
+    background: var(--card);
+    box-shadow: var(--lift);
+    border-bottom: 1px solid var(--line);
+  }
+  .pillar-tab {
+    flex: none;
+    height: 56px;
+    padding: 0 16px;
+    border-radius: 0;
+    background: none;
+    font-size: 14px;
+  }
+  .pillar-tab:hover { color: var(--text); }
+  .pillar-tab.is-active { background: none; box-shadow: inset 0 -2px 0 var(--accent); }
+  .pillar-tab:active { transform: none; }
+  #categorySlot {
+    padding: 24px;
+    border-radius: 0 0 18px 18px;
+    background: var(--card);
+    box-shadow: var(--lift);
+    margin-bottom: 8px;
+  }
+  /* Cards inside the panel sit on a slightly raised tone */
+  #categorySlot .scoring-flip-face,
+  #categorySlot .roster-face { background: var(--surface-2); }
+
+  /* FanDuel: 2 x 2 */
+  #categorySlot:has(.fanduel-flip-card) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+  .fanduel-flip-card { margin: 0; }
+  .fanduel-flip-card .scoring-flip-wrapper { margin-bottom: 0; }
+
+  /* Sleeper: standings on the left, roster on the right */
+  #categorySlot:has(#sleeperFlipCard) {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 24px;
+    align-items: start;
+  }
+  #sleeperFlipCard .scoring-flip-wrapper { margin-bottom: 0; }
+  #sleeperRosterCard > .section-label { margin-top: 0; }
+
+  /* Current-season roster: Drafted and Final Lineup side by side */
+  #sleeperRosterCard .roster-flip-wrapper { perspective: none; margin-top: 0; }
+  #sleeperRosterCard .roster-flip-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    transform: none !important;
+  }
+  #sleeperRosterCard .roster-flip-inner .roster-face {
+    grid-area: auto;
+    transform: none !important;
+    backface-visibility: visible;
+    -webkit-backface-visibility: visible;
+    cursor: default;
+  }
+  #sleeperRosterCard .roster-caption { display: none; }
+
+  /* Pick'em stays one card unless it sits inside the side-by-side flip */
+  #pickemFlipCard .scoring-flip-wrapper { margin-bottom: 0; }
+
+  /* ---------- Bios: 2 x 2 ---------- */
+  #bioList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+    padding-top: 8px;
+  }
+  .bio-flip-wrapper { margin-bottom: 0; }
+
+  /* ---------- Rivals: 2 x 2 ---------- */
+  #rivalsList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+  }
+  #rivalsList .rival-card { margin-bottom: 0; }
+  #rivalsList > .legend { grid-column: 1 / -1; margin-top: 0; }
+
+  /* ---------- History: records + punishments, then seasons ---------- */
+  #screen-history.is-active {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 24px;
+    grid-template-areas:
+      "rec  league"
+      "fant fant";
+    align-items: start;
+    padding-top: 20px;
+  }
+  #recordsSlot { grid-area: rec; }
+  #leagueHistorySlot { grid-area: league; }
+  #fantasyHistorySlot { grid-area: fant; }
+  #fantasyHistorySlot .collapsible-body {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px 24px;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  #fantasyHistorySlot .fantasy-year-card {
+    margin: 0;
+    padding: 16px 20px 8px;
+    border-radius: 18px;
+    background: var(--card);
+    box-shadow: var(--lift);
+  }
+  .fantasy-year-row:hover .fantasy-year-row__manager { color: var(--accent); }
+
+  /* ---------- Year Review overlay: a centered sheet, not edge to edge ---------- */
+  .year-review-overlay.is-open { align-items: center; }
+  .year-review-overlay > * { width: 100%; max-width: 640px; }
+}
