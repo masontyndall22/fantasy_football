@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T03:40:08.861Z",
+  "generatedAt": "2026-12-08T04:24:57.574Z",
   "managers": [
     {
       "name": "Ben",
       "totalStandingsPoints": 16.5,
       "sleeperPprSeasonPoints": 1669.84,
       "sleeperFinalPlacement": 2,
-      "pickemTotalCorrect": 98,
+      "pickemTotalCorrect": 105,
       "fdWins": 1,
       "fdTop5Total": 654.5,
       "fdTop10Total": 1167.4199999999998,
@@ -25,7 +25,7 @@
       "totalStandingsPoints": 21,
       "sleeperPprSeasonPoints": 1688.02,
       "sleeperFinalPlacement": 1,
-      "pickemTotalCorrect": 86,
+      "pickemTotalCorrect": 97,
       "fdWins": 3,
       "fdTop5Total": 737.8,
       "fdTop10Total": 1337.12,
@@ -34,8 +34,8 @@
       "mvpBonus": 0,
       "overallLeagueRank": 2,
       "seasonGrade": {
-        "score": 79,
-        "letter": "C+",
+        "score": 71,
+        "letter": "C-",
         "reasons": [
           "Spent big on waivers and it paid off"
         ]
@@ -43,10 +43,10 @@
     },
     {
       "name": "Kyle",
-      "totalStandingsPoints": 19,
+      "totalStandingsPoints": 18,
       "sleeperPprSeasonPoints": 1557.04,
-      "sleeperFinalPlacement": 3,
-      "pickemTotalCorrect": 90,
+      "sleeperFinalPlacement": 4,
+      "pickemTotalCorrect": 99,
       "fdWins": 3,
       "fdTop5Total": 781.38,
       "fdTop10Total": 1348.4199999999998,
@@ -55,17 +55,17 @@
       "mvpBonus": 0,
       "overallLeagueRank": 3,
       "seasonGrade": {
-        "score": 36,
+        "score": 19,
         "letter": "F",
         "reasons": []
       }
     },
     {
       "name": "Mason",
-      "totalStandingsPoints": 23.5,
+      "totalStandingsPoints": 24.5,
       "sleeperPprSeasonPoints": 1500.36,
-      "sleeperFinalPlacement": 4,
-      "pickemTotalCorrect": 97,
+      "sleeperFinalPlacement": 3,
+      "pickemTotalCorrect": 103,
       "fdWins": 7,
       "fdTop5Total": 837.26,
       "fdTop10Total": 1437.58,
@@ -1062,7 +1062,7 @@
       9,
       9,
       7,
-      0,
+      7,
       0,
       0,
       0,
@@ -1082,7 +1082,7 @@
       8,
       6,
       6,
-      0,
+      11,
       0,
       0,
       0,
@@ -1102,7 +1102,7 @@
       7,
       6,
       9,
-      0,
+      9,
       0,
       0,
       0,
@@ -1122,7 +1122,7 @@
       10,
       6,
       7,
-      0,
+      6,
       0,
       0,
       0,
@@ -2085,6 +2085,15 @@
       "managerB": "Mason",
       "scoreB": 104.34,
       "winner": "Ben"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "managerA": "Kyle",
+      "scoreA": 113.4,
+      "managerB": "Ben",
+      "scoreB": 129.62,
+      "winner": "Ben"
     }
   ],
   "matchups": [
@@ -2941,6 +2950,15 @@
       "scoreA": 121.3,
       "managerB": "Mason",
       "scoreB": 104.34,
+      "winner": "Ben"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "managerA": "Kyle",
+      "scoreA": 113.4,
+      "managerB": "Ben",
+      "scoreB": 129.62,
       "winner": "Ben"
     }
   ],
@@ -11292,7 +11310,7 @@
       "starterPoints": {
         "pointsFor": 1669.84,
         "pointsAgainst": 1412.3,
-        "pointsProjected": 133.08
+        "pointsProjected": 133.53
       }
     },
     {
@@ -11559,8 +11577,8 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 79,
-        "letter": "C+",
+        "score": 71,
+        "letter": "C-",
         "reasons": [
           "Spent big on waivers and it paid off"
         ]
@@ -11575,7 +11593,7 @@
       "starterPoints": {
         "pointsFor": 1688.02,
         "pointsAgainst": 1327.8,
-        "pointsProjected": 141.55
+        "pointsProjected": 147.34
       }
     },
     {
@@ -11842,7 +11860,7 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 36,
+        "score": 19,
         "letter": "F",
         "reasons": []
       },
@@ -11856,7 +11874,7 @@
       "starterPoints": {
         "pointsFor": 1557.04,
         "pointsAgainst": 1499.54,
-        "pointsProjected": 134.14
+        "pointsProjected": 132.76
       }
     },
     {
@@ -12148,7 +12166,7 @@
       "starterPoints": {
         "pointsFor": 1500.36,
         "pointsAgainst": 1463.36,
-        "pointsProjected": 125.02
+        "pointsProjected": 122.46000000000001
       }
     }
   ],
