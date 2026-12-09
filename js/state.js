@@ -33,6 +33,7 @@ export const GROUP_ORDER = ["Make the Playoffs", "Wild Card Round", "Divisional 
 // keeping their own local copy, so tab selections persist correctly as you
 // move between screens.
 export const state = {
+  leaderFlipped: false,      // Home leader card showing finish odds
   screen: "home",
   pillar: "fanduel",
   subCategory: "fdWins",

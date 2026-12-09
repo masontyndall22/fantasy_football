@@ -102,7 +102,8 @@ function buildScenarios_(ss) {
   // ---- full-season sims ----
   const holds = {}, gain = {}, titleCount = {}, lastCount = {};
   SC_SIMULATED.forEach(k => { holds[k] = 0; gain[k] = {}; SC_MANAGERS.forEach(n => { gain[k][n] = 0; }); });
-  SC_MANAGERS.forEach(n => { titleCount[n] = 0; lastCount[n] = 0; });
+  const placeCount = {}, totalsSeen = {};
+  SC_MANAGERS.forEach(n => { titleCount[n] = 0; lastCount[n] = 0; placeCount[n] = [0, 0, 0, 0]; totalsSeen[n] = []; });
   const leaderNow = {};
   SC_SIMULATED.forEach(k => { leaderNow[k] = scLeader_(st.raw[k]); });
 
@@ -117,6 +118,8 @@ function buildScenarios_(ss) {
     });
     scShare_(totals, true, titleCount);
     scShare_(totals, false, lastCount);
+    scPlaces_(totals, placeCount);
+    SC_MANAGERS.forEach(n => totalsSeen[n].push(totals[n]));
   }
   const pct = (c) => Math.round(100 * c / SC_SIMS);
 
@@ -162,8 +165,16 @@ function buildScenarios_(ss) {
   const thisWeek = thisWeekRows_(st, categories, flips, ONE_WEEK, weeksLeft);
   const dogWatch = dogWatchLines_(st, lastCount, gain, pct);
 
-  const odds = { title: {}, last: {} };
-  SC_MANAGERS.forEach(n => { odds.title[n] = pct(titleCount[n]); odds.last[n] = pct(lastCount[n]); });
+  // finish-place odds (1st..4th, % of sims) and the middle 80% of final totals
+  const odds = { title: {}, last: {}, places: {}, totals: {} };
+  SC_MANAGERS.forEach(n => {
+    odds.places[n] = scRoundTo100_(placeCount[n].map(c => 100 * c / SC_SIMS));
+    odds.title[n] = odds.places[n][0];
+    odds.last[n] = odds.places[n][3];
+    const t = totalsSeen[n].slice().sort((a, b) => a - b);
+    const q = f => Math.round(t[Math.min(t.length - 1, Math.floor(f * t.length))] * 2) / 2;
+    odds.totals[n] = { now: st.total[n], low: q(0.1), mid: q(0.5), high: q(0.9) };
+  });
 
   return {
     asOf: label,
@@ -459,6 +470,26 @@ function scShare_(totals, best, counter) {
   const target = best ? Math.max.apply(null, vals) : Math.min.apply(null, vals);
   const hit = SC_MANAGERS.filter(n => Math.abs(totals[n] - target) < 1e-9);
   hit.forEach(n => { counter[n] += 1 / hit.length; });
+}
+// 1st..4th with ties split, same idea as scShare_
+function scPlaces_(totals, counter) {
+  const names = SC_MANAGERS.slice().sort((a, b) => totals[b] - totals[a]);
+  let i = 0;
+  while (i < names.length) {
+    let j = i;
+    while (j + 1 < names.length && Math.abs(totals[names[j + 1]] - totals[names[i]]) < 1e-9) j++;
+    const share = 1 / (j - i + 1);
+    for (let k = i; k <= j; k++) for (let p = i; p <= j; p++) counter[names[k]][p] += share;
+    i = j + 1;
+  }
+}
+// rounds a list of percentages so it still adds to 100
+function scRoundTo100_(vals) {
+  const floors = vals.map(Math.floor);
+  let left = 100 - floors.reduce((s, v) => s + v, 0);
+  vals.map((v, i) => ({ i: i, r: v - floors[i] })).sort((a, b) => b.r - a.r)
+    .forEach(o => { if (left > 0) { floors[o.i]++; left--; } });
+  return floors;
 }
 function scNum_(v) {
   const r = Math.round(v * 10) / 10;
