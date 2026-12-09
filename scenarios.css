@@ -1,0 +1,102 @@
+/* ============================================================
+   Path to the Title — What's Left tiles, scenario blocks, locks,
+   and the Home "This Week" card. Loaded after field.css and uses its
+   tokens. To roll back: remove the <link> to this file in index.html.
+   ============================================================ */
+
+/* ---------- Status pills ---------- */
+.status-pill {
+  display: inline-flex; align-items: center;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  padding: 3px 8px; border-radius: 999px; white-space: nowrap; flex: none;
+}
+.status-pill.is-locked { background: var(--accent); color: #1a1400; }
+.status-pill.is-likely { box-shadow: inset 0 0 0 1px var(--accent); color: var(--accent); }
+.status-pill.is-open { box-shadow: inset 0 0 0 1px rgba(236, 241, 237, 0.2); color: var(--text-muted); }
+
+.lock-icon { width: 12px; height: 12px; flex: none; }
+
+/* ---------- Scenario lines (shared) ---------- */
+.scenario-line { display: flex; gap: 10px; font-size: 13.5px; line-height: 1.5; color: var(--text-muted); }
+.scenario-line > i { width: 3px; flex: none; border-radius: 2px; background: var(--accent); margin: 4px 0; }
+.scenario-line b { color: var(--text); font-weight: 600; }
+
+/* ---------- Scoring: What's Left ---------- */
+.whats-left-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.wl-tile { padding: 10px 12px; border-radius: 12px; background: var(--card); box-shadow: var(--lift); }
+.wl-tile.is-hot { box-shadow: var(--lift), inset 0 0 0 1px var(--accent); }
+.wl-tile__label { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-meta); font-weight: 600; }
+.wl-tile.is-hot .wl-tile__label { color: var(--accent); }
+.wl-tile__big { font-size: 15px; font-weight: 600; margin-top: 3px; color: var(--text); }
+.wl-tile__small { font-size: 11px; color: var(--text-meta); margin-top: 1px; }
+
+/* ---------- Scoring: pillar tab locks + meta line ---------- */
+.pillar-tab { display: inline-flex; align-items: center; gap: 5px; }
+.tab-lock { display: inline-flex; align-items: center; gap: 2px; font-size: 10px; font-weight: 600; color: var(--accent); }
+.tab-lock .lock-icon { width: 11px; height: 11px; }
+.pillar-meta {
+  display: flex; justify-content: space-between; gap: 10px;
+  font-size: 12px; color: var(--text-meta); margin: 4px 2px 12px;
+}
+
+/* ---------- Scoring: scenario block under each table ---------- */
+.scenario-block {
+  margin: 4px 6px 0; padding: 12px 0 6px;
+  border-top: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.scenario-block__head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.scenario-block__title { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-meta); font-weight: 600; }
+.scenario-final { display: flex; align-items: center; gap: 10px; font-size: 13px; line-height: 1.45; color: var(--text-muted); }
+.scenario-final .lock-icon { width: 14px; height: 14px; color: var(--accent); }
+.scoring-flip-face.is-locked, .scoring-static-card.is-locked { box-shadow: 0 0 0 1px rgba(242, 204, 12, 0.5); }
+
+/* A plain card that looks like a flip face but doesn't flip (Sleeper Final Placement, Playoff Pool scenarios) */
+.scoring-static-card { padding: 8px; border-radius: 18px; background: var(--card); box-shadow: var(--lift); margin-top: 12px; }
+.scoring-static-card .table-card { margin-bottom: 0; box-shadow: none; padding: 0; background: none; }
+.scoring-static-card.is-scenario-only { margin: 0 0 12px; padding: 4px 10px 8px; }
+.scoring-static-card.is-scenario-only .scenario-block { border-top: 0; margin: 0; }
+
+/* ---------- Home: This Week ---------- */
+.this-week-label { display: flex; justify-content: space-between; align-items: baseline; }
+.this-week-label span:last-child { letter-spacing: 0; text-transform: none; font-size: 12px; }
+.this-week-card { border-radius: 14px; background: var(--card); box-shadow: var(--lift); overflow: hidden; }
+.this-week-row { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.this-week-row + .this-week-row { border-top: 1px solid var(--line); }
+.this-week-row__head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.this-week-row__title { font-size: 15px; font-weight: 600; color: var(--text); }
+.this-week-link {
+  appearance: none; width: 100%; min-height: 48px; padding: 0 16px;
+  display: flex; justify-content: space-between; align-items: center;
+  background: none; border: 0; border-top: 1px solid var(--line);
+  font: inherit; font-size: 13px; font-weight: 500; color: var(--text-muted); cursor: pointer;
+}
+.this-week-link svg { width: 16px; height: 16px; }
+
+/* ---------- Home: Dog Watch escape routes ---------- */
+.dog-watch-extra {
+  margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 6px;
+  font-size: 13px; line-height: 1.5; color: var(--text-muted);
+}
+.dog-watch-extra b { color: var(--text); font-weight: 600; }
+
+/* Desktop: cards inside the category panel use the raised tone, like the flip faces */
+@media (min-width: 1024px) {
+  #categorySlot .scoring-static-card { background: var(--surface-2); }
+  #sleeperCards { min-width: 0; }
+}
+@media (min-width: 1024px) {
+  /* the meta line joins the tabs + content panel */
+  #pillarMetaSlot:not(:empty) { background: var(--card); padding: 16px 24px 0; }
+  #pillarMetaSlot .pillar-meta { margin: 0; }
+}
+
+/* Sleeper: Final Placement sits right under the Points flip card */
+#sleeperCards .scoring-static-card { margin: -12px 0 24px; }
+@media (min-width: 1024px) {
+  #sleeperCards .scoring-static-card { margin: 12px 0 0; }
+}
+@media (min-width: 1024px) {
+  .whats-left-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+}
