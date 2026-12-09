@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:56:23.547Z",
+  "generatedAt": "2026-12-09T19:22:02.195Z",
   "managers": [
     {
       "name": "Ben",
@@ -12198,5 +12198,171 @@
       "manager": "Mason",
       "roast": "B- : Won 128.46 to 88.14 and beat projection by 6.0 with no bench flag, so the programmer finally shipped a lineup without a bug. His opponent scoring 88.14 is also the best evidence yet for his luck theory. His 6 Pick'em picks were the worst of the four, and a 100.2 in FanDuel was third. He's 6-7, still last in Sleeper points for, and his overall lead is down to 3.5 over Caleb. The guy who's \"due\" for last is one bad week from finding out what second feels like."
     }
-  ]
+  ],
+  "scenarios": {
+    "asOf": "Week 13 Recap",
+    "sims": 4000,
+    "thisWeek": [
+      {
+        "title": "Sleeper · Points",
+        "tag": "FINAL WEEK",
+        "lines": [
+          {
+            "who": "Ben",
+            "text": "needs to outscore Caleb by 10+ this week to take 1st."
+          }
+        ]
+      },
+      {
+        "title": "FanDuel · Wins",
+        "tag": "CLINCH WATCH",
+        "lines": [
+          {
+            "who": "Mason",
+            "text": "clinches the 4 pts with 1 more win."
+          }
+        ]
+      },
+      {
+        "title": "FanDuel · Total",
+        "tag": "SWING",
+        "lines": [
+          {
+            "who": "Caleb vs Kyle",
+            "text": "15.5 apart for 3 pts vs 2. Kyle flips it 32% of the time this week."
+          }
+        ]
+      }
+    ],
+    "dogWatch": [
+      {
+        "who": "Ben",
+        "text": "is 1.5 behind Kyle and ends up last in 83% of sims."
+      },
+      {
+        "who": "Best way out:",
+        "text": "Sleeper · Points, where he’s 9.6 back of Caleb."
+      },
+      {
+        "who": "Kyle",
+        "text": "is next man down (17% to finish last)."
+      }
+    ],
+    "categories": {
+      "fdWins": {
+        "status": "LIKELY",
+        "lines": [
+          {
+            "who": "Mason",
+            "text": "clinches the 4 pts with 1 more win."
+          },
+          {
+            "who": "Ben",
+            "text": "can't catch Mason (max 6), but needs 3 wins to pass Caleb and Kyle."
+          }
+        ]
+      },
+      "fdTop5Total": {
+        "status": "LIKELY",
+        "lines": [
+          {
+            "who": "Kyle",
+            "text": "is 55.9 back of Mason. Only weeks better than his 5th-best score count, and Mason holds 1st in 94% of sims."
+          },
+          {
+            "who": "Kyle vs Caleb",
+            "text": "43.6 apart for 3 pts vs 2."
+          }
+        ]
+      },
+      "fdTop10Total": {
+        "status": "LIKELY",
+        "lines": [
+          {
+            "who": "Kyle",
+            "text": "is 89.2 back of Mason. Only weeks better than his 10th-best score count, and Mason holds 1st in 93% of sims."
+          },
+          {
+            "who": "Kyle vs Caleb",
+            "text": "11.3 apart for 3 pts vs 2."
+          }
+        ]
+      },
+      "fdSeasonTotal": {
+        "status": "LIKELY",
+        "lines": [
+          {
+            "who": "Caleb",
+            "text": "needs ~21 a week on Mason to take 1st. Mason holds on in 93% of sims."
+          },
+          {
+            "who": "Caleb vs Kyle",
+            "text": "15.5 apart for 3 pts vs 2."
+          }
+        ]
+      },
+      "sleeperPts": {
+        "status": "OPEN",
+        "lines": [
+          {
+            "who": "Ben",
+            "text": "needs to outscore Caleb by 10+ this week to take 1st."
+          },
+          {
+            "who": "Mason",
+            "text": "needs to outscore Kyle by 42+ this week to get out of last here."
+          }
+        ]
+      },
+      "pickem": {
+        "status": "OPEN",
+        "lines": [
+          {
+            "who": "Mason",
+            "text": "needs 3 more correct picks than Ben over the last 5 weeks to take 1st. Ben holds on in 63% of sims."
+          },
+          {
+            "who": "Caleb",
+            "text": "needs 3 more correct picks than Kyle over the last 5 weeks to get off the bottom."
+          }
+        ]
+      },
+      "sleeperPlacement": {
+        "status": "OPEN",
+        "lines": [
+          {
+            "who": "Caleb",
+            "text": "holds 1st for now. Places are final after Wk 17."
+          },
+          {
+            "who": "Kyle",
+            "text": "is in 4th. Each spot he climbs is worth +1."
+          }
+        ]
+      },
+      "playoffs": {
+        "status": "OPEN",
+        "lines": [
+          {
+            "who": "All four",
+            "text": "are tied at 0. Points come in as division winners and playoff games are decided."
+          }
+        ]
+      }
+    },
+    "odds": {
+      "title": {
+        "Ben": 0,
+        "Caleb": 5,
+        "Kyle": 2,
+        "Mason": 94
+      },
+      "last": {
+        "Ben": 83,
+        "Caleb": 0,
+        "Kyle": 17,
+        "Mason": 0
+      }
+    }
+  }
 }
