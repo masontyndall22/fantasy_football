@@ -405,11 +405,11 @@ function placementSimLines_(pl, pct, sl) {
   const lines = [];
   const top = SC_MANAGERS.slice().sort((a, b) => pl.top[b] - pl.top[a]);
   lines.push(pl.top[top[0]] === SC_SIMS
-    ? { who: top[0], text: 'has clinched the highest finish of the four (4 pts). He wins the whole Sleeper league in ' + pct(pl.champ[top[0]]) + '% of sims.' }
-    : { who: top[0], text: 'finishes highest of the four in ' + pct(pl.top[top[0]]) + '% of sims and wins the whole Sleeper league in ' + pct(pl.champ[top[0]]) + '%.' });
+    ? { who: top[0], text: 'has clinched the highest finish of the four (4 pts). He wins the whole Sleeper league in ' + scP_(pct(pl.champ[top[0]])) + ' of sims.' }
+    : { who: top[0], text: 'finishes highest of the four in ' + scP_(pct(pl.top[top[0]])) + ' of sims and wins the whole Sleeper league in ' + scP_(pct(pl.champ[top[0]])) + '.' });
   SC_MANAGERS.filter(n => pl.inPlayoffs[n] > 0 && pl.inPlayoffs[n] < SC_SIMS)
     .sort((a, b) => pl.inPlayoffs[b] - pl.inPlayoffs[a])
-    .forEach(n => lines.push({ who: n, text: 'makes the Sleeper playoffs in ' + pct(pl.inPlayoffs[n]) + '% of sims. Missing them means 4th here (1 pt).' }));
+    .forEach(n => lines.push({ who: n, text: 'makes the Sleeper playoffs in ' + scP_(pct(pl.inPlayoffs[n])) + ' of sims. Missing them means 4th here (1 pt).' }));
   SC_MANAGERS.filter(n => pl.inPlayoffs[n] === 0)
     .forEach(n => lines.push({ who: n, text: 'missed the Sleeper playoffs, so he’s locked into 4th here.' }));
   // a big name with real downside
@@ -417,7 +417,7 @@ function placementSimLines_(pl, pct, sl) {
     .map(n => ({ n: n, p: pl.bottom[n] }))
     .filter(o => pct(o.p) >= 5 && o.p < SC_SIMS && lines.every(l => l.who !== o.n))
     .sort((a, b) => b.p - a.p)[0];
-  if (risk && lines.length < 3) lines.push({ who: risk.n, text: 'still ends up 4th of the four in ' + pct(risk.p) + '% of sims.' });
+  if (risk && lines.length < 3) lines.push({ who: risk.n, text: 'still ends up 4th of the four in ' + scP_(pct(risk.p)) + ' of sims.' });
   return lines.slice(0, 3);
 }
 
@@ -428,8 +428,8 @@ function playoffRaceRow_(pl, pct) {
   return { title: 'Sleeper · Playoff race', tag: 'FINAL WEEK', lines: [{
     who: bubble.join(' and '),
     text: bubble.length === 1
-      ? 'makes the playoffs in ' + pct(pl.inPlayoffs[bubble[0]]) + '% of sims. Missing them is worth 1 pt in Final Placement.'
-      : 'are fighting for the last spots: ' + bubble.map(n => n + ' ' + pct(pl.inPlayoffs[n]) + '%').join(', ') + '. Missing out means 4th in Final Placement.',
+      ? 'makes the playoffs in ' + scP_(pct(pl.inPlayoffs[bubble[0]])) + ' of sims. Missing them is worth 1 pt in Final Placement.'
+      : 'are fighting for the last spots: ' + bubble.map(n => n + ' ' + scP_(pct(pl.inPlayoffs[n])) + '').join(', ') + '. Missing out means 4th in Final Placement.',
   }] };
 }
 
@@ -450,15 +450,15 @@ function linesForTotals_(key, raw, W, model, holdPct) {
     lines.push({ who: o[0] + ' and ' + o[1], text: 'are tied for 1st.' });
   } else if (cfg.topN) {
     lines.push({ who: o[1], text: 'is ' + scNum_(gap1) + ' back of ' + o[0] + '. Only weeks better than his ' +
-      cfg.topN + 'th-best score count, and ' + o[0] + ' holds 1st in ' + holdPct + '% of sims.' });
+      cfg.topN + 'th-best score count, and ' + o[0] + ' holds 1st in ' + scP_(holdPct) + ' of sims.' });
   } else if (W === 1) {
     lines.push({ who: o[1], text: 'needs to ' + verb + ' ' + o[0] + ' by ' + scNeed_(gap1, isPicks) + ' this week to take 1st.' });
   } else if (isPicks) {
     lines.push({ who: o[1], text: 'needs ' + scPicks_(gap1) + ' more correct picks than ' + o[0] + ' over the last ' + W +
-      ' weeks to take 1st. ' + o[0] + ' holds on in ' + holdPct + '% of sims.' });
+      ' weeks to take 1st. ' + o[0] + ' holds on in ' + scP_(holdPct) + ' of sims.' });
   } else {
     lines.push({ who: o[1], text: 'needs ~' + scPerWeek_(gap1 / W, isPicks) + ' a week on ' + o[0] +
-      ' to take 1st. ' + o[0] + ' holds on in ' + holdPct + '% of sims.' });
+      ' to take 1st. ' + o[0] + ' holds on in ' + scP_(holdPct) + ' of sims.' });
   }
 
   // 2) whichever lower battle is closer: 2nd vs 3rd, or getting out of last
@@ -556,7 +556,7 @@ function thisWeekRows_(st, categories, flips, nSims, weeksLeft, race) {
     const hi = st.tier[c.k][c.a], lo = st.tier[c.k][c.b];
     rows.push({ title: SC_CATS[c.k].title, tag: 'SWING', lines: [{ who: c.a + ' vs ' + c.b,
       text: scNum_(gap) + ' apart for ' + scNum_(hi) + ' pts vs ' + scNum_(lo) + '. ' +
-        c.b + ' flips it ' + Math.round(c.p * 100) + '% of the time this week.' }] });
+        c.b + ' flips it ' + scP_(Math.round(c.p * 100)) + ' of the time this week.' }] });
     used[c.k] = true;
   });
   return rows;
@@ -568,7 +568,7 @@ function dogWatchLines_(st, lastPct, gain) {
   const lines = [];
   const gap = st.total[next] - st.total[last];
   lines.push({ who: last, text: (gap === 0 ? 'is tied with ' + next + ' at the bottom' : 'is ' + scNum_(gap) + ' behind ' + next) +
-    ' and ends up last in ' + lastPct[last] + '% of sims.' });
+    ' and ends up last in ' + scP_(lastPct[last]) + ' of sims.' });
 
   // the category where he gains the most points on average
   let best = null;
@@ -582,7 +582,7 @@ function dogWatchLines_(st, lastPct, gain) {
     if (best.k === 'sleeperPlacement') lines.push({ who: 'Best way out:', text: 'the Sleeper playoffs, worth +' + scNum_(best.avg) + ' pts to him on average.' });
     else if (ahead) lines.push({ who: 'Best way out:', text: SC_CATS[best.k].title + ', where he’s ' + scNum_(raw[ahead] - raw[last]) + ' back of ' + ahead + '.' });
   }
-  lines.push({ who: next, text: 'is next man down (' + lastPct[next] + '% to finish last).' });
+  lines.push({ who: next, text: 'is next man down (' + scP_(lastPct[next]) + ' to finish last).' });
   return lines;
 }
 
@@ -637,8 +637,8 @@ function writeScenariosSheet_(ss, sc) {
     const c = sc.categories[k];
     table.push([SC_CATS[k].title, c.status, c.final || c.lines.map(l => l.who + ' ' + l.text).join('\n')]);
   });
-  table.push(['Title odds', '', SC_MANAGERS.map(n => n + ' ' + sc.odds.title[n] + '%').join(' · ')]);
-  table.push(['Last-place odds', '', SC_MANAGERS.map(n => n + ' ' + sc.odds.last[n] + '%').join(' · ')]);
+  table.push(['Title odds', '', SC_MANAGERS.map(n => n + ' ' + scP_(sc.odds.title[n]) + '').join(' · ')]);
+  table.push(['Last-place odds', '', SC_MANAGERS.map(n => n + ' ' + scP_(sc.odds.last[n]) + '').join(' · ')]);
   sheet.getRange(4, 1, table.length, 3).setValues(table);
   sheet.getRange(4, 1, 1, 3).setFontWeight('bold');
   sheet.getRange('A1').setWrap(false);
@@ -703,6 +703,8 @@ function scRoundTo100_(vals) {
     .forEach(o => { if (left > 0) { floors[o.i]++; left--; } });
   return floors;
 }
+// percent for text: a sim count that rounds to 0 or 100 isn't a certainty
+function scP_(v) { return v <= 0 ? '<1%' : v >= 100 ? '>99%' : v + '%'; }
 function scNum_(v) {
   const r = Math.round(v * 10) / 10;
   return String(r % 1 === 0 ? r : r.toFixed(1));
