@@ -1,4 +1,4 @@
-const CACHE_NAME = "the-league-shell-v15";
+const CACHE_NAME = "the-league-shell-v16";
 const APP_SHELL = [
   "./",
   "./index.html",
