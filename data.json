@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:55:19.373Z",
+  "generatedAt": "2026-12-09T20:05:32.833Z",
   "managers": [
     {
       "name": "Ben",
@@ -12214,6 +12214,16 @@
         ]
       },
       {
+        "title": "Sleeper · Playoff race",
+        "tag": "FINAL WEEK",
+        "lines": [
+          {
+            "who": "Mason and Kyle",
+            "text": "are fighting for the last spots: Mason 64%, Kyle 60%. Missing out means 4th in Final Placement."
+          }
+        ]
+      },
+      {
         "title": "FanDuel · Wins",
         "tag": "CLINCH WATCH",
         "lines": [
@@ -12222,22 +12232,12 @@
             "text": "clinches the 4 pts with 1 more win."
           }
         ]
-      },
-      {
-        "title": "FanDuel · Total",
-        "tag": "SWING",
-        "lines": [
-          {
-            "who": "Caleb vs Kyle",
-            "text": "15.5 apart for 3 pts vs 2. Kyle flips it 32% of the time this week."
-          }
-        ]
       }
     ],
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 1.5 behind Kyle and ends up last in 83% of sims."
+        "text": "is 1.5 behind Kyle and ends up last in 78% of sims."
       },
       {
         "who": "Best way out:",
@@ -12245,7 +12245,7 @@
       },
       {
         "who": "Kyle",
-        "text": "is next man down (17% to finish last)."
+        "text": "is next man down (16% to finish last)."
       }
     ],
     "categories": {
@@ -12293,7 +12293,7 @@
         "lines": [
           {
             "who": "Caleb",
-            "text": "needs ~21 a week on Mason to take 1st. Mason holds on in 93% of sims."
+            "text": "needs ~21 a week on Mason to take 1st. Mason holds on in 92% of sims."
           },
           {
             "who": "Caleb vs Kyle",
@@ -12319,7 +12319,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "needs 3 more correct picks than Ben over the last 5 weeks to take 1st. Ben holds on in 63% of sims."
+            "text": "needs 3 more correct picks than Ben over the last 5 weeks to take 1st. Ben holds on in 62% of sims."
           },
           {
             "who": "Caleb",
@@ -12332,11 +12332,15 @@
         "lines": [
           {
             "who": "Caleb",
-            "text": "holds 1st for now. Places are final after Wk 17."
+            "text": "finishes highest of the four in 43% of sims and wins the whole Sleeper league in 35%."
+          },
+          {
+            "who": "Mason",
+            "text": "makes the Sleeper playoffs in 64% of sims. Missing them means 4th here (1 pt)."
           },
           {
             "who": "Kyle",
-            "text": "is in 4th. Each spot he climbs is worth +1."
+            "text": "makes the Sleeper playoffs in 60% of sims. Missing them means 4th here (1 pt)."
           }
         ]
       },
@@ -12354,37 +12358,37 @@
       "title": {
         "Ben": 0,
         "Caleb": 5,
-        "Kyle": 2,
-        "Mason": 93
+        "Kyle": 5,
+        "Mason": 91
       },
       "last": {
-        "Ben": 83,
-        "Caleb": 0,
-        "Kyle": 17,
+        "Ben": 78,
+        "Caleb": 5,
+        "Kyle": 16,
         "Mason": 0
       },
       "places": {
         "Ben": [
           0,
-          0,
-          17,
-          83
+          1,
+          21,
+          78
         ],
         "Caleb": [
           5,
-          77,
-          18,
-          0
+          60,
+          30,
+          5
         ],
         "Kyle": [
-          2,
-          17,
-          64,
-          17
+          5,
+          31,
+          48,
+          16
         ],
         "Mason": [
-          93,
-          6,
+          91,
+          8,
           1,
           0
         ]
@@ -12394,25 +12398,25 @@
           "now": 16.5,
           "low": 15.5,
           "mid": 16.5,
-          "high": 17.5
+          "high": 18.5
         },
         "Caleb": {
           "now": 21,
-          "low": 19.5,
-          "mid": 20.5,
+          "low": 18.5,
+          "mid": 20,
           "high": 22.5
         },
         "Kyle": {
           "now": 18,
           "low": 16.5,
-          "mid": 18,
-          "high": 20
+          "mid": 19,
+          "high": 21.5
         },
         "Mason": {
           "now": 24.5,
-          "low": 23,
+          "low": 22.5,
           "mid": 24.5,
-          "high": 25.5
+          "high": 26
         }
       }
     }
