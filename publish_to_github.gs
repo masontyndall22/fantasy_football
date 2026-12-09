@@ -86,7 +86,7 @@ function buildDashboardJson_(ss) {
     currentSummary: homeContent.currentSummary,
     currentWeekLabel: homeContent.currentWeekLabel,
     weeklyRoasts: homeContent.weeklyRoasts,
-    scenarios: readScenarios_(ss),
+    scenarios: readScenarios_(ss),   // scenarios.gs
   };
 }
  
@@ -816,24 +816,6 @@ function readHomeContent_(ss) {
     .filter(r => r[0] && r[1])
     .map(r => ({ manager: r[0], roast: r[1] }));
   return { currentSummary, currentWeekLabel, weeklyRoasts };
-}
- 
-// Path to the Title scenarios. The scenario engine writes one JSON blob
-// into Scenarios!A1 each week (shape documented at the top of
-// js/scenarios.js). Returns null when the sheet or cell is missing or the
-// JSON doesn't parse, and the app simply hides those sections.
-function readScenarios_(ss) {
-  const sheet = ss.getSheetByName('Scenarios');
-  if (!sheet) return null;
-  const raw = String(sheet.getRange('A1').getValue() || '').trim();
-  if (!raw) return null;
-  try {
-    const parsed = JSON.parse(raw);
-    return (parsed && typeof parsed === 'object') ? parsed : null;
-  } catch (e) {
-    Logger.log('Scenarios!A1 is not valid JSON, skipping: ' + e);
-    return null;
-  }
 }
  
 function readLeagueHistory_(ss) {

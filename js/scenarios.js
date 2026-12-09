@@ -10,9 +10,9 @@ import { PILLARS } from "./state.js";
 //    ends, so What's Left is correct per section and a category locks on its
 //    own once its last week is in the books.
 //
-// 2. data.scenarios, written by the scenario engine in Apps Script into
-//    Scenarios!A1 as JSON and published by publish_to_github.gs. Everything
-//    below hides itself if it's missing, so the app works without it.
+// 2. data.scenarios, built by scenarios.gs (Apps Script) on every publish
+//    and also written to the Scenarios tab for review. Everything below
+//    hides itself if it's missing, so the app works without it.
 //
 //    {
 //      "asOf": "Week 13",
@@ -25,7 +25,8 @@ import { PILLARS } from "./state.js";
 //        "fdWins": { "status": "LIKELY",   // LOCKED | LIKELY | OPEN
 //                    "lines": [{ "who": "Mason", "text": "clinches the 4 pts with 1 more win." }],
 //                    "final": "optional one-liner shown once LOCKED" }
-//      }
+//      },
+//      "odds": { "title": { "Mason": 94 }, "last": { "Ben": 83 } }   // % of sims, not shown yet
 //    }
 
 // Last NFL week of each category. Playoff Pool has no week: it ends when
