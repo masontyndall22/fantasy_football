@@ -3,9 +3,9 @@ import { fmt, escapeHtml } from "../format.js";
 import { rankCategory, pointsFor } from "../ranking.js";
 import { state, store, PILLARS, ALL_CATEGORIES } from "../state.js";
 import { renderPlayoffPoolSection } from "./playoffs.js";
+import { whatsLeftHtml, scenarioBlockHtml, categoryStatus, pillarLockBadgeHtml, pillarMetaHtml, ordinal } from "../scenarios.js";
 import { renderCurrentSeasonRosterCard } from "./current-season-roster.js";
 
-const TOTAL_WEEKS = 14;
 const MAX_STANDINGS_POINTS = 33; // fixed ceiling for the leaderboard bar fill — not the current leader's score
 const SAFE_SCORE = 22;
 
@@ -18,35 +18,13 @@ export function renderScoring(data) {
   renderCategorySection(managers, data);
 }
 
-// ---------------- Weeks Left header ----------------
-function parseWeekNumber_(label) {
-  const m = /\d+/.exec(label || "");
-  return m ? Number(m[0]) : null;
-}
-
-function weeksLeftTier_(weeksLeft) {
-  if (weeksLeft > 8) return "green";
-  if (weeksLeft > 4) return "purple";
-  if (weeksLeft > 1) return "yellow";
-  return "red";
-}
-
+// ---------------- What's Left header ----------------
+// What's Left: one tile per competition, each with its own end week
+// (Sleeper points Wk 14, Sleeper playoffs Wk 15–17, FanDuel + Pick'em Wk 18,
+// Playoff Pool at the Super Bowl). Replaces the single 14-week counter,
+// which was wrong for FanDuel and Pick'em.
 function renderWeeksLeft(data) {
-  const slot = $("#weeksLeftSlot");
-  const weekNum = parseWeekNumber_(data.currentWeekLabel);
-  if (weekNum == null) { slot.innerHTML = ""; return; } // no parseable week (e.g. "Keeper Review") — nothing to show
-  const weeksLeft = Math.max(0, TOTAL_WEEKS - weekNum);
-  const tier = weeksLeftTier_(weeksLeft);
-  slot.innerHTML = `
-    <div class="weeks-left-card tier-${tier}">
-      <div class="weeks-left-card__icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18"></path><path d="M8 3v4"></path><path d="M16 3v4"></path></svg>
-      </div>
-      <div>
-        <div class="weeks-left-card__count">${weeksLeft} of ${TOTAL_WEEKS}</div>
-        <div class="weeks-left-card__label">Weeks Left</div>
-      </div>
-    </div>`;
+  $("#weeksLeftSlot").innerHTML = whatsLeftHtml(data);
 }
 
 // ---------------- Generic measured-height flip card ----------------
@@ -61,7 +39,7 @@ function renderWeeksLeft(data) {
 // already validated for the Leaderboard/Breakdown card previously.
 let activeFlipCardIds = [];
 
-function renderMeasuredFlipCard_(containerId, frontHtml, backHtml, isFlippedGetter, onToggle) {
+function renderMeasuredFlipCard_(containerId, frontHtml, backHtml, isFlippedGetter, onToggle, frontClass = "") {
   if (!activeFlipCardIds.includes(containerId)) activeFlipCardIds.push(containerId);
   const container = $(`#${containerId}`);
   if (!container) return;
@@ -69,7 +47,7 @@ function renderMeasuredFlipCard_(containerId, frontHtml, backHtml, isFlippedGett
   container.innerHTML = `
     <div class="scoring-flip-wrapper">
       <div class="scoring-flip-inner ${flipped ? "is-flipped" : ""}" id="${containerId}-inner">
-        <div class="scoring-flip-face" id="${containerId}-front">${frontHtml}</div>
+        <div class="scoring-flip-face ${frontClass}" id="${containerId}-front">${frontHtml}</div>
         <div class="scoring-flip-face" id="${containerId}-back">${backHtml}</div>
       </div>
     </div>`;
@@ -181,7 +159,7 @@ function buildBreakdownTableHtml_(managers) {
 // ---------------- By Category (pillar tabs, full-bleed equal-width) ----------------
 function renderPillarTabs() {
   $("#pillarTabs").innerHTML = PILLARS.map(p =>
-    `<button class="pillar-tab ${p.key === state.pillar ? "is-active" : ""}" data-pillar="${p.key}">${p.label}</button>`
+    `<button class="pillar-tab ${p.key === state.pillar ? "is-active" : ""}" data-pillar="${p.key}">${p.label}${pillarLockBadgeHtml(store.data, p.key)}</button>`
   ).join("");
   $$(".pillar-tab", $("#pillarTabs")).forEach(btn => {
     btn.addEventListener("click", () => {
@@ -194,6 +172,8 @@ function renderPillarTabs() {
 
 function renderCategorySection(managers, data) {
   const slot = $("#categorySlot");
+  const meta = $("#pillarMetaSlot");
+  if (meta) meta.innerHTML = pillarMetaHtml(data, state.pillar);
   if (state.pillar === "sleeper") {
     renderSleeperSection_(slot, managers, data);
   } else if (state.pillar === "fanduel") {
@@ -201,9 +181,16 @@ function renderCategorySection(managers, data) {
   } else if (state.pillar === "pickem") {
     renderPickemSection_(slot, managers, data);
   } else {
-    renderPlayoffPoolSection(slot, data);
+    // Scenario card sits above the pool in its own element, since the pool
+    // re-renders its own slot on every manager-tab click.
+    const poolRows = rankCategory(managers, m => m.playoffBracketScore);
+    const block = scenarioBlockHtml(data, "playoffs", poolRows);
+    slot.innerHTML = `${block ? `<div class="scoring-static-card is-scenario-only ${categoryStatus(data, "playoffs") === "LOCKED" ? "is-locked" : ""}">${block}</div>` : ""}<div id="playoffPoolSlot"></div>`;
+    renderPlayoffPoolSection($("#playoffPoolSlot"), data);
   }
 }
+
+const lockedClass_ = (data, key) => (categoryStatus(data, key) === "LOCKED" ? "is-locked" : "");
 
 // ---------------- FanDuel: 4 independently-flippable weekly-breakdown cards ----------------
 function renderFanDuelSection_(slot, managers, data) {
@@ -223,6 +210,7 @@ function renderFanDuelSection_(slot, managers, data) {
           <tbody>${rows.map(r => `<tr><td>${escapeHtml(r.name)}</td><td>${fmt(r.value)}</td><td class="pts">${fmt(r.points)}</td></tr>`).join("")}</tbody>
         </table>
       </div>
+      ${scenarioBlockHtml(data, cat.key, rows)}
       <div class="scoring-caption">Tap to see weekly breakdown</div>`;
 
     const backHtml = cat.key === "fdWins"
@@ -231,7 +219,8 @@ function renderFanDuelSection_(slot, managers, data) {
 
     renderMeasuredFlipCard_(`fdCard-${cat.key}`, frontHtml, backHtml,
       () => !!state.fanduelCardFlipped[cat.key],
-      () => { state.fanduelCardFlipped[cat.key] = !state.fanduelCardFlipped[cat.key]; });
+      () => { state.fanduelCardFlipped[cat.key] = !state.fanduelCardFlipped[cat.key]; },
+      lockedClass_(data, cat.key));
   });
 }
 
@@ -298,23 +287,32 @@ function renderSleeperSection_(slot, managers, data) {
   const sleeperPillar = PILLARS.find(p => p.key === "sleeper");
   const pointsCat = sleeperPillar.categories.find(c => c.key === "sleeperPts");
   const placeCat = sleeperPillar.categories.find(c => c.key === "sleeperPlacement");
-  const pointsMap = pointsFor(managers, pointsCat);
-  const placeMap = pointsFor(managers, placeCat);
-  const combinedRows = managers.map(m => ({
-    name: m.name,
-    points: pointsCat.valueFn(m),
-    place: placeCat.valueFn(m),
-    pts: (pointsMap[m.name] || 0) + (placeMap[m.name] || 0),
-  })).sort((a, b) => b.pts - a.pts);
+  // Two cards, so Points can lock after Wk 14 while Final Placement is
+  // still being decided in the Wk 15–17 playoffs.
+  const pointsRows = rankCategory(managers, pointsCat.valueFn, pointsCat.higherBetter);
+  const placeRows = rankCategory(managers, placeCat.valueFn, placeCat.higherBetter);
 
   const frontHtml = `
     <div class="table-card">
       <table class="data-table">
-        <thead><tr><th>Manager</th><th>Points</th><th>Place</th><th>Pts</th></tr></thead>
-        <tbody>${combinedRows.map(r => `<tr><td>${escapeHtml(r.name)}</td><td>${fmt(r.points)}</td><td>${fmt(r.place)}</td><td class="pts">${fmt(r.pts)}</td></tr>`).join("")}</tbody>
+        <thead><tr><th>Manager</th><th>Points</th><th>Pts</th></tr></thead>
+        <tbody>${pointsRows.map(r => `<tr><td>${escapeHtml(r.name)}</td><td>${fmt(r.value)}</td><td class="pts">${fmt(r.points)}</td></tr>`).join("")}</tbody>
       </table>
     </div>
+    ${scenarioBlockHtml(data, pointsCat.key, pointsRows)}
     <div class="scoring-caption">Tap to see weekly breakdown</div>`;
+
+  // Final Placement: place as 1st/2nd/3rd/4th, points by place (1st = 4).
+  const placementHtml = `
+    <div class="scoring-static-card ${lockedClass_(data, placeCat.key)}">
+      <div class="table-card">
+        <table class="data-table">
+          <thead><tr><th>Manager</th><th>Place</th><th>Pts</th></tr></thead>
+          <tbody>${placeRows.map(r => `<tr><td>${escapeHtml(r.name)}</td><td>${ordinal(r.value)}</td><td class="pts">${fmt(r.points)}</td></tr>`).join("")}</tbody>
+        </table>
+      </div>
+      ${scenarioBlockHtml(data, placeCat.key, placeRows)}
+    </div>`;
 
   const matchups = data.matchups || [];
   const seasons = matchups.map(m => Number(m.season)).filter(n => !isNaN(n));
@@ -348,12 +346,18 @@ function renderSleeperSection_(slot, managers, data) {
     </div>
     <div class="scoring-caption">Tap to see leaderboard</div>`;
 
+  // #sleeperCards keeps Points + Final Placement together as one column,
+  // so the desktop grid still puts the roster card beside them.
   slot.innerHTML = `
-    <div id="sleeperFlipCard"></div>
+    <div id="sleeperCards">
+      <div id="sleeperFlipCard"></div>
+      ${placementHtml}
+    </div>
     <div id="sleeperRosterCard"></div>`;
   renderMeasuredFlipCard_("sleeperFlipCard", frontHtml, backHtml,
     () => state.sleeperFlipped,
-    () => { state.sleeperFlipped = !state.sleeperFlipped; });
+    () => { state.sleeperFlipped = !state.sleeperFlipped; },
+    lockedClass_(data, pointsCat.key));
   renderCurrentSeasonRosterCard(managers, data);
 }
 
@@ -369,6 +373,7 @@ function renderPickemSection_(slot, managers, data) {
         <tbody>${rows.map(r => `<tr><td>${escapeHtml(r.name)}</td><td>${fmt(r.value)}</td><td class="pts">${fmt(r.points)}</td></tr>`).join("")}</tbody>
       </table>
     </div>
+    ${scenarioBlockHtml(data, cat.key, rows)}
     <div class="scoring-caption">Tap to see weekly breakdown</div>`;
 
   const weekly = data.pickemWeekly || {};
@@ -396,5 +401,6 @@ function renderPickemSection_(slot, managers, data) {
   slot.innerHTML = `<div id="pickemFlipCard"></div>`;
   renderMeasuredFlipCard_("pickemFlipCard", frontHtml, backHtml,
     () => state.pickemFlipped,
-    () => { state.pickemFlipped = !state.pickemFlipped; });
+    () => { state.pickemFlipped = !state.pickemFlipped; },
+    lockedClass_(data, cat.key));
 }

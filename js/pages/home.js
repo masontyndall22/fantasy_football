@@ -1,6 +1,7 @@
 import { $ } from "../dom.js";
 import { fmt, escapeHtml, formatRichText } from "../format.js";
 import { state, TONE, COPY_TONE } from "../state.js";
+import { thisWeekHtml, dogWatchExtraHtml } from "../scenarios.js";
 
 const TROPHY_SVG = '<svg class="leader-card__trophy" viewBox="0 0 24 24" fill="#e6c766" stroke="none"><path d="M6 3h12v2h2a1 1 0 0 1 1 1v1a4 4 0 0 1-4 4 5.5 5.5 0 0 1-3.09 2.44c.2 1.13.83 1.83 2.09 2.06.5.09.9.5.9 1.01v.99a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1v-.99c0-.51.4-.92.9-1.01 1.26-.23 1.89-.93 2.09-2.06A5.5 5.5 0 0 1 8.9 11H8a4 4 0 0 1-4-4V6a1 1 0 0 1 1-1h2V3Zm0 4V7H5a2 2 0 0 0 2 2V7Zm12 0a2 2 0 0 0 2-2h-2v2Z"></path></svg>';
 
@@ -35,13 +36,32 @@ export function renderHome(data) {
           <div class="on-notice__title">${escapeHtml(tone.title)}</div>
         </div>
         <div class="on-notice__body">${escapeHtml(tone.body(name))}</div>
+        ${dogWatchExtraHtml(data)}
       </div>`;
   } else {
     onNoticeSlot.innerHTML = "";
   }
 
   renderOtherStandings(ranked, maxPts);
+  renderThisWeek(data);
   renderWeeklyUpdate(data);
+}
+
+// ---------------- This Week (Path to the Title) ----------------
+// The 3 scenarios that matter most this week, picked by the scenario engine
+// (data.scenarios.thisWeek). Hidden when there's nothing to show. The full
+// per-category breakdown lives on Scoring.
+function renderThisWeek(data) {
+  const slot = $("#thisWeekSlot");
+  if (!slot) return;
+  slot.innerHTML = thisWeekHtml(data);
+  const link = $("#thisWeekToScoring");
+  if (link) {
+    link.addEventListener("click", () => {
+      const btn = document.querySelector('.nav-btn[data-screen="scoring"]');
+      if (btn) btn.click();
+    });
+  }
 }
 
 // ---------------- Race strip (leader card) ----------------

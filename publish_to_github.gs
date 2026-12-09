@@ -86,6 +86,7 @@ function buildDashboardJson_(ss) {
     currentSummary: homeContent.currentSummary,
     currentWeekLabel: homeContent.currentWeekLabel,
     weeklyRoasts: homeContent.weeklyRoasts,
+    scenarios: readScenarios_(ss),   // scenarios.gs
   };
 }
  
