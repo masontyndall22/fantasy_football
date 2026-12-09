@@ -1,7 +1,7 @@
 import { $ } from "../dom.js";
 import { fmt, escapeHtml, formatRichText } from "../format.js";
 import { state, TONE, COPY_TONE } from "../state.js";
-import { thisWeekHtml, dogWatchExtraHtml } from "../scenarios.js";
+import { thisWeekHtml, dogWatchExtraHtml, finishOddsHtml } from "../scenarios.js";
 
 const TROPHY_SVG = '<svg class="leader-card__trophy" viewBox="0 0 24 24" fill="#e6c766" stroke="none"><path d="M6 3h12v2h2a1 1 0 0 1 1 1v1a4 4 0 0 1-4 4 5.5 5.5 0 0 1-3.09 2.44c.2 1.13.83 1.83 2.09 2.06.5.09.9.5.9 1.01v.99a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1v-.99c0-.51.4-.92.9-1.01 1.26-.23 1.89-.93 2.09-2.06A5.5 5.5 0 0 1 8.9 11H8a4 4 0 0 1-4-4V6a1 1 0 0 1 1-1h2V3Zm0 4V7H5a2 2 0 0 0 2 2V7Zm12 0a2 2 0 0 0 2-2h-2v2Z"></path></svg>';
 
@@ -16,7 +16,7 @@ export function renderHome(data) {
   const onNoticeList = managers.filter(m => m.totalStandingsPoints === minPts);
   const leader = ranked[0];
 
-  $("#leaderCard").innerHTML = `
+  const frontHtml = `
     <div class="leader-card__eyebrow">${TROPHY_SVG}Leader</div>
     <h2 class="leader-card__name">${escapeHtml(leader.name)}</h2>
     <div class="leader-card__points"><b>${fmt(leader.totalStandingsPoints)}</b> standings points${
@@ -24,6 +24,7 @@ export function renderHome(data) {
     }</div>
     ${raceStripHtml_(ranked)}
   `;
+  renderLeaderCard(data, frontHtml);
 
   const onNoticeSlot = $("#onNoticeSlot");
   if (!isTied) {
@@ -45,6 +46,37 @@ export function renderHome(data) {
   renderOtherStandings(ranked, maxPts);
   renderThisWeek(data);
   renderWeeklyUpdate(data);
+}
+
+// ---------------- Leader card: front + finish-odds back ----------------
+// The back is only there when the scenario engine has sent odds. Flipping
+// toggles a class on the existing elements (no re-render), so the flip
+// animation plays and the state sticks while you move between tabs.
+function renderLeaderCard(data, frontHtml) {
+  const card = $("#leaderCard");
+  const backHtml = finishOddsHtml(data);
+  if (!backHtml) {
+    card.classList.remove("has-odds", "is-flipped");
+    card.onclick = null;
+    card.innerHTML = `<div class="leader-face leader-face--front">${frontHtml}</div>`;
+    return;
+  }
+  card.innerHTML = `
+    <div class="leader-face leader-face--front">
+      ${frontHtml}
+      <button type="button" class="leader-flip-hint" aria-label="Show finish odds">Tap for finish odds</button>
+    </div>
+    <div class="leader-face leader-face--back">
+      ${backHtml}
+      <button type="button" class="leader-flip-hint" aria-label="Back to the leader">Tap to flip back</button>
+    </div>`;
+  card.classList.add("has-odds");
+  card.classList.toggle("is-flipped", !!state.leaderFlipped);
+  // .onclick (not addEventListener) so re-renders don't stack handlers
+  card.onclick = () => {
+    state.leaderFlipped = !state.leaderFlipped;
+    card.classList.toggle("is-flipped", state.leaderFlipped);
+  };
 }
 
 // ---------------- This Week (Path to the Title) ----------------

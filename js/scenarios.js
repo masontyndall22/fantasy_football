@@ -26,7 +26,11 @@ import { PILLARS } from "./state.js";
 //                    "lines": [{ "who": "Mason", "text": "clinches the 4 pts with 1 more win." }],
 //                    "final": "optional one-liner shown once LOCKED" }
 //      },
-//      "odds": { "title": { "Mason": 94 }, "last": { "Ben": 83 } }   // % of sims, not shown yet
+//      "odds": {                                    // % of sims
+//        "title": { "Mason": 93 }, "last": { "Ben": 83 },
+//        "places": { "Mason": [93, 6, 1, 0] },      // 1st, 2nd, 3rd, last; adds to 100
+//        "totals": { "Mason": { "now": 24.5, "low": 23, "mid": 24.5, "high": 25.5 } }  // middle 80%
+//      }
 //    }
 
 // Last NFL week of each category. Playoff Pool has no week: it ends when
@@ -231,4 +235,44 @@ export function ordinal(n) {
   if (!v) return "—";
   const s = ["th", "st", "nd", "rd"], m = v % 100;
   return v + (s[(m - 20) % 10] || s[m] || s[0]);
+}
+
+// ---------------- Home: finish odds (leader card back) ----------------
+const PLACE_LABELS = ["1st", "2nd", "3rd", "last"];
+const PLACE_CLASSES = ["is-1st", "is-2nd", "is-3rd", "is-last"];
+
+export function finishOddsHtml(data) {
+  const odds = data && data.scenarios && data.scenarios.odds;
+  if (!odds || !odds.places || !odds.totals) return "";
+  const names = Object.keys(odds.places).filter(n => Array.isArray(odds.places[n]) && odds.totals[n]);
+  if (!names.length) return "";
+  names.sort((a, b) => (odds.totals[b].now || 0) - (odds.totals[a].now || 0));
+  const sims = Number(data.scenarios.sims) || 0;
+
+  const rows = names.map(n => {
+    const p = odds.places[n].slice(0, 4).map(v => Math.max(0, Number(v) || 0));
+    const t = odds.totals[n];
+    const best = p.indexOf(Math.max(...p));
+    const segs = p.map((v, i) => v > 0
+      ? `<i class="${PLACE_CLASSES[i]}" style="width:${v}%">${v >= 14 ? `${v}%` : ""}</i>` : "").join("");
+    const range = t.low === t.high ? fmt(t.mid) : `${fmt(t.low)}–${fmt(t.high)}`;
+    const label = p.map((v, i) => `${v}% ${PLACE_LABELS[i]}`).join(", ");
+    return `
+      <div class="odds-row">
+        <span class="odds-row__name">${escapeHtml(n)}</span>
+        <div class="odds-bar" role="img" aria-label="${escapeHtml(n)}: ${escapeHtml(label)}">${segs}</div>
+        <span class="odds-row__label ${PLACE_CLASSES[best]}">${p[best]}% ${PLACE_LABELS[best]}</span>
+        <div class="odds-row__meta">Now ${fmt(t.now)} · likely ends ${range}</div>
+      </div>`;
+  }).join("");
+
+  const legend = PLACE_LABELS.map((l, i) =>
+    `<span><i class="${PLACE_CLASSES[i]}"></i>${l.charAt(0).toUpperCase() + l.slice(1)}</span>`).join("");
+  return `
+    <div class="odds-back__head">
+      <div class="leader-card__eyebrow">Finish odds</div>
+      ${sims ? `<span>${sims.toLocaleString("en-US")} simulated seasons</span>` : ""}
+    </div>
+    <div class="odds-rows">${rows}</div>
+    <div class="odds-legend">${legend}</div>`;
 }

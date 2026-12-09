@@ -100,3 +100,60 @@
 @media (min-width: 1024px) {
   .whats-left-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 }
+
+/* ---------- Home: leader card flip (finish odds) ---------- */
+.leader-face { display: flex; flex-direction: column; }
+#leaderCard:not(.is-flipped) .leader-face--back,
+#leaderCard.is-flipped .leader-face--front { display: none; }
+#leaderCard.has-odds { cursor: pointer; }
+#leaderCard.has-odds .leader-face { animation: leader-flip-in 0.32s ease-out; }
+@keyframes leader-flip-in {
+  from { opacity: 0; transform: perspective(900px) rotateY(-14deg); }
+  to { opacity: 1; transform: none; }
+}
+.leader-flip-hint {
+  appearance: none; background: none; border: 0; cursor: pointer;
+  align-self: center; margin-top: 8px; min-height: 32px; padding: 6px 12px;
+  font: inherit; font-size: 11px; color: var(--text-meta);
+}
+
+.odds-back__head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 11px; color: var(--text-meta); margin-bottom: 14px; }
+.odds-back__head .leader-card__eyebrow { margin: 0; }
+.odds-rows { display: flex; flex-direction: column; gap: 12px; }
+.odds-row {
+  display: grid; grid-template-columns: 54px minmax(0, 1fr) 66px;
+  grid-template-areas: "name bar label" ". meta meta";
+  column-gap: 10px; row-gap: 3px; align-items: center;
+}
+.odds-row__name { grid-area: name; font-size: 14px; font-weight: 600; color: var(--text); }
+.odds-bar { grid-area: bar; display: flex; gap: 2px; height: 12px; border-radius: 6px; overflow: hidden; background: var(--surface-2); }
+.odds-bar i {
+  display: flex; align-items: center; justify-content: center; min-width: 3px;
+  font-style: normal; font-size: 0; font-weight: 700;
+}
+.odds-row__label { grid-area: label; text-align: right; font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--text); }
+.odds-row__label.is-1st { color: var(--accent); }
+.odds-row__label.is-last { color: var(--wrong); }
+.odds-row__meta { grid-area: meta; font-size: 11px; color: var(--text-meta); font-variant-numeric: tabular-nums; }
+.odds-legend { display: flex; justify-content: center; gap: 14px; margin-top: 14px; font-size: 11px; color: var(--text-muted); }
+.odds-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.odds-legend i { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
+.odds-bar .is-1st, .odds-legend .is-1st { background: var(--accent); color: #1a1400; }
+.odds-bar .is-2nd, .odds-legend .is-2nd { background: #b3beb6; color: #0f1512; }
+.odds-bar .is-3rd, .odds-legend .is-3rd { background: #5d6b62; color: var(--text); }
+.odds-bar .is-last, .odds-legend .is-last { background: var(--wrong); color: #1a0605; }
+
+@media (min-width: 1024px) {
+  .leader-face { flex: 1; }
+  .odds-back__head { margin-bottom: 10px; }
+  .odds-legend { order: -1; justify-content: flex-start; margin: 0 0 12px; }
+  .odds-back__head { order: -2; }
+  .leader-face--back .odds-rows { order: 0; gap: 14px; }
+  .leader-face--back .leader-flip-hint { margin-top: auto; }
+  .odds-row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name label" "bar bar" "meta meta"; row-gap: 6px; }
+  .odds-row__name { font-size: 15px; }
+  .odds-row__label { font-size: 13px; }
+  .odds-bar { height: 18px; }
+  .odds-bar i { font-size: 10px; }
+  .odds-row__meta { font-size: 11.5px; }
+}
