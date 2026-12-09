@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:22:02.195Z",
+  "generatedAt": "2026-12-09T19:40:18.954Z",
   "managers": [
     {
       "name": "Ben",
@@ -12355,13 +12355,65 @@
         "Ben": 0,
         "Caleb": 5,
         "Kyle": 2,
-        "Mason": 94
+        "Mason": 93
       },
       "last": {
         "Ben": 83,
         "Caleb": 0,
         "Kyle": 17,
         "Mason": 0
+      },
+      "places": {
+        "Ben": [
+          0,
+          0,
+          17,
+          83
+        ],
+        "Caleb": [
+          5,
+          77,
+          18,
+          0
+        ],
+        "Kyle": [
+          2,
+          17,
+          64,
+          17
+        ],
+        "Mason": [
+          93,
+          6,
+          1,
+          0
+        ]
+      },
+      "totals": {
+        "Ben": {
+          "now": 16.5,
+          "low": 15.5,
+          "mid": 16.5,
+          "high": 17.5
+        },
+        "Caleb": {
+          "now": 21,
+          "low": 19.5,
+          "mid": 20.5,
+          "high": 22.5
+        },
+        "Kyle": {
+          "now": 18,
+          "low": 16.5,
+          "mid": 18,
+          "high": 20
+        },
+        "Mason": {
+          "now": 24.5,
+          "low": 23,
+          "mid": 24.5,
+          "high": 25.5
+        }
       }
     }
   }
