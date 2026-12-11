@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:39:35.401Z",
+  "generatedAt": "2026-12-11T02:09:20.651Z",
   "managers": [
     {
       "name": "Ben",
@@ -12071,7 +12071,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 64,
+          "points": 64.1,
           "projectedPoints": 127.46,
           "isStarter": true
         },
@@ -12125,7 +12125,7 @@
           "name": "Justin Jefferson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 185.6,
+          "points": 188.4,
           "projectedPoints": 287,
           "isStarter": true
         },
