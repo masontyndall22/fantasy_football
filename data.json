@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:39:22.798Z",
+  "generatedAt": "2026-12-11T02:54:53.310Z",
   "managers": [
     {
       "name": "Ben",
@@ -11182,7 +11182,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 264,
-          "projectedPoints": 276.05,
+          "projectedPoints": 276.03,
           "isStarter": true
         },
         {
@@ -11200,7 +11200,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 152.6,
-          "projectedPoints": 245.52,
+          "projectedPoints": 245.51,
           "isStarter": true
         },
         {
@@ -11472,7 +11472,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 85,
-          "projectedPoints": 99.38,
+          "projectedPoints": 99.35,
           "isStarter": true
         },
         {
@@ -11481,7 +11481,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 189.98,
-          "projectedPoints": 265.23,
+          "projectedPoints": 265.22,
           "isStarter": true
         },
         {
@@ -11737,7 +11737,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 110.7,
-          "projectedPoints": 186.77,
+          "projectedPoints": 186.76,
           "isStarter": true
         },
         {
@@ -11773,7 +11773,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 61.4,
-          "projectedPoints": 125.84,
+          "projectedPoints": 125.85,
           "isStarter": true
         },
         {
@@ -12054,7 +12054,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 215.4,
-          "projectedPoints": 284.78,
+          "projectedPoints": 284.94,
           "isStarter": true
         },
         {
@@ -12125,7 +12125,7 @@
           "name": "Justin Jefferson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 188.4,
+          "points": 192.1,
           "projectedPoints": 287,
           "isStarter": true
         },
