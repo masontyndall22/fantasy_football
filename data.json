@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:38:59.964Z",
+  "generatedAt": "2026-12-11T03:54:34.221Z",
   "managers": [
     {
       "name": "Ben",
@@ -11844,7 +11844,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 132,
+          "points": 133,
           "projectedPoints": 121.09,
           "isStarter": true
         },
@@ -12071,7 +12071,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 72.1,
+          "points": 73.3,
           "projectedPoints": 127.46,
           "isStarter": true
         },
@@ -12125,7 +12125,7 @@
           "name": "Justin Jefferson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 196.1,
+          "points": 196.9,
           "projectedPoints": 287,
           "isStarter": true
         },
