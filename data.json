@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:54:26.493Z",
+  "generatedAt": "2026-12-13T21:09:17.521Z",
   "managers": [
     {
       "name": "Ben",
@@ -11172,7 +11172,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 295.8,
+          "points": 303.5,
           "projectedPoints": 276.36,
           "isStarter": true
         },
@@ -11190,7 +11190,7 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 172.7,
+          "points": 173.6,
           "projectedPoints": 245.68,
           "isStarter": true
         },
@@ -11444,7 +11444,7 @@
           "name": "Bucky Irving",
           "tag": "trade",
           "tagWeek": 6,
-          "points": 153,
+          "points": 152.8,
           "projectedPoints": 213.83,
           "isStarter": true
         },
@@ -11471,7 +11471,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 198.48,
+          "points": 198.38,
           "projectedPoints": 265.62,
           "isStarter": true
         },
@@ -11480,7 +11480,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 194.8,
+          "points": 202.1,
           "projectedPoints": 226.31,
           "isStarter": true
         },
@@ -11498,7 +11498,7 @@
           "name": "Stefon Diggs",
           "tag": "waiver",
           "tagWeek": 7,
-          "points": 76.2,
+          "points": 78.1,
           "projectedPoints": 138.76,
           "isStarter": true
         },
@@ -11781,7 +11781,7 @@
           "name": "Carnell Tate",
           "tag": "kept",
           "tagWeek": null,
-          "points": 160.3,
+          "points": 167.1,
           "projectedPoints": 190.17,
           "isStarter": true
         },
@@ -11790,7 +11790,7 @@
           "name": "Jordyn Tyson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 47.9,
+          "points": 50.2,
           "projectedPoints": 89.48,
           "isStarter": true
         },
@@ -11999,7 +11999,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 194.94,
+          "points": 195.22,
           "projectedPoints": 257.58,
           "isStarter": true
         },
@@ -12080,7 +12080,7 @@
           "name": "Pat Bryant",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 13.3,
+          "points": 17.9,
           "projectedPoints": 53.22,
           "isStarter": true
         },
