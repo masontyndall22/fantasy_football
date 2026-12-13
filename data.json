@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:54:05.259Z",
+  "generatedAt": "2026-12-13T18:09:21.537Z",
   "managers": [
     {
       "name": "Ben",
@@ -11154,7 +11154,7 @@
           "name": "Sione Vaki",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 0,
+          "points": 0.2,
           "projectedPoints": 24.75,
           "isStarter": true
         },
@@ -11172,7 +11172,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 264,
+          "points": 265.1,
           "projectedPoints": 276.29,
           "isStarter": true
         },
@@ -11190,7 +11190,7 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 152.6,
+          "points": 153.4,
           "projectedPoints": 245.65,
           "isStarter": true
         },
@@ -11271,7 +11271,7 @@
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 10,
+          "points": 20,
           "projectedPoints": 43.99,
           "isStarter": true
         },
@@ -11499,7 +11499,7 @@
           "tag": "waiver",
           "tagWeek": 7,
           "points": 69.3,
-          "projectedPoints": 138.91,
+          "projectedPoints": 138.85,
           "isStarter": true
         },
         {
@@ -11516,7 +11516,7 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 233.6,
+          "points": 235,
           "projectedPoints": 305.07,
           "isStarter": true
         },
@@ -11552,7 +11552,7 @@
           "name": "Denver Broncos",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 29,
+          "points": 39,
           "projectedPoints": 67.24,
           "isStarter": true
         },
@@ -11755,7 +11755,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 70.2,
-          "projectedPoints": 126.16,
+          "projectedPoints": 126.42,
           "isStarter": true
         },
         {
@@ -11790,8 +11790,8 @@
           "name": "Jordyn Tyson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 38.6,
-          "projectedPoints": 87.88,
+          "points": 39.6,
+          "projectedPoints": 89.69,
           "isStarter": true
         },
         {
@@ -11800,7 +11800,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 188.4,
-          "projectedPoints": 268.75,
+          "projectedPoints": 271.62,
           "isStarter": true
         },
         {
@@ -11817,8 +11817,8 @@
           "name": "Dalton Schultz",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 6,
-          "projectedPoints": 52.68,
+          "points": 8.5,
+          "projectedPoints": 52.65,
           "isStarter": true
         },
         {
@@ -11827,7 +11827,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 218.4,
-          "projectedPoints": 273.62,
+          "projectedPoints": 273.69,
           "isStarter": true
         },
         {
@@ -11845,7 +11845,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 55,
-          "projectedPoints": 81.82,
+          "projectedPoints": 81.76,
           "isStarter": true
         }
       ],
@@ -11999,7 +11999,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 177.14,
+          "points": 178.1,
           "projectedPoints": 257.58,
           "isStarter": true
         },
@@ -12008,7 +12008,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 178.06,
+          "points": 178.78,
           "projectedPoints": 287.17,
           "isStarter": true
         },
@@ -12125,8 +12125,8 @@
           "name": "Cleveland Browns",
           "tag": "waiver",
           "tagWeek": 14,
-          "points": 0,
-          "projectedPoints": 34.52,
+          "points": 10,
+          "projectedPoints": 34.56,
           "isStarter": true
         },
         {
