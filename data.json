@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:09:36.613Z",
+  "generatedAt": "2026-12-13T22:24:11.650Z",
   "managers": [
     {
       "name": "Ben",
@@ -11145,7 +11145,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 218.24,
+          "points": 223.34,
           "projectedPoints": 295.36,
           "isStarter": true
         },
@@ -11163,7 +11163,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 195,
+          "points": 196.4,
           "projectedPoints": 244.42,
           "isStarter": true
         },
@@ -11226,7 +11226,7 @@
           "name": "Deebo Samuel",
           "tag": "kept",
           "tagWeek": null,
-          "points": 118.8,
+          "points": 120.7,
           "projectedPoints": 127.71,
           "isStarter": true
         },
@@ -11453,7 +11453,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 166.6,
+          "points": 168,
           "projectedPoints": 185.74,
           "isStarter": true
         },
@@ -11525,7 +11525,7 @@
           "name": "Jaxon Smith-Njigba",
           "tag": "kept",
           "tagWeek": null,
-          "points": 297.96,
+          "points": 297.86,
           "projectedPoints": 393.98,
           "isStarter": true
         },
@@ -11727,7 +11727,7 @@
           "name": "Cam Skattebo",
           "tag": "kept",
           "tagWeek": null,
-          "points": 113.8,
+          "points": 114.8,
           "projectedPoints": 186.25,
           "isStarter": true
         },
@@ -11745,7 +11745,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 272.3,
+          "points": 275.3,
           "projectedPoints": 346.03,
           "isStarter": true
         },
@@ -11763,7 +11763,7 @@
           "name": "Zach Charbonnet",
           "tag": "kept",
           "tagWeek": null,
-          "points": 72.2,
+          "points": 72.6,
           "projectedPoints": 125.93,
           "isStarter": true
         },
@@ -11772,7 +11772,7 @@
           "name": "Malik Nabers",
           "tag": "kept",
           "tagWeek": null,
-          "points": 175.2,
+          "points": 177.7,
           "projectedPoints": 252.82,
           "isStarter": true
         },
@@ -12026,7 +12026,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 123.8,
+          "points": 124.2,
           "projectedPoints": 190.81,
           "isStarter": true
         },
