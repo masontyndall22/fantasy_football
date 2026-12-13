@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:24:17.257Z",
+  "generatedAt": "2026-12-13T21:39:07.870Z",
   "managers": [
     {
       "name": "Ben",
@@ -11145,7 +11145,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 208.9,
+          "points": 209.22,
           "projectedPoints": 295.36,
           "isStarter": true
         },
@@ -11163,7 +11163,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 192.9,
+          "points": 194.1,
           "projectedPoints": 244.42,
           "isStarter": true
         },
@@ -11453,7 +11453,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 157,
+          "points": 163.5,
           "projectedPoints": 185.74,
           "isStarter": true
         },
@@ -11727,7 +11727,7 @@
           "name": "Cam Skattebo",
           "tag": "kept",
           "tagWeek": null,
-          "points": 110.7,
+          "points": 111,
           "projectedPoints": 186.25,
           "isStarter": true
         },
@@ -11745,7 +11745,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 271.1,
+          "points": 270.9,
           "projectedPoints": 346.03,
           "isStarter": true
         },
@@ -11763,7 +11763,7 @@
           "name": "Zach Charbonnet",
           "tag": "kept",
           "tagWeek": null,
-          "points": 61.4,
+          "points": 69.8,
           "projectedPoints": 125.93,
           "isStarter": true
         },
@@ -11772,7 +11772,7 @@
           "name": "Malik Nabers",
           "tag": "kept",
           "tagWeek": null,
-          "points": 172.1,
+          "points": 173.6,
           "projectedPoints": 252.82,
           "isStarter": true
         },
@@ -12026,7 +12026,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 123,
+          "points": 123.4,
           "projectedPoints": 190.81,
           "isStarter": true
         },
