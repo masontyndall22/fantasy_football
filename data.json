@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:38:47.317Z",
+  "generatedAt": "2026-12-13T18:54:00.274Z",
   "managers": [
     {
       "name": "Ben",
@@ -11154,7 +11154,7 @@
           "name": "Sione Vaki",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 2.6,
+          "points": 3.4,
           "projectedPoints": 24.75,
           "isStarter": true
         },
@@ -11172,7 +11172,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 274.5,
+          "points": 284.1,
           "projectedPoints": 276.29,
           "isStarter": true
         },
@@ -11190,7 +11190,7 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 155.4,
+          "points": 158.3,
           "projectedPoints": 245.65,
           "isStarter": true
         },
@@ -11253,7 +11253,7 @@
           "name": "Sam LaPorta",
           "tag": "kept",
           "tagWeek": null,
-          "points": 124.6,
+          "points": 126,
           "projectedPoints": 209.02,
           "isStarter": true
         },
@@ -11444,7 +11444,7 @@
           "name": "Bucky Irving",
           "tag": "trade",
           "tagWeek": 6,
-          "points": 143.2,
+          "points": 148.8,
           "projectedPoints": 213.58,
           "isStarter": true
         },
@@ -11498,7 +11498,7 @@
           "name": "Stefon Diggs",
           "tag": "waiver",
           "tagWeek": 7,
-          "points": 69.3,
+          "points": 72.6,
           "projectedPoints": 138.85,
           "isStarter": true
         },
@@ -11516,7 +11516,7 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 239,
+          "points": 242.1,
           "projectedPoints": 305.07,
           "isStarter": true
         },
@@ -11534,7 +11534,7 @@
           "name": "Tyler Warren",
           "tag": "kept",
           "tagWeek": null,
-          "points": 104.1,
+          "points": 106.2,
           "projectedPoints": 172.62,
           "isStarter": true
         },
@@ -11754,7 +11754,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 70.3,
+          "points": 74.8,
           "projectedPoints": 126.42,
           "isStarter": true
         },
@@ -11799,7 +11799,7 @@
           "name": "Chris Olave",
           "tag": "kept",
           "tagWeek": null,
-          "points": 190.1,
+          "points": 194.4,
           "projectedPoints": 271.62,
           "isStarter": true
         },
@@ -11808,7 +11808,7 @@
           "name": "Garrett Wilson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 147.6,
+          "points": 150,
           "projectedPoints": 246.73,
           "isStarter": true
         },
@@ -11999,7 +11999,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 184.78,
+          "points": 186.7,
           "projectedPoints": 257.58,
           "isStarter": true
         },
@@ -12008,7 +12008,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 187.16,
+          "points": 188.68,
           "projectedPoints": 287.17,
           "isStarter": true
         },
@@ -12017,7 +12017,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 111.2,
+          "points": 111.5,
           "projectedPoints": 153.26,
           "isStarter": true
         },
@@ -12044,7 +12044,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 92.1,
+          "points": 92.4,
           "projectedPoints": 153.21,
           "isStarter": true
         },
@@ -12089,7 +12089,7 @@
           "name": "Luther Burden",
           "tag": "kept",
           "tagWeek": null,
-          "points": 155.6,
+          "points": 156.9,
           "projectedPoints": 226.84,
           "isStarter": true
         },
@@ -12125,7 +12125,7 @@
           "name": "Cleveland Browns",
           "tag": "waiver",
           "tagWeek": 14,
-          "points": 10,
+          "points": 11,
           "projectedPoints": 34.56,
           "isStarter": true
         },
@@ -12143,7 +12143,7 @@
           "name": "Ka'imi Fairbairn",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 51,
+          "points": 56,
           "projectedPoints": 88.4,
           "isStarter": true
         }
