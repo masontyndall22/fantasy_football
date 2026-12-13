@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:09:20.533Z",
+  "generatedAt": "2026-12-13T19:24:32.509Z",
   "managers": [
     {
       "name": "Ben",
@@ -11154,7 +11154,7 @@
           "name": "Sione Vaki",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 3.5,
+          "points": 4.3,
           "projectedPoints": 24.75,
           "isStarter": true
         },
@@ -11172,7 +11172,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 284.1,
+          "points": 285.4,
           "projectedPoints": 276.36,
           "isStarter": true
         },
@@ -11190,7 +11190,7 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 160.2,
+          "points": 163.4,
           "projectedPoints": 245.68,
           "isStarter": true
         },
@@ -11199,7 +11199,7 @@
           "name": "Emeka Egbuka",
           "tag": "kept",
           "tagWeek": null,
-          "points": 115,
+          "points": 116.7,
           "projectedPoints": 157.24,
           "isStarter": true
         },
@@ -11271,7 +11271,7 @@
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 17,
+          "points": 14,
           "projectedPoints": 43.99,
           "isStarter": true
         },
@@ -11471,7 +11471,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 191.18,
+          "points": 198.18,
           "projectedPoints": 265.62,
           "isStarter": true
         },
@@ -11480,7 +11480,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 181.5,
+          "points": 181.6,
           "projectedPoints": 226.31,
           "isStarter": true
         },
@@ -11543,7 +11543,7 @@
           "name": "Travis Kelce",
           "tag": "kept",
           "tagWeek": null,
-          "points": 151.9,
+          "points": 153.6,
           "projectedPoints": 206.31,
           "isStarter": true
         },
@@ -11718,7 +11718,7 @@
           "name": "Patrick Mahomes",
           "tag": "kept",
           "tagWeek": null,
-          "points": 228.8,
+          "points": 229.08,
           "projectedPoints": 330.7,
           "isStarter": true
         },
@@ -11781,7 +11781,7 @@
           "name": "Carnell Tate",
           "tag": "kept",
           "tagWeek": null,
-          "points": 147.2,
+          "points": 154.5,
           "projectedPoints": 190.17,
           "isStarter": true
         },
@@ -11999,7 +11999,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 186.7,
+          "points": 186.94,
           "projectedPoints": 257.58,
           "isStarter": true
         },
@@ -12008,7 +12008,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 192.84,
+          "points": 193.76,
           "projectedPoints": 287.17,
           "isStarter": true
         },
@@ -12035,7 +12035,7 @@
           "name": "Kenneth Walker",
           "tag": "kept",
           "tagWeek": null,
-          "points": 221.2,
+          "points": 222,
           "projectedPoints": 285.4,
           "isStarter": true
         },
@@ -12044,7 +12044,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 92.4,
+          "points": 93.9,
           "projectedPoints": 152.91,
           "isStarter": true
         },
@@ -12125,7 +12125,7 @@
           "name": "Cleveland Browns",
           "tag": "waiver",
           "tagWeek": 14,
-          "points": 11,
+          "points": 10,
           "projectedPoints": 34.56,
           "isStarter": true
         },
@@ -12143,7 +12143,7 @@
           "name": "Ka'imi Fairbairn",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 56,
+          "points": 59,
           "projectedPoints": 88.4,
           "isStarter": true
         }
