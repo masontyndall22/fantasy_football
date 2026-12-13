@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:39:52.549Z",
+  "generatedAt": "2026-12-13T22:54:36.065Z",
   "managers": [
     {
       "name": "Ben",
@@ -11145,7 +11145,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 225.28,
+          "points": 225.24,
           "projectedPoints": 295.36,
           "isStarter": true
         },
@@ -11163,7 +11163,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 198.6,
+          "points": 202.2,
           "projectedPoints": 244.42,
           "isStarter": true
         },
@@ -11745,7 +11745,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 278,
+          "points": 277.9,
           "projectedPoints": 346.03,
           "isStarter": true
         },
@@ -11763,7 +11763,7 @@
           "name": "Zach Charbonnet",
           "tag": "kept",
           "tagWeek": null,
-          "points": 73,
+          "points": 73.5,
           "projectedPoints": 125.93,
           "isStarter": true
         },
@@ -11772,7 +11772,7 @@
           "name": "Malik Nabers",
           "tag": "kept",
           "tagWeek": null,
-          "points": 177.7,
+          "points": 182,
           "projectedPoints": 252.82,
           "isStarter": true
         },
