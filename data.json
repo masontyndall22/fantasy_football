@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:24:25.792Z",
+  "generatedAt": "2026-12-14T03:39:27.066Z",
   "managers": [
     {
       "name": "Ben",
@@ -11244,7 +11244,7 @@
           "name": "Christian Watson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 223.7,
+          "points": 230.7,
           "projectedPoints": 278.47,
           "isStarter": true
         },
@@ -11435,7 +11435,7 @@
           "name": "Jordan Love",
           "tag": "waiver",
           "tagWeek": 5,
-          "points": 166.64,
+          "points": 166.24,
           "projectedPoints": 232.64,
           "isStarter": true
         },
@@ -11844,7 +11844,7 @@
           "name": "Tyler Bass",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 55,
+          "points": 56,
           "projectedPoints": 81.95,
           "isStarter": true
         }
