@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:09:03.109Z",
+  "generatedAt": "2026-12-14T00:24:05.510Z",
   "managers": [
     {
       "name": "Ben",
@@ -11145,7 +11145,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 228.44,
+          "points": 228.38,
           "projectedPoints": 295.23,
           "isStarter": true
         },
@@ -11226,7 +11226,7 @@
           "name": "Deebo Samuel",
           "tag": "kept",
           "tagWeek": null,
-          "points": 125,
+          "points": 125.1,
           "projectedPoints": 127.69,
           "isStarter": true
         },
