@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:53:56.669Z",
+  "generatedAt": "2026-12-14T00:09:03.109Z",
   "managers": [
     {
       "name": "Ben",
@@ -11145,7 +11145,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 228.24,
+          "points": 228.44,
           "projectedPoints": 295.23,
           "isStarter": true
         },
@@ -11226,7 +11226,7 @@
           "name": "Deebo Samuel",
           "tag": "kept",
           "tagWeek": null,
-          "points": 123.5,
+          "points": 125,
           "projectedPoints": 127.69,
           "isStarter": true
         },
@@ -11453,7 +11453,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 168.8,
+          "points": 169.1,
           "projectedPoints": 185.72,
           "isStarter": true
         },
@@ -11525,7 +11525,7 @@
           "name": "Jaxon Smith-Njigba",
           "tag": "kept",
           "tagWeek": null,
-          "points": 321.36,
+          "points": 337.26,
           "projectedPoints": 393.83,
           "isStarter": true
         },
@@ -11727,7 +11727,7 @@
           "name": "Cam Skattebo",
           "tag": "kept",
           "tagWeek": null,
-          "points": 114.9,
+          "points": 116.9,
           "projectedPoints": 186.21,
           "isStarter": true
         },
@@ -11745,7 +11745,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 284.4,
+          "points": 284.7,
           "projectedPoints": 345.88,
           "isStarter": true
         },
@@ -11772,7 +11772,7 @@
           "name": "Malik Nabers",
           "tag": "kept",
           "tagWeek": null,
-          "points": 181.9,
+          "points": 185.7,
           "projectedPoints": 252.07,
           "isStarter": true
         },
