@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:24:22.344Z",
+  "generatedAt": "2026-12-14T04:39:15.168Z",
   "managers": [
     {
       "name": "Ben",
@@ -11236,7 +11236,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 29.3,
-          "projectedPoints": 69.64,
+          "projectedPoints": 69.63,
           "isStarter": true
         },
         {
@@ -11844,7 +11844,7 @@
           "name": "Tyler Bass",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 58,
+          "points": 57,
           "projectedPoints": 81.95,
           "isStarter": true
         }
