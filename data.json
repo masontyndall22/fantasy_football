@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:24:14.955Z",
+  "generatedAt": "2026-12-15T04:55:30.969Z",
   "managers": [
     {
       "name": "Ben",
@@ -11204,7 +11204,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 303.5,
-          "projectedPoints": 276.57,
+          "projectedPoints": 276.58,
           "isStarter": true
         },
         {
@@ -11231,7 +11231,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 121.8,
-          "projectedPoints": 157.54,
+          "projectedPoints": 157.55,
           "isStarter": true
         },
         {
@@ -11276,7 +11276,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 237.2,
-          "projectedPoints": 278.71,
+          "projectedPoints": 278.7,
           "isStarter": true
         },
         {
@@ -11332,7 +11332,7 @@
       "starterPoints": {
         "pointsFor": 1799.46,
         "pointsAgainst": 1525.7,
-        "pointsProjected": 110.93
+        "pointsProjected": 110.94
       }
     },
     {
@@ -11467,7 +11467,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 174.36,
-          "projectedPoints": 232.61,
+          "projectedPoints": 232.6,
           "isStarter": true
         },
         {
@@ -11476,7 +11476,7 @@
           "tag": "trade",
           "tagWeek": 6,
           "points": 152.8,
-          "projectedPoints": 211.76,
+          "projectedPoints": 211.75,
           "isStarter": true
         },
         {
@@ -11548,7 +11548,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 248.6,
-          "projectedPoints": 305.84,
+          "projectedPoints": 305.83,
           "isStarter": true
         },
         {
@@ -11615,7 +11615,7 @@
       "starterPoints": {
         "pointsFor": 1809.08,
         "pointsAgainst": 1439.28,
-        "pointsProjected": 156.6
+        "pointsProjected": 156.57
       }
     },
     {
@@ -11786,7 +11786,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 85.1,
-          "projectedPoints": 130.05,
+          "projectedPoints": 130.04,
           "isStarter": true
         },
         {
@@ -11822,7 +11822,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 50.2,
-          "projectedPoints": 87.34,
+          "projectedPoints": 87.35,
           "isStarter": true
         },
         {
@@ -11831,7 +11831,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 216,
-          "projectedPoints": 267.84,
+          "projectedPoints": 267.86,
           "isStarter": true
         },
         {
@@ -11896,7 +11896,7 @@
       "starterPoints": {
         "pointsFor": 1670.44,
         "pointsAgainst": 1629.16,
-        "pointsProjected": 130.70000000000002
+        "pointsProjected": 130.72
       }
     },
     {
