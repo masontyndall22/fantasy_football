@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:38:35.496Z",
+  "generatedAt": "2026-12-15T01:55:16.715Z",
   "managers": [
     {
       "name": "Ben",
@@ -11561,7 +11561,7 @@
           "name": "Cam Little",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 49,
+          "points": 52,
           "projectedPoints": 79.02,
           "isStarter": true
         }
@@ -12134,7 +12134,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 139,
+          "points": 136,
           "projectedPoints": 119.61,
           "isStarter": true
         },
