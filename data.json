@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T04:55:30.969Z",
+  "generatedAt": "2026-12-15T05:39:29.633Z",
   "managers": [
     {
       "name": "Ben",
       "totalStandingsPoints": 16.5,
-      "sleeperPprSeasonPoints": 1799.46,
+      "sleeperPprSeasonPoints": 1927.84,
       "sleeperFinalPlacement": 2,
       "pickemTotalCorrect": 112,
       "fdWins": 1,
@@ -23,7 +23,7 @@
     {
       "name": "Caleb",
       "totalStandingsPoints": 20.5,
-      "sleeperPprSeasonPoints": 1809.08,
+      "sleeperPprSeasonPoints": 1975.16,
       "sleeperFinalPlacement": 1,
       "pickemTotalCorrect": 106,
       "fdWins": 3,
@@ -44,7 +44,7 @@
     {
       "name": "Kyle",
       "totalStandingsPoints": 19.5,
-      "sleeperPprSeasonPoints": 1670.44,
+      "sleeperPprSeasonPoints": 1800.36,
       "sleeperFinalPlacement": 3,
       "pickemTotalCorrect": 106,
       "fdWins": 3,
@@ -63,7 +63,7 @@
     {
       "name": "Mason",
       "totalStandingsPoints": 23.5,
-      "sleeperPprSeasonPoints": 1628.82,
+      "sleeperPprSeasonPoints": 1743.96,
       "sleeperFinalPlacement": 4,
       "pickemTotalCorrect": 108,
       "fdWins": 8,
@@ -94,7 +94,7 @@
       "weakness": "Caleb",
       "punishmentsDone": "2400 Pins, Ice Bath",
       "punishmentIdeas": "T-Shirt",
-      "allTimeRecord": "60-61",
+      "allTimeRecord": "61-61",
       "careerStats": [
         {
           "label": "League High",
@@ -139,7 +139,7 @@
       "weakness": "Being Screwed",
       "punishmentsDone": "1/2 Crawl, Smut Presentation",
       "punishmentIdeas": "",
-      "allTimeRecord": "71-50",
+      "allTimeRecord": "72-50",
       "careerStats": [
         {
           "label": "League High",
@@ -184,7 +184,7 @@
       "weakness": "The Regular Season",
       "punishmentsDone": "Full Crawl, T-Shirt",
       "punishmentIdeas": "Ice Bath",
-      "allTimeRecord": "66-55",
+      "allTimeRecord": "67-55",
       "careerStats": [
         {
           "label": "League High",
@@ -229,7 +229,7 @@
       "weakness": "Toll Booths",
       "punishmentsDone": "1/3 Crawl",
       "punishmentIdeas": "Smut Presentation, 2400 Pins",
-      "allTimeRecord": "79-42",
+      "allTimeRecord": "79-43",
       "careerStats": [
         {
           "label": "League High",
@@ -11330,8 +11330,8 @@
         "total": 17
       },
       "starterPoints": {
-        "pointsFor": 1799.46,
-        "pointsAgainst": 1525.7,
+        "pointsFor": 1927.84,
+        "pointsAgainst": 1639.1,
         "pointsProjected": 110.94
       }
     },
@@ -11613,8 +11613,8 @@
         "total": 29
       },
       "starterPoints": {
-        "pointsFor": 1809.08,
-        "pointsAgainst": 1439.28,
+        "pointsFor": 1975.16,
+        "pointsAgainst": 1554.42,
         "pointsProjected": 156.57
       }
     },
@@ -11894,8 +11894,8 @@
         "total": 23
       },
       "starterPoints": {
-        "pointsFor": 1670.44,
-        "pointsAgainst": 1629.16,
+        "pointsFor": 1800.36,
+        "pointsAgainst": 1719.36,
         "pointsProjected": 130.72
       }
     },
@@ -12195,8 +12195,8 @@
         "total": 19
       },
       "starterPoints": {
-        "pointsFor": 1628.82,
-        "pointsAgainst": 1551.5,
+        "pointsFor": 1743.96,
+        "pointsAgainst": 1717.58,
         "pointsProjected": 124.30999999999999
       }
     }
@@ -12231,17 +12231,7 @@
         "lines": [
           {
             "who": "Ben",
-            "text": "needs to outscore Caleb by 10+ this week to take 1st."
-          }
-        ]
-      },
-      {
-        "title": "Sleeper · Playoff race",
-        "tag": "FINAL WEEK",
-        "lines": [
-          {
-            "who": "Mason and Kyle",
-            "text": "are fighting for the last spots: Mason 66%, Kyle 61%. Missing out means 4th in Final Placement."
+            "text": "needs to outscore Caleb by 48+ this week to take 1st."
           }
         ]
       },
@@ -12254,20 +12244,30 @@
             "text": "clinches the 4 pts with 1 more win."
           }
         ]
+      },
+      {
+        "title": "FanDuel · Top 10",
+        "tag": "SWING",
+        "lines": [
+          {
+            "who": "Kyle vs Caleb",
+            "text": "62.8 apart for 3 pts vs 2. Caleb flips it 25% of the time this week."
+          }
+        ]
       }
     ],
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 3 behind Kyle and ends up last in 78% of sims."
+        "text": "is 3 behind Kyle and ends up last in 93% of sims."
       },
       {
         "who": "Best way out:",
-        "text": "Sleeper · Points, where he’s 9.6 back of Caleb."
+        "text": "the Sleeper playoffs, worth +0.2 pts to him on average."
       },
       {
         "who": "Kyle",
-        "text": "is next man down (16% to finish last)."
+        "text": "is next man down (5% to finish last)."
       }
     ],
     "categories": {
@@ -12324,15 +12324,15 @@
         ]
       },
       "sleeperPts": {
-        "status": "OPEN",
+        "status": "LIKELY",
         "lines": [
           {
             "who": "Ben",
-            "text": "needs to outscore Caleb by 10+ this week to take 1st."
+            "text": "needs to outscore Caleb by 48+ this week to take 1st."
           },
           {
             "who": "Mason",
-            "text": "needs to outscore Kyle by 42+ this week to get out of last here."
+            "text": "needs to outscore Kyle by 57+ this week to get out of last here."
           }
         ]
       },
@@ -12341,7 +12341,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "needs 5 more correct picks than Ben over the last 5 weeks to take 1st. Ben holds on in 69% of sims."
+            "text": "needs 5 more correct picks than Ben over the last 5 weeks to take 1st. Ben holds on in 70% of sims."
           },
           {
             "who": "Caleb and Kyle",
@@ -12353,16 +12353,12 @@
         "status": "OPEN",
         "lines": [
           {
-            "who": "Ben",
-            "text": "finishes highest of the four in 43% of sims and wins the whole Sleeper league in 34%."
+            "who": "Caleb",
+            "text": "finishes highest of the four in 47% of sims and wins the whole Sleeper league in 43%."
           },
           {
             "who": "Mason",
-            "text": "makes the Sleeper playoffs in 66% of sims. Missing them means 4th here (1 pt)."
-          },
-          {
-            "who": "Kyle",
-            "text": "makes the Sleeper playoffs in 61% of sims. Missing them means 4th here (1 pt)."
+            "text": "missed the Sleeper playoffs, so he’s locked into 4th here."
           }
         ]
       },
@@ -12379,39 +12375,39 @@
     "odds": {
       "title": {
         "Ben": 0,
-        "Caleb": 6,
-        "Kyle": 5,
-        "Mason": 88
+        "Caleb": 12,
+        "Kyle": 10,
+        "Mason": 78
       },
       "last": {
-        "Ben": 78,
-        "Caleb": 6,
-        "Kyle": 16,
+        "Ben": 93,
+        "Caleb": 2,
+        "Kyle": 5,
         "Mason": 0
       },
       "places": {
         "Ben": [
           0,
-          1,
-          21,
-          78
+          0,
+          7,
+          93
         ],
         "Caleb": [
-          6,
-          56,
-          32,
-          6
+          12,
+          47,
+          39,
+          2
         ],
         "Kyle": [
-          5,
+          10,
           33,
-          46,
-          16
+          52,
+          5
         ],
         "Mason": [
-          88,
-          11,
-          1,
+          78,
+          20,
+          2,
           0
         ]
       },
@@ -12420,25 +12416,25 @@
           "now": 16.5,
           "low": 15.5,
           "mid": 16.5,
-          "high": 18.5
+          "high": 17.5
         },
         "Caleb": {
           "now": 20.5,
-          "low": 18,
-          "mid": 20,
+          "low": 18.5,
+          "mid": 20.5,
           "high": 22.5
         },
         "Kyle": {
           "now": 19.5,
-          "low": 16.5,
-          "mid": 19,
-          "high": 21.5
+          "low": 17.5,
+          "mid": 20,
+          "high": 22
         },
         "Mason": {
           "now": 23.5,
-          "low": 22,
+          "low": 21.5,
           "mid": 23.5,
-          "high": 25.5
+          "high": 24.5
         }
       }
     }
