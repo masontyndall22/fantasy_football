@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:53:41.194Z",
+  "generatedAt": "2026-12-15T03:58:43.892Z",
   "managers": [
     {
       "name": "Ben",
@@ -11332,7 +11332,7 @@
       "starterPoints": {
         "pointsFor": 1799.46,
         "pointsAgainst": 1525.7,
-        "pointsProjected": 125.6
+        "pointsProjected": 110.93
       }
     },
     {
@@ -11538,7 +11538,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 126,
+          "points": 129.1,
           "projectedPoints": 179.24,
           "isStarter": true
         },
@@ -11615,7 +11615,7 @@
       "starterPoints": {
         "pointsFor": 1809.08,
         "pointsAgainst": 1439.28,
-        "pointsProjected": 139.05
+        "pointsProjected": 156.6
       }
     },
     {
@@ -11896,7 +11896,7 @@
       "starterPoints": {
         "pointsFor": 1670.44,
         "pointsAgainst": 1629.16,
-        "pointsProjected": 121.39
+        "pointsProjected": 130.70000000000002
       }
     },
     {
@@ -12197,7 +12197,7 @@
       "starterPoints": {
         "pointsFor": 1628.82,
         "pointsAgainst": 1551.5,
-        "pointsProjected": 132.67000000000002
+        "pointsProjected": 124.30999999999999
       }
     }
   ],
