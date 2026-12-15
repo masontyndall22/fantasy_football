@@ -239,6 +239,8 @@ export function ordinal(n) {
 
 // ---------------- Home: finish odds (leader card back) ----------------
 const PLACE_LABELS = ["1st", "2nd", "3rd", "last"];
+// A sim count that rounds to 0 or 100 isn't a certainty, so don't print it as one.
+const pctText = v => (v <= 0 ? "<1%" : v >= 100 ? ">99%" : `${v}%`);
 const PLACE_CLASSES = ["is-1st", "is-2nd", "is-3rd", "is-last"];
 
 export function finishOddsHtml(data) {
@@ -254,14 +256,14 @@ export function finishOddsHtml(data) {
     const t = odds.totals[n];
     const best = p.indexOf(Math.max(...p));
     const segs = p.map((v, i) => v > 0
-      ? `<i class="${PLACE_CLASSES[i]}" style="width:${v}%">${v >= 14 ? `${v}%` : ""}</i>` : "").join("");
+      ? `<i class="${PLACE_CLASSES[i]}" style="width:${v}%">${v >= 14 ? pctText(v) : ""}</i>` : "").join("");
     const range = t.low === t.high ? fmt(t.mid) : `${fmt(t.low)}–${fmt(t.high)}`;
-    const label = p.map((v, i) => `${v}% ${PLACE_LABELS[i]}`).join(", ");
+    const label = p.map((v, i) => `${pctText(v)} ${PLACE_LABELS[i]}`).join(", ");
     return `
       <div class="odds-row">
         <span class="odds-row__name">${escapeHtml(n)}</span>
         <div class="odds-bar" role="img" aria-label="${escapeHtml(n)}: ${escapeHtml(label)}">${segs}</div>
-        <span class="odds-row__label ${PLACE_CLASSES[best]}">${p[best]}% ${PLACE_LABELS[best]}</span>
+        <span class="odds-row__label ${PLACE_CLASSES[best]}">${pctText(p[best])} ${PLACE_LABELS[best]}</span>
         <div class="odds-row__meta">Now ${fmt(t.now)} · likely ends ${range}</div>
       </div>`;
   }).join("");
