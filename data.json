@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:24:27.497Z",
+  "generatedAt": "2026-12-15T01:38:35.496Z",
   "managers": [
     {
       "name": "Ben",
@@ -11235,7 +11235,7 @@
           "name": "Jakobi Meyers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 29.3,
+          "points": 31.1,
           "projectedPoints": 69.9,
           "isStarter": true
         },
@@ -11262,7 +11262,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 55,
+          "points": 52,
           "projectedPoints": 82.28,
           "isStarter": true
         },
@@ -12134,7 +12134,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 136,
+          "points": 139,
           "projectedPoints": 119.61,
           "isStarter": true
         },
