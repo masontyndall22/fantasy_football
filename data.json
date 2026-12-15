@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:55:16.715Z",
+  "generatedAt": "2026-12-15T02:09:14.107Z",
   "managers": [
     {
       "name": "Ben",
@@ -11262,7 +11262,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 52,
+          "points": 53,
           "projectedPoints": 82.28,
           "isStarter": true
         },
@@ -11507,7 +11507,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 117,
+          "points": 123.4,
           "projectedPoints": 179.23,
           "isStarter": true
         },
