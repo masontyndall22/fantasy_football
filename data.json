@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:25:07.831Z",
+  "generatedAt": "2026-12-15T01:09:49.196Z",
   "managers": [
     {
       "name": "Ben",
@@ -11236,7 +11236,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 29.3,
-          "projectedPoints": 69.82,
+          "projectedPoints": 69.9,
           "isStarter": true
         },
         {
@@ -11508,7 +11508,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 117,
-          "projectedPoints": 179.43,
+          "projectedPoints": 179.23,
           "isStarter": true
         },
         {
@@ -12027,7 +12027,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 133.7,
-          "projectedPoints": 191.19,
+          "projectedPoints": 191.2,
           "isStarter": true
         },
         {
