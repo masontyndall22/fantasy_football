@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:58:43.892Z",
+  "generatedAt": "2026-12-15T04:09:43.406Z",
   "managers": [
     {
       "name": "Ben",
@@ -34,11 +34,9 @@
       "mvpBonus": 0,
       "overallLeagueRank": 2,
       "seasonGrade": {
-        "score": 72,
-        "letter": "C-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 57,
+        "letter": "F",
+        "reasons": []
       }
     },
     {
@@ -11135,7 +11133,7 @@
           "name": "Matthew Stafford",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": 12
+          "exitWeek": null
         },
         {
           "round": 12,
@@ -11184,7 +11182,7 @@
           "position": "RB",
           "name": "Sione Vaki",
           "tag": "waiver",
-          "tagWeek": 13,
+          "tagWeek": null,
           "points": 6.4,
           "projectedPoints": 24.47,
           "isStarter": true
@@ -11265,7 +11263,7 @@
           "position": "WR",
           "name": "Jakobi Meyers",
           "tag": "waiver",
-          "tagWeek": 12,
+          "tagWeek": null,
           "points": 53.1,
           "projectedPoints": 69.9,
           "isStarter": true
@@ -11292,7 +11290,7 @@
           "position": "DEF",
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
-          "tagWeek": 8,
+          "tagWeek": null,
           "points": 54,
           "projectedPoints": 82.28,
           "isStarter": true
@@ -11301,7 +11299,7 @@
           "position": "DEF",
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
-          "tagWeek": 12,
+          "tagWeek": null,
           "points": 24,
           "projectedPoints": 44.19,
           "isStarter": true
@@ -11323,11 +11321,11 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 89,
+      "faabSpent": 42,
       "transactions": {
-        "adds": 17,
+        "adds": 9,
         "trades": 0,
-        "total": 17
+        "total": 9
       },
       "starterPoints": {
         "pointsFor": 1799.46,
@@ -11492,7 +11490,7 @@
           "position": "RB",
           "name": "Emmett Johnson",
           "tag": "waiver",
-          "tagWeek": 10,
+          "tagWeek": null,
           "points": 85.4,
           "projectedPoints": 99.5,
           "isStarter": true
@@ -11582,7 +11580,7 @@
           "position": "DEF",
           "name": "Denver Broncos",
           "tag": "waiver",
-          "tagWeek": 10,
+          "tagWeek": null,
           "points": 30,
           "projectedPoints": 67.45,
           "isStarter": true
@@ -11591,7 +11589,7 @@
           "position": "K",
           "name": "Cam Little",
           "tag": "waiver",
-          "tagWeek": 9,
+          "tagWeek": null,
           "points": 58,
           "projectedPoints": 79.02,
           "isStarter": true
@@ -11599,18 +11597,16 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 72,
-        "letter": "C-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 57,
+        "letter": "F",
+        "reasons": []
       },
-      "gradeNote": "Spent big on waivers and it paid off",
-      "faabSpent": 80,
+      "gradeNote": "Performance matched the season's standings.",
+      "faabSpent": 41,
       "transactions": {
-        "adds": 28,
+        "adds": 22,
         "trades": 1,
-        "total": 29
+        "total": 23
       },
       "starterPoints": {
         "pointsFor": 1809.08,
@@ -11676,7 +11672,7 @@
           "name": "Jayden Daniels",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": 13
+          "exitWeek": null
         },
         {
           "round": 8,
@@ -11766,7 +11762,7 @@
           "position": "RB",
           "name": "Kaelon Black",
           "tag": "waiver",
-          "tagWeek": 10,
+          "tagWeek": 6,
           "points": 65.5,
           "projectedPoints": 77.53,
           "isStarter": true
@@ -11847,7 +11843,7 @@
           "position": "TE",
           "name": "Dalton Schultz",
           "tag": "waiver",
-          "tagWeek": 13,
+          "tagWeek": 3,
           "points": 12.1,
           "projectedPoints": 52.79,
           "isStarter": true
@@ -11874,7 +11870,7 @@
           "position": "K",
           "name": "Tyler Bass",
           "tag": "waiver",
-          "tagWeek": 9,
+          "tagWeek": null,
           "points": 57,
           "projectedPoints": 81.63,
           "isStarter": true
@@ -11887,11 +11883,11 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 71,
+      "faabSpent": 62,
       "transactions": {
-        "adds": 23,
+        "adds": 13,
         "trades": 0,
-        "total": 23
+        "total": 13
       },
       "starterPoints": {
         "pointsFor": 1670.44,
@@ -12005,7 +12001,7 @@
           "name": "Mike Washington",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": 8
+          "exitWeek": null
         },
         {
           "round": 14,
@@ -12013,7 +12009,7 @@
           "name": "Tyler Loop",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": 8
+          "exitWeek": null
         },
         {
           "round": 15,
@@ -12110,7 +12106,7 @@
           "position": "WR",
           "name": "Pat Bryant",
           "tag": "waiver",
-          "tagWeek": 13,
+          "tagWeek": null,
           "points": 17.9,
           "projectedPoints": 53.43,
           "isStarter": true
@@ -12128,7 +12124,7 @@
           "position": "WR",
           "name": "Antonio Williams",
           "tag": "waiver",
-          "tagWeek": 11,
+          "tagWeek": null,
           "points": 7.2,
           "projectedPoints": 37.47,
           "isStarter": true
@@ -12155,7 +12151,7 @@
           "position": "DEF",
           "name": "Cleveland Browns",
           "tag": "waiver",
-          "tagWeek": 14,
+          "tagWeek": null,
           "points": 7,
           "projectedPoints": 34.99,
           "isStarter": true
@@ -12164,8 +12160,8 @@
           "position": "DEF",
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
-          "tagWeek": 11,
-          "points": 129,
+          "tagWeek": 1,
+          "points": 131,
           "projectedPoints": 119.61,
           "isStarter": true
         },
@@ -12173,7 +12169,7 @@
           "position": "K",
           "name": "Ka'imi Fairbairn",
           "tag": "waiver",
-          "tagWeek": 8,
+          "tagWeek": null,
           "points": 65,
           "projectedPoints": 88.72,
           "isStarter": true
@@ -12188,11 +12184,11 @@
         ]
       },
       "gradeNote": "Spent big on waivers and it paid off",
-      "faabSpent": 84,
+      "faabSpent": 66,
       "transactions": {
-        "adds": 19,
+        "adds": 7,
         "trades": 0,
-        "total": 19
+        "total": 7
       },
       "starterPoints": {
         "pointsFor": 1628.82,
