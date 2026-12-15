@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:39:14.225Z",
+  "generatedAt": "2026-12-15T02:54:30.142Z",
   "managers": [
     {
       "name": "Ben",
@@ -11262,7 +11262,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 53,
+          "points": 55,
           "projectedPoints": 82.28,
           "isStarter": true
         },
