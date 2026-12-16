@@ -833,6 +833,7 @@ table.breakdown-table tr.total-row td:first-child {
 .pick-row__logo { width: 18px; height: 18px; object-fit: contain; flex: none; }
 .pick-row__value { font-size: 14px; font-weight: 500; color: var(--text); text-align: right; }
 .pick-row__pts-badge { font-size: 10px; font-weight: 600; color: var(--gold); letter-spacing: 0.02em; }
+.pick-row__pts-badge.is-green { color: var(--success); }
 .pick-row__icon { display: flex; align-items: center; justify-content: center; width: 16px; flex: none; }
 .pick-row__icon svg { width: 13px; height: 13px; }
 .pick-row__icon.is-correct svg { stroke: var(--success); }
