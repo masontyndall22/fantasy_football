@@ -44,7 +44,7 @@ export const state = {
   scoringRosterManager: null,
   scoringRosterFlipped: false,
   playoffMgr: null,
-  playoffFlipped: {}, // group label -> bool, whether that round's compare-everyone card is flipped
+  playoffFlipped: false, // whether the bracket card is showing everyone's picks
   summaryOpen: false,
   flippedBios: {},
   expandedRival: {},

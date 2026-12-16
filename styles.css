@@ -635,6 +635,7 @@ table.data-table td {
 }
 table.data-table td:first-child { text-align: left; }
 table.data-table td.pts { font-weight: 600; color: var(--accent-light); }
+table.data-table td.possible { color: var(--text-muted); }
 
 table.breakdown-table { width: 100%; border-collapse: collapse; font-size: 12px; }
 table.breakdown-table th {
@@ -711,12 +712,10 @@ table.breakdown-table tr.total-row td:first-child {
 .compare-toggle-btn svg { width: 12px; height: 12px; }
 .compare-toggle-btn:hover { color: var(--accent-light); border-color: var(--accent-dark-2); }
 
-/* Each round is a flip card: front = the selected manager's picks (the
-   existing .playoff-card), back = everyone's picks side by side. Both
-   faces share the same grid cell so the card auto-sizes to whichever
-   face is taller — same technique as the bio flip cards, so it needs no
-   JS height measurement even though this section starts out hidden
-   inside the Scoring tab. */
+/* The whole bracket is one flip card: front = the selected manager's
+   picks, back = everyone's side by side. playoffs.js sets the height to
+   whichever face is showing; align-items keeps the shorter face from
+   stretching to match the taller one. */
 .playoff-flip-wrapper {
   perspective: 1200px;
   -webkit-perspective: 1200px;
@@ -724,6 +723,7 @@ table.breakdown-table tr.total-row td:first-child {
 .playoff-flip-inner {
   position: relative;
   display: grid;
+  align-items: start;
   width: 100%;
   transform-style: preserve-3d;
   -webkit-transform-style: preserve-3d;
@@ -731,6 +731,10 @@ table.breakdown-table tr.total-row td:first-child {
   transition: transform 0.5s;
   -webkit-transition: -webkit-transform 0.5s, transform 0.5s;
 }
+.playoff-card--front .playoff-group-label,
+.playoff-card--back .playoff-group-label { margin: 20px 0 4px; }
+.playoff-card--front .playoff-group-label:first-child,
+.playoff-card--back .playoff-group-label:first-child { margin-top: 10px; }
 .playoff-flip-inner.is-flipped { transform: rotateY(180deg); }
 .playoff-flip-inner .playoff-card {
   grid-area: 1 / 1 / -1 / -1;
