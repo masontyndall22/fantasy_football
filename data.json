@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T13:55:17.406Z",
+  "generatedAt": "2026-12-16T17:01:31.545Z",
   "managers": [
     {
       "name": "Ben",
-      "totalStandingsPoints": 16.5,
+      "totalStandingsPoints": 15.5,
       "sleeperPprSeasonPoints": 1927.84,
       "sleeperFinalPlacement": 2,
       "pickemTotalCorrect": 112,
@@ -11,7 +11,7 @@
       "fdTop5Total": 662.1800000000001,
       "fdTop10Total": 1198.76,
       "fdSeasonTotal": 1560.6200000000001,
-      "playoffBracketScore": 0,
+      "playoffBracketScore": 8,
       "mvpBonus": 0,
       "overallLeagueRank": 4,
       "seasonGrade": {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Caleb",
-      "totalStandingsPoints": 20.5,
+      "totalStandingsPoints": 19.5,
       "sleeperPprSeasonPoints": 1975.16,
       "sleeperFinalPlacement": 1,
       "pickemTotalCorrect": 106,
@@ -30,20 +30,18 @@
       "fdTop5Total": 739.9799999999999,
       "fdTop10Total": 1357.54,
       "fdSeasonTotal": 1767.2999999999997,
-      "playoffBracketScore": 0,
+      "playoffBracketScore": 8,
       "mvpBonus": 0,
-      "overallLeagueRank": 2,
+      "overallLeagueRank": 3,
       "seasonGrade": {
-        "score": 72,
-        "letter": "C-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 42,
+        "letter": "F",
+        "reasons": []
       }
     },
     {
       "name": "Kyle",
-      "totalStandingsPoints": 19.5,
+      "totalStandingsPoints": 20,
       "sleeperPprSeasonPoints": 1800.36,
       "sleeperFinalPlacement": 3,
       "pickemTotalCorrect": 106,
@@ -51,18 +49,20 @@
       "fdTop5Total": 811.0799999999999,
       "fdTop10Total": 1420.3600000000001,
       "fdSeasonTotal": 1793.9799999999998,
-      "playoffBracketScore": 0,
+      "playoffBracketScore": 9,
       "mvpBonus": 0,
-      "overallLeagueRank": 3,
+      "overallLeagueRank": 2,
       "seasonGrade": {
-        "score": 43,
-        "letter": "F",
-        "reasons": []
+        "score": 62,
+        "letter": "D-",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       }
     },
     {
       "name": "Mason",
-      "totalStandingsPoints": 23.5,
+      "totalStandingsPoints": 25,
       "sleeperPprSeasonPoints": 1743.96,
       "sleeperFinalPlacement": 4,
       "pickemTotalCorrect": 108,
@@ -70,7 +70,7 @@
       "fdTop5Total": 868.8800000000001,
       "fdTop10Total": 1513.7,
       "fdSeasonTotal": 1924.1399999999999,
-      "playoffBracketScore": 0,
+      "playoffBracketScore": 11,
       "mvpBonus": 0,
       "overallLeagueRank": 1,
       "seasonGrade": {
@@ -582,7 +582,22 @@
       }
     }
   ],
-  "playoffActual": {},
+  "playoffActual": {
+    "afcEast": "Bills",
+    "afcNorth": "Bengals",
+    "afcSouth": "Jaguars",
+    "afcWest": "Broncos",
+    "nfcEast": "Giants",
+    "nfcNorth": "Bears",
+    "nfcSouth": "Panthers",
+    "nfcWest": "49ers",
+    "afcWc1": "Chiefs",
+    "afcWc2": "Browns",
+    "afcWc3": "Steelers",
+    "nfcWc1": "Lions",
+    "nfcWc2": "Vikings",
+    "nfcWc3": "Seahawks"
+  },
   "actualMvp": "",
   "leagueHistory": [
     {
@@ -11617,13 +11632,11 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 72,
-        "letter": "C-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 42,
+        "letter": "F",
+        "reasons": []
       },
-      "gradeNote": "Spent big on waivers and it paid off",
+      "gradeNote": "Performance matched the season's standings.",
       "faabSpent": 80,
       "transactions": {
         "adds": 28,
@@ -11900,11 +11913,13 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 43,
-        "letter": "F",
-        "reasons": []
+        "score": 62,
+        "letter": "D-",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       },
-      "gradeNote": "Performance matched the season's standings.",
+      "gradeNote": "Spent big on waivers and it paid off",
       "faabSpent": 76,
       "transactions": {
         "adds": 24,
@@ -12249,7 +12264,7 @@
         "lines": [
           {
             "who": "Kyle vs Caleb",
-            "text": "26.7 apart for 3 pts vs 2. Caleb flips it 22% of the time this week."
+            "text": "26.7 apart for 3 pts vs 2. Caleb flips it 23% of the time this week."
           }
         ]
       },
@@ -12267,15 +12282,15 @@
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 3 behind Kyle and ends up last in 98% of sims."
+        "text": "is 4 behind Caleb and ends up last in 100% of sims."
       },
       {
         "who": "Best way out:",
-        "text": "the Sleeper playoffs, worth +0.3 pts to him on average."
+        "text": "the Sleeper playoffs, worth +0.2 pts to him on average."
       },
       {
-        "who": "Kyle",
-        "text": "is next man down (1% to finish last)."
+        "who": "Caleb",
+        "text": "is next man down (0% to finish last)."
       }
     ],
     "categories": {
@@ -12297,7 +12312,7 @@
         "lines": [
           {
             "who": "Kyle",
-            "text": "is 57.8 back of Mason. Only weeks better than his 5th-best score count, and Mason holds 1st in 93% of sims."
+            "text": "is 57.8 back of Mason. Only weeks better than his 5th-best score count, and Mason holds 1st in 94% of sims."
           },
           {
             "who": "Kyle vs Caleb",
@@ -12323,7 +12338,7 @@
         "lines": [
           {
             "who": "Kyle",
-            "text": "needs ~33 a week on Mason to take 1st. Mason holds on in 96% of sims."
+            "text": "needs ~33 a week on Mason to take 1st. Mason holds on in 97% of sims."
           },
           {
             "who": "Kyle vs Caleb",
@@ -12354,7 +12369,7 @@
         "lines": [
           {
             "who": "Ben",
-            "text": "finishes highest of the four in 45% of sims and wins the whole Sleeper league in 33%."
+            "text": "finishes highest of the four in 44% of sims and wins the whole Sleeper league in 32%."
           },
           {
             "who": "Mason",
@@ -12366,8 +12381,8 @@
         "status": "OPEN",
         "lines": [
           {
-            "who": "All four",
-            "text": "are tied at 0. Points come in as division winners and playoff games are decided."
+            "who": "Mason",
+            "text": "leads by 2."
           }
         ]
       }
@@ -12375,66 +12390,66 @@
     "odds": {
       "title": {
         "Ben": 0,
-        "Caleb": 11,
-        "Kyle": 11,
-        "Mason": 78
+        "Caleb": 0,
+        "Kyle": 5,
+        "Mason": 95
       },
       "last": {
-        "Ben": 98,
+        "Ben": 100,
         "Caleb": 0,
-        "Kyle": 1,
+        "Kyle": 0,
         "Mason": 0
       },
       "places": {
         "Ben": [
           0,
           0,
-          2,
-          98
+          0,
+          100
         ],
         "Caleb": [
-          11,
-          46,
-          43,
+          0,
+          33,
+          67,
           0
         ],
         "Kyle": [
-          11,
-          35,
-          53,
-          1
+          5,
+          62,
+          33,
+          0
         ],
         "Mason": [
-          78,
-          20,
-          2,
+          95,
+          5,
+          0,
           0
         ]
       },
       "totals": {
         "Ben": {
-          "now": 16.5,
-          "low": 15.5,
-          "mid": 16.5,
-          "high": 17.5
+          "now": 15.5,
+          "low": 14.5,
+          "mid": 15.5,
+          "high": 16.5
         },
         "Caleb": {
-          "now": 20.5,
-          "low": 18.5,
+          "now": 19.5,
+          "low": 17.5,
+          "mid": 19.5,
+          "high": 21.5
+        },
+        "Kyle": {
+          "now": 20,
+          "low": 19,
           "mid": 20.5,
           "high": 22.5
         },
-        "Kyle": {
-          "now": 19.5,
-          "low": 18.5,
-          "mid": 20,
-          "high": 22.5
-        },
         "Mason": {
-          "now": 23.5,
-          "low": 21.5,
-          "mid": 23,
-          "high": 24.5
+          "now": 25,
+          "low": 23,
+          "mid": 24.5,
+          "high": 26
         }
       }
     }
