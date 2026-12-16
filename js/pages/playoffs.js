@@ -188,8 +188,8 @@ function compareBadgeHtml_(rowState) {
 }
 
 // The round heading already names the round, so the narrow compare rows
-// drop it: "AFC Divisional Game 1" -> "AFC Game 1".
-const shortLabel_ = label => label.replace(/ (WC|Divisional) Game/, " Game").replace(/ Championship$/, "").replace("Super Bowl Winner", "Winner");
+// drop it: "AFC Divisional Game 1" -> "AFC G1".
+const shortLabel_ = label => label.replace(/ (WC|Divisional) Game /, " G").replace(/ Championship$/, "").replace("Super Bowl Winner", "Winner");
 
 // One round of the back face: one row per pick, one column per manager,
 // each cell that manager's team logo tinted by whether it was right. The
