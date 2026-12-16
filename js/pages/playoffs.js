@@ -8,14 +8,10 @@ import { rankCategory } from "../ranking.js";
 // not a standalone nav tab anymore — merged in per your call. Kept in its own
 // file purely for organization; nothing else imports this.
 
-// Registry of each round's flip-card id, so remeasurePlayoffFlipCards() (see
-// below) knows what to re-measure. Reset at the top of every full section
-// render — stale ids from a previous manager-tab render are harmless but
-// pointless to keep.
-let activeGroupFlipIds = [];
+// The whole bracket is one flip card: front = the selected manager's picks
+// for every round, back = everyone's picks side by side.
+const FLIP_ID = "playoffFlip";
 
-// Not a flip card — a single plain view with manager tabs, matching what
-// the old standalone tab did (now the only place this view lives).
 function conferenceOf_(label) {
   const m = label.match(/^(AFC|NFC)\b/);
   return m ? m[1] : null;
@@ -74,6 +70,42 @@ function computeGroupCompleteness_(groupCats, actual) {
   return { setActualByConf, setCompleteByConf, fullFieldActualByConf, fullFieldCompleteByConf };
 }
 
+// Which teams can no longer score in the later rounds. Until the first
+// playoff result is entered, the field in the sheet is only "if the season
+// ended today", so nobody is ruled out yet. After that a team is out once
+// it misses the field or isn't among the winners of a finished round.
+//
+// closedByConf marks rounds that are over even if a slot was left blank
+// (e.g. WC Game 4, the bye team), because a later round is already in.
+const FIELD_GROUP = GROUP_ORDER[0];
+function computeBracketStatus_(cats, actual) {
+  const started = cats.some(c => c.group !== FIELD_GROUP && actual[c.key]);
+  const field = {}, survivors = {}, closedByConf = {};
+  const champ = cats.filter(c => c.group === "Super Bowl").map(c => actual[c.key]).find(Boolean);
+  ["AFC", "NFC"].forEach(conf => {
+    closedByConf[conf] = {};
+    let later = !!champ;
+    [...GROUP_ORDER].reverse().forEach(group => {
+      const groupCats = cats.filter(c => c.group === group && conferenceOf_(c.label) === conf);
+      if (!groupCats.length) return;
+      const teams = groupCats.map(c => actual[c.key]).filter(Boolean);
+      const complete = teams.length === groupCats.length;
+      closedByConf[conf][group] = later || complete;
+      if (complete && !survivors[conf]) survivors[conf] = teams;
+      if (group === FIELD_GROUP && complete) field[conf] = teams;
+      later = later || complete;
+    });
+  });
+  const isOut = team => {
+    if (!started || !team) return false;
+    if (champ) return team !== champ;
+    const conf = ["AFC", "NFC"].find(c => field[c] && field[c].includes(team));
+    if (!conf) return !!(field.AFC && field.NFC);
+    return !survivors[conf].includes(team);
+  };
+  return { isOut, closedByConf };
+}
+
 // One pick's result — shared by both the single-manager detail rows and
 // the everyone-compares-at-once grid, so the two views can never disagree
 // about whether a given pick was right.
@@ -89,7 +121,7 @@ function computeGroupCompleteness_(groupCats, actual) {
 // Wild card picks: worth 1 point if the team makes the playoffs at all, so
 // one that wins its division still counts. They check the conference's full
 // field (division winners + wild cards), matching Playoff_Scoring_Detail.
-function pickRowState_(c, pickVal, actualVal, conf, completeness) {
+function pickRowState_(c, pickVal, actualVal, conf, completeness, bracket) {
   let rowState, pts = 0;
   if (c.weight === WILDCARD_TIER_WEIGHT && conf) {
     if (!pickVal) rowState = "pending";
@@ -124,6 +156,10 @@ function pickRowState_(c, pickVal, actualVal, conf, completeness) {
     rowState = !pickVal || !actualVal ? "pending" : pickVal === actualVal ? "correct" : "wrong";
     if (rowState === "correct") pts = c.weight;
   }
+  // Later rounds: a pending pick on a team that's already out, or in a round
+  // that's already over, can't score anymore.
+  if (rowState === "pending" && pickVal && c.group !== FIELD_GROUP &&
+      (bracket.isOut(pickVal) || (conf && bracket.closedByConf[conf][c.group]))) rowState = "wrong";
   return { rowState, pts };
 }
 
@@ -151,12 +187,15 @@ function compareBadgeHtml_(rowState) {
   return "";
 }
 
-// Builds the back face of a round's flip card: one row per pick in that
-// round, one column per manager, each cell just that manager's team logo
-// tinted/glowed/greyed by whether it was right — the "everyone at a
-// glance" view. Excludes MVP entirely (handled separately, and it's a
-// player name rather than a team logo anyway).
-function renderCompareGridHtml_(groupCats, picks, actual) {
+// The round heading already names the round, so the narrow compare rows
+// drop it: "AFC Divisional Game 1" -> "AFC G1".
+const shortLabel_ = label => label.replace(/ (WC|Divisional) Game /, " G").replace(/ Championship$/, "").replace("Super Bowl Winner", "Winner");
+
+// One round of the back face: one row per pick, one column per manager,
+// each cell that manager's team logo tinted by whether it was right. The
+// manager names repeat per round so they're never far off screen. Excludes
+// MVP (a player name rather than a team logo).
+function renderCompareGridHtml_(groupCats, picks, actual, bracket) {
   const completeness = computeGroupCompleteness_(groupCats, actual);
   const headHtml = `
     <div class="compare-grid__row compare-grid__row--head">
@@ -167,8 +206,7 @@ function renderCompareGridHtml_(groupCats, picks, actual) {
     const conf = conferenceOf_(c.label);
     const cellsHtml = picks.map(p => {
       const pickVal = (p.picks || {})[c.key];
-      const actualVal = actual[c.key];
-      const { rowState } = pickRowState_(c, pickVal, actualVal, conf, completeness);
+      const { rowState } = pickRowState_(c, pickVal, actual[c.key], conf, completeness, bracket);
       const logo = teamLogoImg(pickVal);
       const cellInner = logo
         ? `<span class="compare-grid__logo-wrap">${logo}${compareBadgeHtml_(rowState)}</span>`
@@ -177,12 +215,14 @@ function renderCompareGridHtml_(groupCats, picks, actual) {
     }).join("");
     return `
       <div class="compare-grid__row">
-        <div class="compare-grid__label">${escapeHtml(c.label)}</div>
+        <div class="compare-grid__label">${escapeHtml(shortLabel_(c.label))}</div>
         ${cellsHtml}
       </div>`;
   }).join("");
   return `<div class="compare-grid" style="--compare-cols:${picks.length}">${headHtml}${rowsHtml}</div>`;
 }
+
+const groupCatsFor_ = (cats, group) => cats.filter(c => c.group === group).sort(conferenceThenNumberSort_);
 
 // Computes one manager's full playoff result (MVP + group HTML + raw score)
 // in one pass — factored out so it can be run once per manager (feeding the
@@ -193,8 +233,12 @@ function renderCompareGridHtml_(groupCats, picks, actual) {
 // below, which re-ranks these raw scores the same way ranking.js's
 // pointsFor() does for every other category, so this card's Pts column
 // always matches the Scoring tab's breakdown table.
-function computePlayoffResultsForManager_(current, data, cats, actual) {
-  let score = 0;
+//
+// "possible" is the most the manager can still finish with: score plus the
+// weight of every pick that's still pending. MVP is left out of both (it's a
+// separate standings bonus).
+function computePlayoffResultsForManager_(current, data, cats, actual, bracket) {
+  let score = 0, open = 0;
   const mvpPick = current.mvp;
   const actualMvp = data.actualMvp;
   const mvpState = !mvpPick || !actualMvp ? "pending" : mvpPick === actualMvp ? "correct" : "wrong";
@@ -210,19 +254,17 @@ function computePlayoffResultsForManager_(current, data, cats, actual) {
       </div>
     </div>`;
 
-  // Per-group front-face rows (this manager only) AND the shared back-face
-  // compare grid (every manager) — built together since both need the same
-  // groupCats/completeness pass for this round.
-  const groupsHtml = GROUP_ORDER.map((group, groupIdx) => {
-    const groupCats = cats.filter(c => c.group === group).sort(conferenceThenNumberSort_);
+  const groupsHtml = GROUP_ORDER.map(group => {
+    const groupCats = groupCatsFor_(cats, group);
     const completeness = computeGroupCompleteness_(groupCats, actual);
 
     const rowsHtml = groupCats.map(c => {
       const pickVal = current.picks[c.key];
       const actualVal = actual[c.key];
       const conf = conferenceOf_(c.label);
-      const { rowState, pts } = pickRowState_(c, pickVal, actualVal, conf, completeness);
+      const { rowState, pts } = pickRowState_(c, pickVal, actualVal, conf, completeness, bracket);
       score += pts || 0;
+      if (pickVal && rowState === "pending") open += c.weight;
       const ptsBadge = pts ? `<span class="pick-row__pts-badge ${rowState === "correct-division" ? "is-gold" : "is-green"}">+${fmtPoolPts_(pts)}</span>` : "";
       return `
         <div class="pick-row">
@@ -236,37 +278,22 @@ function computePlayoffResultsForManager_(current, data, cats, actual) {
         </div>`;
     }).join("");
 
-    const isFlipped = !!state.playoffFlipped[group];
-    const backHtml = renderCompareGridHtml_(groupCats, data.playoffPicks || [], actual);
-    const flipId = `playoffFlip-${groupIdx}`;
-    if (!activeGroupFlipIds.includes(flipId)) activeGroupFlipIds.push(flipId);
-
-    return `
-      <div class="playoff-group-head">
-        <div class="playoff-group-label">${escapeHtml(group)}</div>
-        <button class="compare-toggle-btn" data-group="${escapeHtml(group)}" aria-label="Compare everyone's picks">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="2"></rect><rect x="13" y="4" width="8" height="16" rx="2"></rect></svg>
-          Compare
-        </button>
-      </div>
-      <div class="playoff-flip-wrapper">
-        <div class="playoff-flip-inner ${isFlipped ? "is-flipped" : ""}" id="${flipId}-inner">
-          <div class="playoff-card playoff-card--front" id="${flipId}-front">${rowsHtml}</div>
-          <div class="playoff-card playoff-card--back" id="${flipId}-back">${backHtml}</div>
-        </div>
-      </div>`;
+    return `<div class="playoff-group-label">${escapeHtml(group)}</div>${rowsHtml}`;
   }).join("");
 
-  return { mvpHtml: mvpHtml, groupsHtml: groupsHtml, score: score };
+  return { mvpHtml: mvpHtml, groupsHtml: groupsHtml, score: score, possible: score + open };
 }
 
+const COMPARE_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="2"></rect><rect x="13" y="4" width="8" height="16" rx="2"></rect></svg>`;
+const compareBtnLabel_ = () => (state.playoffFlipped ? "Back to picks" : "Compare all");
+
 export function renderPlayoffPoolSection(slot, data) {
-  activeGroupFlipIds = []; // fresh registry each render — see remeasurePlayoffFlipCards below
   const picks = data.playoffPicks || [];
   if (!state.playoffMgr && picks.length) state.playoffMgr = picks[0].manager;
 
   const cats = data.playoffCategories || [];
   const actual = data.playoffActual || {};
+  const bracket = computeBracketStatus_(cats, actual);
 
   // Computed once per manager here — feeds both the all-managers score
   // card and the selected manager's detail view below, so the same
@@ -275,8 +302,8 @@ export function renderPlayoffPoolSection(slot, data) {
   picks.forEach(p => {
     const hasPicks = !!(cats.length && p.picks && Object.keys(p.picks).length);
     resultsByManager[p.manager] = hasPicks
-      ? { ...computePlayoffResultsForManager_(p, data, cats, actual), hasPicks: true }
-      : { mvpHtml: "", groupsHtml: "", score: 0, hasPicks: false };
+      ? { ...computePlayoffResultsForManager_(p, data, cats, actual, bracket), hasPicks: true }
+      : { mvpHtml: "", groupsHtml: "", score: 0, possible: 0, hasPicks: false };
   });
 
   // Re-rank each manager's raw score tie-aware (same 4/3/2/1, avg-if-tied
@@ -293,9 +320,9 @@ export function renderPlayoffPoolSection(slot, data) {
   const scoreCardHtml = picks.length ? `
     <div class="table-card">
       <table class="data-table">
-        <thead><tr><th>Manager</th><th>Score</th><th>Pts</th></tr></thead>
+        <thead><tr><th>Manager</th><th>Score</th><th>Possible</th><th>Pts</th></tr></thead>
         <tbody>${[...picks].sort((a, b) => resultsByManager[b.manager].score - resultsByManager[a.manager].score).map(p => `
-          <tr><td>${escapeHtml(p.manager)}</td><td>${fmtPoolPts_(resultsByManager[p.manager].score)}</td><td class="pts">${fmt(tierPtsByManager[p.manager])}</td></tr>`).join("")}</tbody>
+          <tr><td>${escapeHtml(p.manager)}</td><td>${fmtPoolPts_(resultsByManager[p.manager].score)}</td><td class="possible">${fmtPoolPts_(resultsByManager[p.manager].possible)}</td><td class="pts">${fmt(tierPtsByManager[p.manager])}</td></tr>`).join("")}</tbody>
       </table>
     </div>` : "";
 
@@ -305,7 +332,18 @@ export function renderPlayoffPoolSection(slot, data) {
 
   const selected = resultsByManager[state.playoffMgr];
   const contentHtml = selected && selected.hasPicks
-    ? selected.mvpHtml + selected.groupsHtml
+    ? selected.mvpHtml + `
+      <div class="playoff-group-head">
+        <div class="playoff-group-label">Bracket</div>
+        <button class="compare-toggle-btn" id="playoffCompareBtn">${COMPARE_SVG}<span>${compareBtnLabel_()}</span></button>
+      </div>
+      <div class="playoff-flip-wrapper">
+        <div class="playoff-flip-inner ${state.playoffFlipped ? "is-flipped" : ""}" id="${FLIP_ID}-inner">
+          <div class="playoff-card playoff-card--front" id="${FLIP_ID}-front">${selected.groupsHtml}</div>
+          <div class="playoff-card playoff-card--back" id="${FLIP_ID}-back">${GROUP_ORDER.map(group =>
+            `<div class="playoff-group-label">${escapeHtml(group)}</div>${renderCompareGridHtml_(groupCatsFor_(cats, group), picks, actual, bracket)}`).join("")}</div>
+        </div>
+      </div>`
     : `<div class="empty-state"><div class="empty-state__title">No picks yet</div><div class="empty-state__body">Once picks are entered in the sheet, they'll show up here.</div></div>`;
 
   slot.innerHTML = `
@@ -322,58 +360,35 @@ export function renderPlayoffPoolSection(slot, data) {
   $$(".pillar-tab", $("#playoffManagerTabs")).forEach(btn => {
     btn.addEventListener("click", () => {
       state.playoffMgr = btn.dataset.mgr;
+      state.playoffFlipped = false; // picking a manager always shows their picks
       renderPlayoffPoolSection(slot, data);
     });
   });
 
-  // Each round's flip card starts sized to whichever face is currently
-  // active — needed the first time it renders, and any time a manager-tab
-  // click causes a full re-render of this section.
-  activeGroupFlipIds.forEach(id => {
-    const inner = $(`#${id}-inner`, slot);
-    const front = $(`#${id}-front`, slot);
-    const back = $(`#${id}-back`, slot);
-    if (!inner || !front || !back) return;
-    const activeEl = inner.classList.contains("is-flipped") ? back : front;
-    inner.style.height = activeEl.offsetHeight + "px";
-  });
+  remeasurePlayoffFlipCards();
 
-  // Toggle the flip class and re-measure to the newly active face's real
-  // height at the same time, so the height transitions together with the
-  // rotation instead of the card either staying at the old face's height
-  // or (with grid-stacking) always matching whichever face is taller.
-  $$(".compare-toggle-btn", slot).forEach(btn => {
-    btn.addEventListener("click", () => {
-      const group = btn.dataset.group;
-      state.playoffFlipped[group] = !state.playoffFlipped[group];
-      const wrapper = btn.closest(".playoff-group-head")?.nextElementSibling;
-      const inner = wrapper?.querySelector(".playoff-flip-inner");
-      if (!inner) return;
-      const nowFlipped = inner.classList.toggle("is-flipped");
-      const front = inner.querySelector(".playoff-card--front");
-      const back = inner.querySelector(".playoff-card--back");
-      const activeEl = nowFlipped ? back : front;
-      if (activeEl) inner.style.height = activeEl.offsetHeight + "px";
-    });
+  // Toggle the class on the existing card (no re-render, so the flip
+  // animates) and size it to the face now showing.
+  const compareBtn = $("#playoffCompareBtn", slot);
+  if (compareBtn) compareBtn.addEventListener("click", () => {
+    state.playoffFlipped = !state.playoffFlipped;
+    const inner = $(`#${FLIP_ID}-inner`, slot);
+    inner.classList.toggle("is-flipped", state.playoffFlipped);
+    $("span", compareBtn).textContent = compareBtnLabel_();
+    inner.style.height = $(`#${FLIP_ID}-${state.playoffFlipped ? "back" : "front"}`, slot).offsetHeight + "px";
   });
 }
 
-// Re-measures every currently-registered round's flip card against its
-// active face. Needed because offsetHeight reports 0 while the Scoring
-// tab is display:none — mirrors remeasureScoringFlipCards() in scoring.js
-// for the same reason (this section can, in principle, get (re-)rendered
-// by a data refresh while the user is on a different tab).
+// Sizes the flip card to its active face. Also called on tab switch, because
+// offsetHeight reports 0 while the Scoring tab is display:none — mirrors
+// remeasureScoringFlipCards() in scoring.js.
 export function remeasurePlayoffFlipCards() {
-  activeGroupFlipIds.forEach(id => {
-    const inner = $(`#${id}-inner`);
-    if (!inner) return;
-    const front = $(`#${id}-front`), back = $(`#${id}-back`);
-    if (!front || !back) return;
-    const activeEl = inner.classList.contains("is-flipped") ? back : front;
-    const prevTransition = inner.style.transition;
-    inner.style.transition = "none";
-    inner.style.height = activeEl.offsetHeight + "px";
-    inner.offsetHeight; // force a reflow so the "none" transition actually takes effect before we restore it
-    inner.style.transition = prevTransition;
-  });
+  const inner = $(`#${FLIP_ID}-inner`);
+  if (!inner) return;
+  const activeEl = $(`#${FLIP_ID}-${inner.classList.contains("is-flipped") ? "back" : "front"}`);
+  const prevTransition = inner.style.transition;
+  inner.style.transition = "none";
+  inner.style.height = activeEl.offsetHeight + "px";
+  inner.offsetHeight; // force a reflow so "none" takes effect before we restore it
+  inner.style.transition = prevTransition;
 }
