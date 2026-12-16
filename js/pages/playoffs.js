@@ -39,11 +39,17 @@ function pickIcon_(state3) {
   return `<div class="pick-row__icon is-pending"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12"></path></svg></div>`;
 }
 
+// Pool scores come in quarter points (1.25, 1.75), which fmt() would round
+// to one decimal.
+function fmtPoolPts_(n) {
+  return String(Math.round(Number(n || 0) * 100) / 100);
+}
+
 // Per-round completeness info (used to decide when a "did this team make
 // the field" pick can be scored yet) — depends only on `actual`, not on any
 // one manager's picks, so it's computed once per group and shared across
 // every manager's row instead of being recomputed per manager.
-const SET_MATCH_WEIGHTS = [1, 1.25, 1.5];
+const SET_MATCH_WEIGHTS = [1.25, 1.5];
 const DIVISION_WINNER_WEIGHT = 2;
 const WILDCARD_TIER_WEIGHT = 1;
 
@@ -79,9 +85,18 @@ function computeGroupCompleteness_(groupCats, actual) {
 // partial credit) has to wait for full completeness, since a pick that
 // isn't a division/wildcard winner yet could still land partial credit
 // once the rest of the field is known.
+//
+// Wild card picks: worth 1 point if the team makes the playoffs at all, so
+// one that wins its division still counts. They check the conference's full
+// field (division winners + wild cards), matching Playoff_Scoring_Detail.
 function pickRowState_(c, pickVal, actualVal, conf, completeness) {
   let rowState, pts = 0;
-  if (SET_MATCH_WEIGHTS.includes(c.weight)) {
+  if (c.weight === WILDCARD_TIER_WEIGHT && conf) {
+    if (!pickVal) rowState = "pending";
+    else if (completeness.fullFieldActualByConf[conf].includes(pickVal)) { rowState = "correct"; pts = c.weight; }
+    else if (completeness.fullFieldCompleteByConf[conf]) rowState = "wrong";
+    else rowState = "pending";
+  } else if (SET_MATCH_WEIGHTS.includes(c.weight)) {
     const complete = conf && completeness.setCompleteByConf[conf];
     const actualSet = conf ? completeness.setActualByConf[conf] : [];
     if (!pickVal) rowState = "pending";
@@ -169,18 +184,9 @@ function renderCompareGridHtml_(groupCats, picks, actual) {
   return `<div class="compare-grid" style="--compare-cols:${picks.length}">${headHtml}${rowsHtml}</div>`;
 }
 
-// Computes one manager's full playoff result (MVP + group HTML + raw score
-// + correct-pick count) in one pass — factored out so it can be run once
-// per manager (feeding the score card below) without duplicating this
-// logic, rather than only ever computing it for whichever manager's tab is
-// selected.
-//
-// "correct" counts any pick that scored points at all — an exact division
-// winner, a wildcard-tier set match, or a division pick that landed
-// partial credit for making the field a different way. It intentionally
-// does NOT distinguish "got the exact division winner" from "got a team
-// that made it, just not as division winner" — both count as a correct
-// pick, they just differ in how many raw weight points that pick was worth.
+// Computes one manager's full playoff result (MVP + group HTML + raw score)
+// in one pass — factored out so it can be run once per manager (feeding the
+// score card below) without duplicating this logic.
 //
 // "score" here is the RAW weighted total (sum of pick weights) — NOT the
 // tie-aware "Tier Pts" shown on the score card. See renderPlayoffPoolSection
@@ -189,7 +195,6 @@ function renderCompareGridHtml_(groupCats, picks, actual) {
 // always matches the Scoring tab's breakdown table.
 function computePlayoffResultsForManager_(current, data, cats, actual) {
   let score = 0;
-  let correct = 0;
   const mvpPick = current.mvp;
   const actualMvp = data.actualMvp;
   const mvpState = !mvpPick || !actualMvp ? "pending" : mvpPick === actualMvp ? "correct" : "wrong";
@@ -218,8 +223,7 @@ function computePlayoffResultsForManager_(current, data, cats, actual) {
       const conf = conferenceOf_(c.label);
       const { rowState, pts } = pickRowState_(c, pickVal, actualVal, conf, completeness);
       score += pts || 0;
-      if (rowState === "correct" || rowState === "correct-division" || rowState === "partial") correct++;
-      const ptsBadge = rowState === "correct-division" ? `<span class="pick-row__pts-badge is-gold">+1</span>` : "";
+      const ptsBadge = pts ? `<span class="pick-row__pts-badge ${rowState === "correct-division" ? "is-gold" : "is-green"}">+${fmtPoolPts_(pts)}</span>` : "";
       return `
         <div class="pick-row">
           <div class="pick-row__label">${escapeHtml(c.label)}</div>
@@ -253,7 +257,7 @@ function computePlayoffResultsForManager_(current, data, cats, actual) {
       </div>`;
   }).join("");
 
-  return { mvpHtml: mvpHtml, groupsHtml: groupsHtml, score: score, correct: correct };
+  return { mvpHtml: mvpHtml, groupsHtml: groupsHtml, score: score };
 }
 
 export function renderPlayoffPoolSection(slot, data) {
@@ -272,7 +276,7 @@ export function renderPlayoffPoolSection(slot, data) {
     const hasPicks = !!(cats.length && p.picks && Object.keys(p.picks).length);
     resultsByManager[p.manager] = hasPicks
       ? { ...computePlayoffResultsForManager_(p, data, cats, actual), hasPicks: true }
-      : { mvpHtml: "", groupsHtml: "", score: 0, correct: 0, hasPicks: false };
+      : { mvpHtml: "", groupsHtml: "", score: 0, hasPicks: false };
   });
 
   // Re-rank each manager's raw score tie-aware (same 4/3/2/1, avg-if-tied
@@ -289,9 +293,9 @@ export function renderPlayoffPoolSection(slot, data) {
   const scoreCardHtml = picks.length ? `
     <div class="table-card">
       <table class="data-table">
-        <thead><tr><th>Manager</th><th>Correct</th><th>Pts</th></tr></thead>
+        <thead><tr><th>Manager</th><th>Score</th><th>Pts</th></tr></thead>
         <tbody>${[...picks].sort((a, b) => resultsByManager[b.manager].score - resultsByManager[a.manager].score).map(p => `
-          <tr><td>${escapeHtml(p.manager)}</td><td>${fmt(resultsByManager[p.manager].correct)}</td><td class="pts">${fmt(tierPtsByManager[p.manager])}</td></tr>`).join("")}</tbody>
+          <tr><td>${escapeHtml(p.manager)}</td><td>${fmtPoolPts_(resultsByManager[p.manager].score)}</td><td class="pts">${fmt(tierPtsByManager[p.manager])}</td></tr>`).join("")}</tbody>
       </table>
     </div>` : "";
 
