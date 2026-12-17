@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:23:25.399Z",
+  "generatedAt": "2026-12-17T19:40:29.022Z",
   "managers": [
     {
       "name": "Ben",
@@ -11168,7 +11168,7 @@
           "name": "Matthew Stafford",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 12
         },
         {
           "round": 12,
@@ -11217,7 +11217,7 @@
           "position": "RB",
           "name": "Sione Vaki",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 13,
           "points": 6.4,
           "projectedPoints": 23.6,
           "isStarter": true
@@ -11298,7 +11298,7 @@
           "position": "WR",
           "name": "Jakobi Meyers",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 12,
           "points": 53.1,
           "projectedPoints": 68.99,
           "isStarter": true
@@ -11334,7 +11334,7 @@
           "position": "DEF",
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 12,
           "points": 24,
           "projectedPoints": 45.03,
           "isStarter": true
@@ -11356,11 +11356,11 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 50,
+      "faabSpent": 89,
       "transactions": {
-        "adds": 12,
+        "adds": 17,
         "trades": 0,
-        "total": 12
+        "total": 17
       },
       "starterPoints": {
         "pointsFor": 1927.84,
@@ -11707,7 +11707,7 @@
           "name": "Jayden Daniels",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 13
         },
         {
           "round": 8,
@@ -11887,7 +11887,7 @@
           "position": "DEF",
           "name": "Kansas City Chiefs",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 14,
           "points": 0,
           "projectedPoints": 31.4,
           "isStarter": true
@@ -11920,11 +11920,11 @@
         ]
       },
       "gradeNote": "Spent big on waivers and it paid off",
-      "faabSpent": 66,
+      "faabSpent": 76,
       "transactions": {
-        "adds": 22,
+        "adds": 24,
         "trades": 0,
-        "total": 22
+        "total": 24
       },
       "starterPoints": {
         "pointsFor": 1800.36,
@@ -12143,7 +12143,7 @@
           "position": "WR",
           "name": "Pat Bryant",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 13,
           "points": 17.9,
           "projectedPoints": 54.55,
           "isStarter": true
@@ -12188,7 +12188,7 @@
           "position": "DEF",
           "name": "Cleveland Browns",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 14,
           "points": 7,
           "projectedPoints": 34.63,
           "isStarter": true
@@ -12197,7 +12197,7 @@
           "position": "DEF",
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
-          "tagWeek": 1,
+          "tagWeek": 11,
           "points": 131,
           "projectedPoints": 120.61,
           "isStarter": true
@@ -12221,11 +12221,11 @@
         ]
       },
       "gradeNote": "Spent big on waivers and it paid off",
-      "faabSpent": 77,
+      "faabSpent": 84,
       "transactions": {
-        "adds": 16,
+        "adds": 19,
         "trades": 0,
-        "total": 16
+        "total": 19
       },
       "starterPoints": {
         "pointsFor": 1743.96,
