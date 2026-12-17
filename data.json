@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:54:04.066Z",
+  "generatedAt": "2026-12-17T18:10:06.932Z",
   "managers": [
     {
       "name": "Ben",
@@ -11365,7 +11365,7 @@
       "starterPoints": {
         "pointsFor": 1927.84,
         "pointsAgainst": 1639.1,
-        "pointsProjected": 130.92000000000002
+        "pointsProjected": 130.86
       }
     },
     {
@@ -11646,7 +11646,7 @@
       "starterPoints": {
         "pointsFor": 1975.16,
         "pointsAgainst": 1554.42,
-        "pointsProjected": 144.84
+        "pointsProjected": 144.87
       }
     },
     {
@@ -11929,7 +11929,7 @@
       "starterPoints": {
         "pointsFor": 1800.36,
         "pointsAgainst": 1719.36,
-        "pointsProjected": 131.66000000000003
+        "pointsProjected": 131.58
       }
     },
     {
@@ -12230,7 +12230,7 @@
       "starterPoints": {
         "pointsFor": 1743.96,
         "pointsAgainst": 1717.58,
-        "pointsProjected": 124.65999999999998
+        "pointsProjected": 124.72000000000001
       }
     }
   ],
