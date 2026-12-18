@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:55:09.265Z",
+  "generatedAt": "2026-12-18T01:24:16.811Z",
   "managers": [
     {
       "name": "Ben",
@@ -248,8 +248,8 @@
         },
         {
           "label": "Sleeper Low",
-          "value": 3.2,
-          "sub": "2026 Wk 1"
+          "value": 1.8,
+          "sub": "2026 Wk 15"
         },
         {
           "label": "FanDuel High",
@@ -1202,9 +1202,9 @@
         "week": 15
       },
       "lowest": {
-        "value": 3.2,
+        "value": 1.8,
         "season": 2026,
-        "week": 1
+        "week": 15
       }
     }
   },
@@ -12090,7 +12090,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 133.7,
+          "points": 135.5,
           "projectedPoints": 199.86,
           "isStarter": true
         },
