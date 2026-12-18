@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:54:30.906Z",
+  "generatedAt": "2026-12-18T03:09:14.796Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 0,
       "managerB": "Ben",
-      "scoreB": 15.48,
+      "scoreB": 22.84,
       "winner": "Ben"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 0,
       "managerB": "Ben",
-      "scoreB": 15.48,
+      "scoreB": 22.84,
       "winner": "Ben"
     }
   ],
@@ -11209,7 +11209,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 243.86,
+          "points": 251.22,
           "projectedPoints": 295.55,
           "isStarter": true
         },
@@ -11646,7 +11646,7 @@
       "starterPoints": {
         "pointsFor": 1975.16,
         "pointsAgainst": 1554.42,
-        "pointsProjected": 144.84
+        "pointsProjected": 144.82
       }
     },
     {
@@ -11807,7 +11807,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 308.7,
+          "points": 308.9,
           "projectedPoints": 345.29,
           "isStarter": true
         },
@@ -11929,7 +11929,7 @@
       "starterPoints": {
         "pointsFor": 1800.36,
         "pointsAgainst": 1719.36,
-        "pointsProjected": 131.54
+        "pointsProjected": 131.51999999999998
       }
     },
     {
