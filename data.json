@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:55:01.187Z",
+  "generatedAt": "2026-12-18T04:09:28.390Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 3.2,
       "managerB": "Ben",
-      "scoreB": 21.72,
+      "scoreB": 23.58,
       "winner": "Ben"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 3.2,
       "managerB": "Ben",
-      "scoreB": 21.72,
+      "scoreB": 23.58,
       "winner": "Ben"
     }
   ],
@@ -11209,7 +11209,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 250.1,
+          "points": 251.96,
           "projectedPoints": 295.55,
           "isStarter": true
         },
@@ -11290,7 +11290,7 @@
           "name": "Deebo Samuel",
           "tag": "kept",
           "tagWeek": null,
-          "points": 133,
+          "points": 134.6,
           "projectedPoints": 129.27,
           "isStarter": true
         },
@@ -11798,7 +11798,7 @@
           "name": "Kaelon Black",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 74.3,
+          "points": 74.6,
           "projectedPoints": 78.08,
           "isStarter": true
         },
@@ -11807,7 +11807,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 308.8,
+          "points": 312.9,
           "projectedPoints": 345.29,
           "isStarter": true
         },
@@ -12180,7 +12180,7 @@
           "name": "George Kittle",
           "tag": "kept",
           "tagWeek": null,
-          "points": 197,
+          "points": 199.2,
           "projectedPoints": 231.26,
           "isStarter": true
         },
