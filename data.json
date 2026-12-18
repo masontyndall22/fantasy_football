@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:09:14.796Z",
+  "generatedAt": "2026-12-18T03:25:22.028Z",
   "managers": [
     {
       "name": "Ben",
@@ -158,8 +158,8 @@
         },
         {
           "label": "Sleeper Low",
-          "value": 4.1,
-          "sub": "2026 Wk 1"
+          "value": 3.2,
+          "sub": "2026 Wk 15"
         },
         {
           "label": "FanDuel High",
@@ -1178,9 +1178,9 @@
         "week": 10
       },
       "lowest": {
-        "value": 4.1,
+        "value": 3.2,
         "season": 2026,
-        "week": 1
+        "week": 15
       }
     },
     "Kyle": {
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 0,
+      "scoreA": 3.2,
       "managerB": "Ben",
-      "scoreB": 22.84,
+      "scoreB": 21.16,
       "winner": "Ben"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 0,
+      "scoreA": 3.2,
       "managerB": "Ben",
-      "scoreB": 22.84,
+      "scoreB": 21.16,
       "winner": "Ben"
     }
   ],
@@ -11209,7 +11209,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 251.22,
+          "points": 249.54,
           "projectedPoints": 295.55,
           "isStarter": true
         },
@@ -11553,7 +11553,7 @@
           "name": "Ladd McConkey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 92.6,
+          "points": 95.8,
           "projectedPoints": 166.72,
           "isStarter": true
         },
@@ -11798,7 +11798,7 @@
           "name": "Kaelon Black",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 72.7,
+          "points": 72.8,
           "projectedPoints": 78.08,
           "isStarter": true
         },
@@ -12090,7 +12090,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 135.8,
+          "points": 137.2,
           "projectedPoints": 199.91,
           "isStarter": true
         },
