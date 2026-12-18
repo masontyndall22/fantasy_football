@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:09:28.390Z",
+  "generatedAt": "2026-12-18T04:25:49.926Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,7 +2136,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 3.2,
+      "scoreA": 4.3,
       "managerB": "Ben",
       "scoreB": 23.58,
       "winner": "Ben"
@@ -3020,7 +3020,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 3.2,
+      "scoreA": 4.3,
       "managerB": "Ben",
       "scoreB": 23.58,
       "winner": "Ben"
@@ -11553,7 +11553,7 @@
           "name": "Ladd McConkey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 95.8,
+          "points": 96.9,
           "projectedPoints": 166.72,
           "isStarter": true
         },
