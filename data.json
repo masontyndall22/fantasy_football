@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:25:02.500Z",
+  "generatedAt": "2026-12-18T02:39:46.380Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 0,
       "managerB": "Ben",
-      "scoreB": 16.24,
+      "scoreB": 15.24,
       "winner": "Ben"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 0,
       "managerB": "Ben",
-      "scoreB": 16.24,
+      "scoreB": 15.24,
       "winner": "Ben"
     }
   ],
@@ -11209,7 +11209,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 244.62,
+          "points": 243.62,
           "projectedPoints": 295.53,
           "isStarter": true
         },
@@ -11563,7 +11563,7 @@
           "tag": "waiver",
           "tagWeek": 7,
           "points": 78.1,
-          "projectedPoints": 137.59,
+          "projectedPoints": 137.51,
           "isStarter": true
         },
         {
@@ -11781,7 +11781,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 244.64,
-          "projectedPoints": 326.98,
+          "projectedPoints": 326.99,
           "isStarter": true
         },
         {
@@ -11929,7 +11929,7 @@
       "starterPoints": {
         "pointsFor": 1800.36,
         "pointsAgainst": 1719.36,
-        "pointsProjected": 131.53
+        "pointsProjected": 131.54
       }
     },
     {
@@ -12100,7 +12100,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 225.9,
-          "projectedPoints": 286.46,
+          "projectedPoints": 286.45,
           "isStarter": true
         },
         {
@@ -12163,7 +12163,7 @@
           "tag": "waiver",
           "tagWeek": 11,
           "points": 7.2,
-          "projectedPoints": 41.71,
+          "projectedPoints": 41.68,
           "isStarter": true
         },
         {
@@ -12230,7 +12230,7 @@
       "starterPoints": {
         "pointsFor": 1743.96,
         "pointsAgainst": 1717.58,
-        "pointsProjected": 124.18999999999998
+        "pointsProjected": 124.17999999999999
       }
     }
   ],
