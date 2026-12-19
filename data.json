@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:10:29.125Z",
+  "generatedAt": "2026-12-19T23:38:43.892Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,7 +2136,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 8.8,
+      "scoreA": 11.2,
       "managerB": "Ben",
       "scoreB": 23.58,
       "winner": "Ben"
@@ -3020,7 +3020,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 8.8,
+      "scoreA": 11.2,
       "managerB": "Ben",
       "scoreB": 23.58,
       "winner": "Ben"
@@ -11545,7 +11545,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 202.1,
-          "projectedPoints": 225.72,
+          "projectedPoints": 226.26,
           "isStarter": true
         },
         {
@@ -11563,7 +11563,7 @@
           "tag": "waiver",
           "tagWeek": 7,
           "points": 78.1,
-          "projectedPoints": 137.56,
+          "projectedPoints": 137.55,
           "isStarter": true
         },
         {
@@ -11589,7 +11589,7 @@
           "name": "Jaxon Smith-Njigba",
           "tag": "kept",
           "tagWeek": null,
-          "points": 341.76,
+          "points": 344.16,
           "projectedPoints": 395.14,
           "isStarter": true
         },
@@ -11646,7 +11646,7 @@
       "starterPoints": {
         "pointsFor": 1975.16,
         "pointsAgainst": 1554.42,
-        "pointsProjected": 146.1
+        "pointsProjected": 146.64
       }
     },
     {
@@ -11834,7 +11834,7 @@
           "name": "Zach Charbonnet",
           "tag": "kept",
           "tagWeek": null,
-          "points": 81.4,
+          "points": 84,
           "projectedPoints": 126.98,
           "isStarter": true
         },
@@ -11880,7 +11880,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 218.4,
-          "projectedPoints": 272.64,
+          "projectedPoints": 272.47,
           "isStarter": true
         },
         {
@@ -11929,7 +11929,7 @@
       "starterPoints": {
         "pointsFor": 1800.36,
         "pointsAgainst": 1719.36,
-        "pointsProjected": 133.8
+        "pointsProjected": 133.63000000000002
       }
     },
     {
