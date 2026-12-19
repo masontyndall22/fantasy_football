@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:38:43.892Z",
+  "generatedAt": "2026-12-19T23:54:18.866Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,7 +2136,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 11.2,
+      "scoreA": 13.3,
       "managerB": "Ben",
       "scoreB": 23.58,
       "winner": "Ben"
@@ -3020,7 +3020,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 11.2,
+      "scoreA": 13.3,
       "managerB": "Ben",
       "scoreB": 23.58,
       "winner": "Ben"
@@ -11589,7 +11589,7 @@
           "name": "Jaxon Smith-Njigba",
           "tag": "kept",
           "tagWeek": null,
-          "points": 344.16,
+          "points": 346.26,
           "projectedPoints": 395.14,
           "isStarter": true
         },
@@ -11834,7 +11834,7 @@
           "name": "Zach Charbonnet",
           "tag": "kept",
           "tagWeek": null,
-          "points": 84,
+          "points": 84.4,
           "projectedPoints": 126.98,
           "isStarter": true
         },
