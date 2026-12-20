@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:09:42.450Z",
+  "generatedAt": "2026-12-20T22:24:16.246Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 127.6,
+      "scoreA": 135,
       "managerB": "Ben",
-      "scoreB": 77.48,
+      "scoreB": 82.08,
       "winner": "Caleb"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 127.6,
+      "scoreA": 135,
       "managerB": "Ben",
-      "scoreB": 77.48,
+      "scoreB": 82.08,
       "winner": "Caleb"
     }
   ],
@@ -11227,7 +11227,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 205.1,
+          "points": 209.7,
           "projectedPoints": 247.08,
           "isStarter": true
         },
@@ -11517,7 +11517,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 175.7,
+          "points": 183.1,
           "projectedPoints": 186.23,
           "isStarter": true
         },
@@ -11888,7 +11888,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 218.4,
+          "points": 221.1,
           "projectedPoints": 272.67,
           "isStarter": true
         },
@@ -12090,7 +12090,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 122.5,
+          "points": 124.2,
           "projectedPoints": 155.73,
           "isStarter": true
         },
@@ -12117,7 +12117,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 103.4,
+          "points": 106.2,
           "projectedPoints": 153.18,
           "isStarter": true
         },
