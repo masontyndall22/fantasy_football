@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:54:44.477Z",
+  "generatedAt": "2026-12-20T02:08:53.056Z",
   "managers": [
     {
       "name": "Ben",
@@ -11365,7 +11365,7 @@
       "starterPoints": {
         "pointsFor": 1927.84,
         "pointsAgainst": 1639.1,
-        "pointsProjected": 132.26
+        "pointsProjected": 132.66
       }
     },
     {
@@ -11646,7 +11646,7 @@
       "starterPoints": {
         "pointsFor": 1975.16,
         "pointsAgainst": 1554.42,
-        "pointsProjected": 146.32999999999998
+        "pointsProjected": 146.95
       }
     },
     {
@@ -11906,7 +11906,7 @@
           "name": "Tyler Bass",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 57,
+          "points": 56,
           "projectedPoints": 82.16,
           "isStarter": true
         }
@@ -11929,7 +11929,7 @@
       "starterPoints": {
         "pointsFor": 1800.36,
         "pointsAgainst": 1719.36,
-        "pointsProjected": 133.41
+        "pointsProjected": 133.49
       }
     },
     {
@@ -12063,7 +12063,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 207.1,
+          "points": 208.26,
           "projectedPoints": 258.69,
           "isStarter": true
         },
