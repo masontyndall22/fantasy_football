@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:09:15.472Z",
+  "generatedAt": "2026-12-20T00:24:01.894Z",
   "managers": [
     {
       "name": "Ben",
@@ -12154,7 +12154,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 169.7,
-          "projectedPoints": 226.15,
+          "projectedPoints": 226.16,
           "isStarter": true
         },
         {
@@ -12230,7 +12230,7 @@
       "starterPoints": {
         "pointsFor": 1743.96,
         "pointsAgainst": 1717.58,
-        "pointsProjected": 123.43
+        "pointsProjected": 123.44
       }
     }
   ],
