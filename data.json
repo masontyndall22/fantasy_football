@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:24:55.378Z",
+  "generatedAt": "2026-12-20T21:39:40.208Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 121,
+      "scoreA": 123.6,
       "managerB": "Ben",
-      "scoreB": 76.28,
+      "scoreB": 77.08,
       "winner": "Caleb"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 121,
+      "scoreA": 123.6,
       "managerB": "Ben",
-      "scoreB": 76.28,
+      "scoreB": 77.08,
       "winner": "Caleb"
     }
   ],
@@ -11227,7 +11227,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 203.9,
+          "points": 204.7,
           "projectedPoints": 247.08,
           "isStarter": true
         },
@@ -11326,7 +11326,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 68,
+          "points": 67,
           "projectedPoints": 82.46,
           "isStarter": true
         },
@@ -11517,7 +11517,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 169.1,
+          "points": 171.7,
           "projectedPoints": 186.23,
           "isStarter": true
         },
@@ -11580,7 +11580,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 135.9,
+          "points": 141.7,
           "projectedPoints": 182.14,
           "isStarter": true
         },
@@ -12090,7 +12090,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 119.5,
+          "points": 121,
           "projectedPoints": 155.73,
           "isStarter": true
         },
@@ -12117,7 +12117,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 101.8,
+          "points": 102.9,
           "projectedPoints": 153.18,
           "isStarter": true
         },
@@ -12153,7 +12153,7 @@
           "name": "Pat Bryant",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 17.9,
+          "points": 22.5,
           "projectedPoints": 57.28,
           "isStarter": true
         },
