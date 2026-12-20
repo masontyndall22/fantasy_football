@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:39:22.375Z",
+  "generatedAt": "2026-12-20T22:55:25.993Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 135,
       "managerB": "Ben",
-      "scoreB": 82.98,
+      "scoreB": 96.68,
       "winner": "Caleb"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 135,
       "managerB": "Ben",
-      "scoreB": 82.98,
+      "scoreB": 96.68,
       "winner": "Caleb"
     }
   ],
@@ -11227,7 +11227,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 210.6,
+          "points": 224.3,
           "projectedPoints": 247.08,
           "isStarter": true
         },
@@ -11888,7 +11888,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 224.8,
+          "points": 226.6,
           "projectedPoints": 272.67,
           "isStarter": true
         },
