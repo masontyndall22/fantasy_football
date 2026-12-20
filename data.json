@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:24:17.335Z",
+  "generatedAt": "2026-12-20T01:38:58.440Z",
   "managers": [
     {
       "name": "Ben",
@@ -11365,7 +11365,7 @@
       "starterPoints": {
         "pointsFor": 1927.84,
         "pointsAgainst": 1639.1,
-        "pointsProjected": 132.46
+        "pointsProjected": 132.26
       }
     },
     {
@@ -11646,7 +11646,7 @@
       "starterPoints": {
         "pointsFor": 1975.16,
         "pointsAgainst": 1554.42,
-        "pointsProjected": 146.64
+        "pointsProjected": 146.32999999999998
       }
     },
     {
@@ -11929,7 +11929,7 @@
       "starterPoints": {
         "pointsFor": 1800.36,
         "pointsAgainst": 1719.36,
-        "pointsProjected": 133.48000000000002
+        "pointsProjected": 133.41
       }
     },
     {
@@ -12063,7 +12063,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 195.02,
+          "points": 196.94,
           "projectedPoints": 258.69,
           "isStarter": true
         },
@@ -12153,7 +12153,7 @@
           "name": "Luther Burden",
           "tag": "kept",
           "tagWeek": null,
-          "points": 169.7,
+          "points": 174,
           "projectedPoints": 226.04,
           "isStarter": true
         },
@@ -12230,7 +12230,7 @@
       "starterPoints": {
         "pointsFor": 1743.96,
         "pointsAgainst": 1717.58,
-        "pointsProjected": 123.43
+        "pointsProjected": 123.32000000000001
       }
     }
   ],
