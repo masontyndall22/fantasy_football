@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:09:12.994Z",
+  "generatedAt": "2026-12-20T21:24:55.378Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 121,
       "managerB": "Ben",
-      "scoreB": 74.38,
+      "scoreB": 76.28,
       "winner": "Caleb"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 121,
       "managerB": "Ben",
-      "scoreB": 74.38,
+      "scoreB": 76.28,
       "winner": "Caleb"
     }
   ],
@@ -11263,7 +11263,7 @@
           "name": "Emeka Egbuka",
           "tag": "kept",
           "tagWeek": null,
-          "points": 123,
+          "points": 125.9,
           "projectedPoints": 156.15,
           "isStarter": true
         },
@@ -11326,7 +11326,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 65,
+          "points": 68,
           "projectedPoints": 82.46,
           "isStarter": true
         },
@@ -11335,7 +11335,7 @@
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 30,
+          "points": 29,
           "projectedPoints": 45.12,
           "isStarter": true
         },
@@ -11518,7 +11518,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 169.1,
-          "projectedPoints": 186.15,
+          "projectedPoints": 186.23,
           "isStarter": true
         },
         {
@@ -11526,7 +11526,7 @@
           "name": "Josh Williams",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 4.4,
+          "points": 8.2,
           "projectedPoints": 14.03,
           "isStarter": true
         },
@@ -11544,7 +11544,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 210.38,
+          "points": 211.98,
           "projectedPoints": 266.34,
           "isStarter": true
         },
@@ -11655,7 +11655,7 @@
       "starterPoints": {
         "pointsFor": 1975.16,
         "pointsAgainst": 1554.42,
-        "pointsProjected": 145.60999999999999
+        "pointsProjected": 145.68999999999997
       }
     },
     {
@@ -11798,7 +11798,7 @@
           "name": "Baker Mayfield",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 2.9,
+          "points": 5.88,
           "projectedPoints": 65.58,
           "isStarter": true
         },
@@ -11834,7 +11834,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 99.8,
+          "points": 99.5,
           "projectedPoints": 140.04,
           "isStarter": true
         },
@@ -12117,7 +12117,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 98.9,
+          "points": 101.8,
           "projectedPoints": 153.18,
           "isStarter": true
         },
