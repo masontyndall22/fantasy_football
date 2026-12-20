@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:55:25.993Z",
+  "generatedAt": "2026-12-20T23:09:06.743Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,7 +2136,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 135,
+      "scoreA": 138.1,
       "managerB": "Ben",
       "scoreB": 96.68,
       "winner": "Caleb"
@@ -3020,7 +3020,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 135,
+      "scoreA": 138.1,
       "managerB": "Ben",
       "scoreB": 96.68,
       "winner": "Caleb"
@@ -11237,7 +11237,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 329.5,
-          "projectedPoints": 282.39,
+          "projectedPoints": 282.38,
           "isStarter": true
         },
         {
@@ -11273,7 +11273,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 43.6,
-          "projectedPoints": 90.61,
+          "projectedPoints": 90.56,
           "isStarter": true
         },
         {
@@ -11282,7 +11282,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102,
-          "projectedPoints": 122.38,
+          "projectedPoints": 122.4,
           "isStarter": true
         },
         {
@@ -11517,8 +11517,8 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 183.1,
-          "projectedPoints": 186.23,
+          "points": 186.2,
+          "projectedPoints": 186.22,
           "isStarter": true
         },
         {
@@ -11563,7 +11563,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 96.9,
-          "projectedPoints": 166.81,
+          "projectedPoints": 166.79,
           "isStarter": true
         },
         {
@@ -11581,7 +11581,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 141.8,
-          "projectedPoints": 182.14,
+          "projectedPoints": 182.15,
           "isStarter": true
         },
         {
@@ -11599,7 +11599,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 354.76,
-          "projectedPoints": 395.71,
+          "projectedPoints": 395.75,
           "isStarter": true
         },
         {
@@ -11844,7 +11844,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 86,
-          "projectedPoints": 127.07,
+          "projectedPoints": 127.06,
           "isStarter": true
         },
         {
@@ -11880,7 +11880,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 165.7,
-          "projectedPoints": 244.73,
+          "projectedPoints": 244.72,
           "isStarter": true
         },
         {
@@ -12090,8 +12090,8 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 124.2,
-          "projectedPoints": 155.73,
+          "points": 125.3,
+          "projectedPoints": 155.43,
           "isStarter": true
         },
         {
@@ -12100,7 +12100,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 142.3,
-          "projectedPoints": 199.82,
+          "projectedPoints": 199.83,
           "isStarter": true
         },
         {
@@ -12117,8 +12117,8 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 106.2,
-          "projectedPoints": 153.18,
+          "points": 105.3,
+          "projectedPoints": 152.82,
           "isStarter": true
         },
         {
