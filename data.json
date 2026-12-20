@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:24:01.576Z",
+  "generatedAt": "2026-12-20T20:39:40.626Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 88.34,
+      "scoreA": 101,
       "managerB": "Ben",
-      "scoreB": 61.58,
+      "scoreB": 72.38,
       "winner": "Caleb"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 88.34,
+      "scoreA": 101,
       "managerB": "Ben",
-      "scoreB": 61.58,
+      "scoreB": 72.38,
       "winner": "Caleb"
     }
   ],
@@ -11228,7 +11228,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 203.9,
-          "projectedPoints": 247,
+          "projectedPoints": 247.08,
           "isStarter": true
         },
         {
@@ -11236,7 +11236,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 326.9,
+          "points": 329.5,
           "projectedPoints": 282.36,
           "isStarter": true
         },
@@ -11308,7 +11308,7 @@
           "name": "Christian Watson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 245.6,
+          "points": 254.8,
           "projectedPoints": 277.92,
           "isStarter": true
         },
@@ -11326,7 +11326,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 67,
+          "points": 64,
           "projectedPoints": 82.46,
           "isStarter": true
         },
@@ -11335,7 +11335,7 @@
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 29,
+          "points": 28,
           "projectedPoints": 45.12,
           "isStarter": true
         },
@@ -11499,7 +11499,7 @@
           "name": "Jordan Love",
           "tag": "waiver",
           "tagWeek": 5,
-          "points": 196.5,
+          "points": 201.66,
           "projectedPoints": 231.24,
           "isStarter": true
         },
@@ -11518,7 +11518,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 169.1,
-          "projectedPoints": 186.13,
+          "projectedPoints": 186.16,
           "isStarter": true
         },
         {
@@ -11544,7 +11544,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 208.68,
+          "points": 208.88,
           "projectedPoints": 266.42,
           "isStarter": true
         },
@@ -11553,7 +11553,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 216.6,
+          "points": 217.1,
           "projectedPoints": 226.76,
           "isStarter": true
         },
@@ -11607,7 +11607,7 @@
           "name": "Tyler Warren",
           "tag": "kept",
           "tagWeek": null,
-          "points": 111.4,
+          "points": 114.2,
           "projectedPoints": 171.8,
           "isStarter": true
         },
@@ -11625,7 +11625,7 @@
           "name": "New Orleans Saints",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 6,
+          "points": 9,
           "projectedPoints": 25.51,
           "isStarter": true
         },
@@ -11634,7 +11634,7 @@
           "name": "Cam Little",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 66,
+          "points": 70,
           "projectedPoints": 78.97,
           "isStarter": true
         }
@@ -11798,7 +11798,7 @@
           "name": "Baker Mayfield",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 5.98,
+          "points": 4.98,
           "projectedPoints": 65.58,
           "isStarter": true
         },
@@ -11807,7 +11807,7 @@
           "name": "Cam Skattebo",
           "tag": "kept",
           "tagWeek": null,
-          "points": 128,
+          "points": 130.2,
           "projectedPoints": 188.08,
           "isStarter": true
         },
@@ -11834,7 +11834,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 93,
+          "points": 99.2,
           "projectedPoints": 140.04,
           "isStarter": true
         },
@@ -12154,7 +12154,7 @@
           "tag": "waiver",
           "tagWeek": 13,
           "points": 17.9,
-          "projectedPoints": 57.29,
+          "projectedPoints": 57.28,
           "isStarter": true
         },
         {
@@ -12171,7 +12171,7 @@
           "name": "Antonio Williams",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 10.6,
+          "points": 21.8,
           "projectedPoints": 45.58,
           "isStarter": true
         },
@@ -12198,7 +12198,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 139,
+          "points": 141,
           "projectedPoints": 119.55,
           "isStarter": true
         },
@@ -12207,7 +12207,7 @@
           "name": "Ka'imi Fairbairn",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 70,
+          "points": 71,
           "projectedPoints": 89.09,
           "isStarter": true
         }
