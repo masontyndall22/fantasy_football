@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:39:40.208Z",
+  "generatedAt": "2026-12-20T21:54:01.592Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 123.6,
+      "scoreA": 127.6,
       "managerB": "Ben",
-      "scoreB": 77.08,
+      "scoreB": 77.28,
       "winner": "Caleb"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 123.6,
+      "scoreA": 127.6,
       "managerB": "Ben",
-      "scoreB": 77.08,
+      "scoreB": 77.28,
       "winner": "Caleb"
     }
   ],
@@ -11227,7 +11227,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 204.7,
+          "points": 204.9,
           "projectedPoints": 247.08,
           "isStarter": true
         },
@@ -11272,7 +11272,7 @@
           "name": "Omar Cooper",
           "tag": "waiver",
           "tagWeek": 6,
-          "points": 41.2,
+          "points": 43.6,
           "projectedPoints": 90.61,
           "isStarter": true
         },
@@ -11517,7 +11517,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 171.7,
+          "points": 175.7,
           "projectedPoints": 186.23,
           "isStarter": true
         },
@@ -11580,7 +11580,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 141.7,
+          "points": 141.8,
           "projectedPoints": 182.14,
           "isStarter": true
         },
@@ -12090,7 +12090,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 121,
+          "points": 122.6,
           "projectedPoints": 155.73,
           "isStarter": true
         },
@@ -12117,7 +12117,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 102.9,
+          "points": 102.8,
           "projectedPoints": 153.18,
           "isStarter": true
         },
