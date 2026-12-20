@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:39:36.083Z",
+  "generatedAt": "2026-12-20T18:54:19.474Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 50.96,
+      "scoreA": 61.06,
       "managerB": "Ben",
-      "scoreB": 36.58,
+      "scoreB": 38.38,
       "winner": "Caleb"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 50.96,
+      "scoreA": 61.06,
       "managerB": "Ben",
-      "scoreB": 36.58,
+      "scoreB": 38.38,
       "winner": "Caleb"
     }
   ],
@@ -11236,7 +11236,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 304.4,
+          "points": 305,
           "projectedPoints": 282.36,
           "isStarter": true
         },
@@ -11254,8 +11254,8 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 177.4,
-          "projectedPoints": 252.4,
+          "points": 179.1,
+          "projectedPoints": 252.42,
           "isStarter": true
         },
         {
@@ -11263,7 +11263,7 @@
           "name": "Emeka Egbuka",
           "tag": "kept",
           "tagWeek": null,
-          "points": 121.8,
+          "points": 123,
           "projectedPoints": 156.15,
           "isStarter": true
         },
@@ -11499,7 +11499,7 @@
           "name": "Jordan Love",
           "tag": "waiver",
           "tagWeek": 5,
-          "points": 178.82,
+          "points": 186.22,
           "projectedPoints": 231.24,
           "isStarter": true
         },
@@ -11526,7 +11526,7 @@
           "name": "Josh Williams",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 0,
+          "points": 2.2,
           "projectedPoints": 14.03,
           "isStarter": true
         },
@@ -11544,8 +11544,8 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 199.08,
-          "projectedPoints": 266.26,
+          "points": 199.88,
+          "projectedPoints": 266.42,
           "isStarter": true
         },
         {
@@ -11553,7 +11553,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 206.6,
+          "points": 208.1,
           "projectedPoints": 226.76,
           "isStarter": true
         },
@@ -11571,7 +11571,7 @@
           "name": "Stefon Diggs",
           "tag": "waiver",
           "tagWeek": 7,
-          "points": 78.1,
+          "points": 81.6,
           "projectedPoints": 136.93,
           "isStarter": true
         },
@@ -11589,8 +11589,8 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 251.8,
-          "projectedPoints": 307.49,
+          "points": 259,
+          "projectedPoints": 307.28,
           "isStarter": true
         },
         {
@@ -11625,7 +11625,7 @@
           "name": "New Orleans Saints",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 13,
+          "points": 7,
           "projectedPoints": 25.51,
           "isStarter": true
         },
@@ -11798,7 +11798,7 @@
           "name": "Baker Mayfield",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 1.6,
+          "points": 2.64,
           "projectedPoints": 65.58,
           "isStarter": true
         },
@@ -11834,7 +11834,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 87,
+          "points": 87.9,
           "projectedPoints": 140.04,
           "isStarter": true
         },
@@ -11907,7 +11907,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 133,
-          "projectedPoints": 122.09,
+          "projectedPoints": 122.16,
           "isStarter": true
         },
         {
@@ -12100,7 +12100,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 142.3,
-          "projectedPoints": 199.88,
+          "projectedPoints": 199.82,
           "isStarter": true
         },
         {
@@ -12127,7 +12127,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 73.5,
-          "projectedPoints": 128.1,
+          "projectedPoints": 128.13,
           "isStarter": true
         },
         {
