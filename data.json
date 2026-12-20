@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:24:09.362Z",
+  "generatedAt": "2026-12-20T19:39:14.812Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 73.56,
+      "scoreA": 77.72,
       "managerB": "Ben",
-      "scoreB": 48.38,
+      "scoreB": 48.98,
       "winner": "Caleb"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 73.56,
+      "scoreA": 77.72,
       "managerB": "Ben",
-      "scoreB": 48.38,
+      "scoreB": 48.98,
       "winner": "Caleb"
     }
   ],
@@ -11236,7 +11236,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 313.2,
+          "points": 313.8,
           "projectedPoints": 282.36,
           "isStarter": true
         },
@@ -11254,7 +11254,7 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 180.6,
+          "points": 181.6,
           "projectedPoints": 252.42,
           "isStarter": true
         },
@@ -11499,7 +11499,7 @@
           "name": "Jordan Love",
           "tag": "waiver",
           "tagWeek": 5,
-          "points": 193.02,
+          "points": 192.88,
           "projectedPoints": 231.24,
           "isStarter": true
         },
@@ -11553,7 +11553,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 210.8,
+          "points": 212.2,
           "projectedPoints": 226.76,
           "isStarter": true
         },
@@ -11571,7 +11571,7 @@
           "name": "Stefon Diggs",
           "tag": "waiver",
           "tagWeek": 7,
-          "points": 87.2,
+          "points": 90.5,
           "projectedPoints": 137.06,
           "isStarter": true
         },
@@ -11589,7 +11589,7 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 259,
+          "points": 260.9,
           "projectedPoints": 307.28,
           "isStarter": true
         },
@@ -11607,7 +11607,7 @@
           "name": "Tyler Warren",
           "tag": "kept",
           "tagWeek": null,
-          "points": 108.6,
+          "points": 109.9,
           "projectedPoints": 171.8,
           "isStarter": true
         },
@@ -11634,7 +11634,7 @@
           "name": "Cam Little",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 65,
+          "points": 66,
           "projectedPoints": 78.97,
           "isStarter": true
         }
@@ -11852,7 +11852,7 @@
           "name": "Malik Nabers",
           "tag": "kept",
           "tagWeek": null,
-          "points": 185.7,
+          "points": 188.8,
           "projectedPoints": 251.11,
           "isStarter": true
         },
@@ -11870,7 +11870,7 @@
           "name": "Chris Olave",
           "tag": "kept",
           "tagWeek": null,
-          "points": 219.1,
+          "points": 221.9,
           "projectedPoints": 269.78,
           "isStarter": true
         },
