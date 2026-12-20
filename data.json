@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:09:06.743Z",
+  "generatedAt": "2026-12-20T23:24:29.399Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 138.1,
       "managerB": "Ben",
-      "scoreB": 96.68,
+      "scoreB": 96.48,
       "winner": "Caleb"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 138.1,
       "managerB": "Ben",
-      "scoreB": 96.68,
+      "scoreB": 96.48,
       "winner": "Caleb"
     }
   ],
@@ -11227,7 +11227,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 224.3,
+          "points": 224.1,
           "projectedPoints": 247.08,
           "isStarter": true
         },
@@ -11879,7 +11879,7 @@
           "name": "Garrett Wilson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 165.7,
+          "points": 174.9,
           "projectedPoints": 244.72,
           "isStarter": true
         },
@@ -12090,7 +12090,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 125.3,
+          "points": 126.3,
           "projectedPoints": 155.43,
           "isStarter": true
         },
@@ -12117,7 +12117,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 105.3,
+          "points": 104.8,
           "projectedPoints": 152.82,
           "isStarter": true
         },
@@ -12153,7 +12153,7 @@
           "name": "Pat Bryant",
           "tag": "waiver",
           "tagWeek": 13,
-          "points": 33.8,
+          "points": 36,
           "projectedPoints": 57.28,
           "isStarter": true
         },
