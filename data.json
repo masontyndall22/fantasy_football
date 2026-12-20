@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:08:51.443Z",
+  "generatedAt": "2026-12-20T03:23:59.122Z",
   "managers": [
     {
       "name": "Ben",
@@ -11246,7 +11246,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 352.9,
-          "projectedPoints": 405.48,
+          "projectedPoints": 405.63,
           "isStarter": true
         },
         {
@@ -11318,7 +11318,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 130.4,
-          "projectedPoints": 207.11,
+          "projectedPoints": 207.18,
           "isStarter": true
         },
         {
@@ -11345,7 +11345,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 117,
-          "projectedPoints": 140.74,
+          "projectedPoints": 140.77,
           "isStarter": true
         }
       ],
@@ -11365,7 +11365,7 @@
       "starterPoints": {
         "pointsFor": 1927.84,
         "pointsAgainst": 1639.1,
-        "pointsProjected": 132.66
+        "pointsProjected": 132.91
       }
     },
     {
@@ -11898,7 +11898,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 133,
-          "projectedPoints": 123.09,
+          "projectedPoints": 123.12,
           "isStarter": true
         },
         {
@@ -12063,7 +12063,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 213.56,
+          "points": 214.68,
           "projectedPoints": 258.69,
           "isStarter": true
         },
@@ -12073,7 +12073,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 203.9,
-          "projectedPoints": 284.93,
+          "projectedPoints": 285.1,
           "isStarter": true
         },
         {
@@ -12118,7 +12118,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 73.5,
-          "projectedPoints": 128.13,
+          "projectedPoints": 128.15,
           "isStarter": true
         },
         {
@@ -12153,7 +12153,7 @@
           "name": "Luther Burden",
           "tag": "kept",
           "tagWeek": null,
-          "points": 174,
+          "points": 177.5,
           "projectedPoints": 226.04,
           "isStarter": true
         },
@@ -12172,7 +12172,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 196.9,
-          "projectedPoints": 285.79,
+          "projectedPoints": 285.87,
           "isStarter": true
         },
         {
@@ -12230,7 +12230,7 @@
       "starterPoints": {
         "pointsFor": 1743.96,
         "pointsAgainst": 1717.58,
-        "pointsProjected": 123.32000000000001
+        "pointsProjected": 123.57
       }
     }
   ],
