@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:54:41.461Z",
+  "generatedAt": "2026-12-20T04:09:20.395Z",
   "managers": [
     {
       "name": "Ben",
@@ -11282,7 +11282,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102,
-          "projectedPoints": 121.99,
+          "projectedPoints": 122.16,
           "isStarter": true
         },
         {
@@ -11518,7 +11518,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 169.1,
-          "projectedPoints": 186,
+          "projectedPoints": 186.09,
           "isStarter": true
         },
         {
@@ -11590,7 +11590,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 354.76,
-          "projectedPoints": 395.14,
+          "projectedPoints": 395.38,
           "isStarter": true
         },
         {
@@ -11835,7 +11835,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 86,
-          "projectedPoints": 126.98,
+          "projectedPoints": 127.04,
           "isStarter": true
         },
         {
@@ -12063,7 +12063,7 @@
           "name": "Caleb Williams",
           "tag": "kept",
           "tagWeek": null,
-          "points": 215.08,
+          "points": 220.24,
           "projectedPoints": 258.69,
           "isStarter": true
         },
@@ -12153,7 +12153,7 @@
           "name": "Luther Burden",
           "tag": "kept",
           "tagWeek": null,
-          "points": 177.5,
+          "points": 179.9,
           "projectedPoints": 226.04,
           "isStarter": true
         },
@@ -12208,7 +12208,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 65,
-          "projectedPoints": 89.01,
+          "projectedPoints": 88.94,
           "isStarter": true
         }
       ],
