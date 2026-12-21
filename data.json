@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:56:18.261Z",
+  "generatedAt": "2026-12-21T03:09:14.578Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 118.58,
+      "scoreB": 134.18,
       "winner": "Caleb"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 118.58,
+      "scoreB": 134.18,
       "winner": "Caleb"
     }
   ],
@@ -11245,7 +11245,7 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 366,
+          "points": 379,
           "projectedPoints": 406.52,
           "isStarter": true
         },
@@ -11317,7 +11317,7 @@
           "name": "Sam LaPorta",
           "tag": "kept",
           "tagWeek": null,
-          "points": 133.1,
+          "points": 134.7,
           "projectedPoints": 207.03,
           "isStarter": true
         },
@@ -11344,7 +11344,7 @@
           "name": "Jake Bates",
           "tag": "kept",
           "tagWeek": null,
-          "points": 121,
+          "points": 122,
           "projectedPoints": 140.95,
           "isStarter": true
         }
@@ -11906,7 +11906,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 137,
+          "points": 134,
           "projectedPoints": 122.21,
           "isStarter": true
         },
@@ -11916,7 +11916,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 65,
-          "projectedPoints": 82.37,
+          "projectedPoints": 82.33,
           "isStarter": true
         }
       ],
@@ -12081,7 +12081,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 208.46,
+          "points": 208.7,
           "projectedPoints": 285.22,
           "isStarter": true
         },
