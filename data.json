@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:54:18.038Z",
+  "generatedAt": "2026-12-21T00:09:37.210Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,9 +2136,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 139.6,
+      "scoreA": 141.8,
       "managerB": "Ben",
-      "scoreB": 98.48,
+      "scoreB": 98.78,
       "winner": "Caleb"
     }
   ],
@@ -3020,9 +3020,9 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 139.6,
+      "scoreA": 141.8,
       "managerB": "Ben",
-      "scoreB": 98.48,
+      "scoreB": 98.78,
       "winner": "Caleb"
     }
   ],
@@ -11227,7 +11227,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 226.1,
+          "points": 226.4,
           "projectedPoints": 247.08,
           "isStarter": true
         },
@@ -11309,7 +11309,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 254.8,
-          "projectedPoints": 277.92,
+          "projectedPoints": 277.73,
           "isStarter": true
         },
         {
@@ -11517,7 +11517,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 187.7,
+          "points": 189.9,
           "projectedPoints": 186.22,
           "isStarter": true
         },
@@ -11888,7 +11888,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 228.3,
+          "points": 231.5,
           "projectedPoints": 272.67,
           "isStarter": true
         },
@@ -12090,7 +12090,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 138.4,
+          "points": 139.4,
           "projectedPoints": 155.43,
           "isStarter": true
         },
@@ -12163,7 +12163,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 190.9,
-          "projectedPoints": 226.09,
+          "projectedPoints": 225.91,
           "isStarter": true
         },
         {
