@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:24:00.915Z",
+  "generatedAt": "2026-12-21T01:39:34.552Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 98.78,
+      "scoreB": 107.58,
       "winner": "Caleb"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 98.78,
+      "scoreB": 107.58,
       "winner": "Caleb"
     }
   ],
@@ -11245,8 +11245,8 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 352.9,
-          "projectedPoints": 406.42,
+          "points": 357.3,
+          "projectedPoints": 406.52,
           "isStarter": true
         },
         {
@@ -11317,8 +11317,8 @@
           "name": "Sam LaPorta",
           "tag": "kept",
           "tagWeek": null,
-          "points": 130.4,
-          "projectedPoints": 206.97,
+          "points": 131.8,
+          "projectedPoints": 207.03,
           "isStarter": true
         },
         {
@@ -11344,8 +11344,8 @@
           "name": "Jake Bates",
           "tag": "kept",
           "tagWeek": null,
-          "points": 117,
-          "projectedPoints": 140.91,
+          "points": 120,
+          "projectedPoints": 140.95,
           "isStarter": true
         }
       ],
@@ -11365,7 +11365,7 @@
       "starterPoints": {
         "pointsFor": 1927.84,
         "pointsAgainst": 1639.1,
-        "pointsProjected": 134.51
+        "pointsProjected": 134.71
       }
     },
     {
@@ -11906,7 +11906,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 133,
+          "points": 140,
           "projectedPoints": 122.21,
           "isStarter": true
         },
@@ -12081,8 +12081,8 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 203.9,
-          "projectedPoints": 285.08,
+          "points": 205.3,
+          "projectedPoints": 285.22,
           "isStarter": true
         },
         {
@@ -12127,7 +12127,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 73.5,
-          "projectedPoints": 128.2,
+          "projectedPoints": 128.22,
           "isStarter": true
         },
         {
@@ -12181,7 +12181,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 196.9,
-          "projectedPoints": 286.14,
+          "projectedPoints": 286.22,
           "isStarter": true
         },
         {
@@ -12230,7 +12230,7 @@
       "starterPoints": {
         "pointsFor": 1743.96,
         "pointsAgainst": 1717.58,
-        "pointsProjected": 125.88
+        "pointsProjected": 126.1
       }
     }
   ],
