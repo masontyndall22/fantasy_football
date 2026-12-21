@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:54:07.345Z",
+  "generatedAt": "2026-12-21T04:09:17.518Z",
   "managers": [
     {
       "name": "Ben",
@@ -2151,8 +2151,8 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 139.68,
-      "winner": "Caleb"
+      "scoreB": 145.58,
+      "winner": "Ben"
     }
   ],
   "matchups": [
@@ -3035,8 +3035,8 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 139.68,
-      "winner": "Caleb"
+      "scoreB": 145.58,
+      "winner": "Ben"
     }
   ],
   "memberHistory": [
@@ -11258,7 +11258,7 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 382.5,
+          "points": 382.4,
           "projectedPoints": 406.52,
           "isStarter": true
         },
@@ -11277,7 +11277,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 125.9,
-          "projectedPoints": 156.05,
+          "projectedPoints": 156.06,
           "isStarter": true
         },
         {
@@ -11295,7 +11295,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102,
-          "projectedPoints": 122.32,
+          "projectedPoints": 122.18,
           "isStarter": true
         },
         {
@@ -11313,7 +11313,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 53.1,
-          "projectedPoints": 69.69,
+          "projectedPoints": 69.76,
           "isStarter": true
         },
         {
@@ -11330,7 +11330,7 @@
           "name": "Sam LaPorta",
           "tag": "kept",
           "tagWeek": null,
-          "points": 135.7,
+          "points": 136.7,
           "projectedPoints": 207.03,
           "isStarter": true
         },
@@ -11357,7 +11357,7 @@
           "name": "Jake Bates",
           "tag": "kept",
           "tagWeek": null,
-          "points": 123,
+          "points": 128,
           "projectedPoints": 140.95,
           "isStarter": true
         }
@@ -11576,7 +11576,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 96.9,
-          "projectedPoints": 166.78,
+          "projectedPoints": 166.81,
           "isStarter": true
         },
         {
@@ -11594,7 +11594,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 141.8,
-          "projectedPoints": 182.12,
+          "projectedPoints": 182.1,
           "isStarter": true
         },
         {
@@ -11612,7 +11612,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 354.76,
-          "projectedPoints": 395.62,
+          "projectedPoints": 395.54,
           "isStarter": true
         },
         {
@@ -11648,7 +11648,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 70,
-          "projectedPoints": 78.89,
+          "projectedPoints": 78.97,
           "isStarter": true
         }
       ],
@@ -11814,7 +11814,7 @@
           "tag": "waiver",
           "tagWeek": 15,
           "points": 5.88,
-          "projectedPoints": 65.24,
+          "projectedPoints": 65.31,
           "isStarter": true
         },
         {
@@ -11921,7 +11921,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 135,
+          "points": 134,
           "projectedPoints": 122.21,
           "isStarter": true
         },
@@ -12193,7 +12193,7 @@
           "name": "Justin Jefferson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 214,
+          "points": 216.3,
           "projectedPoints": 286.22,
           "isStarter": true
         },
@@ -12221,7 +12221,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 71,
-          "projectedPoints": 88.86,
+          "projectedPoints": 88.82,
           "isStarter": true
         }
       ],
