@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:09:17.518Z",
+  "generatedAt": "2026-12-21T04:24:12.118Z",
   "managers": [
     {
       "name": "Ben",
@@ -2151,7 +2151,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 145.58,
+      "scoreB": 146.38,
       "winner": "Ben"
     }
   ],
@@ -3035,7 +3035,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 145.58,
+      "scoreB": 146.38,
       "winner": "Ben"
     }
   ],
@@ -11258,7 +11258,7 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 382.4,
+          "points": 383.2,
           "projectedPoints": 406.52,
           "isStarter": true
         },
@@ -12094,7 +12094,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 210.58,
+          "points": 210.48,
           "projectedPoints": 285.22,
           "isStarter": true
         },
