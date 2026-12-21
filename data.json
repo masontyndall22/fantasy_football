@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:09:09.159Z",
+  "generatedAt": "2026-12-21T01:24:00.915Z",
   "managers": [
     {
       "name": "Ben",
@@ -2136,7 +2136,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 144.5,
+      "scoreA": 144.4,
       "managerB": "Ben",
       "scoreB": 98.78,
       "winner": "Caleb"
@@ -3020,7 +3020,7 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 144.5,
+      "scoreA": 144.4,
       "managerB": "Ben",
       "scoreB": 98.78,
       "winner": "Caleb"
@@ -11517,7 +11517,7 @@
           "name": "Blake Corum",
           "tag": "kept",
           "tagWeek": null,
-          "points": 192.6,
+          "points": 192.5,
           "projectedPoints": 186.22,
           "isStarter": true
         },
@@ -11907,7 +11907,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 133,
-          "projectedPoints": 122.18,
+          "projectedPoints": 122.21,
           "isStarter": true
         },
         {
