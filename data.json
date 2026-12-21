@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:09:14.578Z",
+  "generatedAt": "2026-12-21T03:25:20.863Z",
   "managers": [
     {
       "name": "Ben",
@@ -2138,7 +2138,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 134.18,
+      "scoreB": 136.68,
       "winner": "Caleb"
     }
   ],
@@ -3022,7 +3022,7 @@
       "managerA": "Caleb",
       "scoreA": 144.4,
       "managerB": "Ben",
-      "scoreB": 134.18,
+      "scoreB": 136.68,
       "winner": "Caleb"
     }
   ],
@@ -11245,7 +11245,7 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 379,
+          "points": 380.5,
           "projectedPoints": 406.52,
           "isStarter": true
         },
@@ -11317,7 +11317,7 @@
           "name": "Sam LaPorta",
           "tag": "kept",
           "tagWeek": null,
-          "points": 134.7,
+          "points": 135.7,
           "projectedPoints": 207.03,
           "isStarter": true
         },
@@ -12126,7 +12126,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 74.7,
+          "points": 74.4,
           "projectedPoints": 128.22,
           "isStarter": true
         },
