@@ -87,6 +87,7 @@ function buildDashboardJson_(ss) {
     currentWeekLabel: homeContent.currentWeekLabel,
     weeklyRoasts: homeContent.weeklyRoasts,
     scenarios: readScenarios_(ss),   // scenarios.gs
+    nflStatus: readNflStatus_(ss),   // nfl_status.gs
   };
 }
  
