@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:09:07.753Z",
+  "generatedAt": "2026-12-22T04:24:16.524Z",
   "managers": [
     {
       "name": "Ben",
@@ -11804,7 +11804,7 @@
           "name": "Patrick Mahomes",
           "tag": "kept",
           "tagWeek": null,
-          "points": 249.7,
+          "points": 251.1,
           "projectedPoints": 326.9,
           "isStarter": true
         },
@@ -11912,7 +11912,7 @@
           "name": "Kansas City Chiefs",
           "tag": "waiver",
           "tagWeek": 14,
-          "points": 7,
+          "points": 6,
           "projectedPoints": 31.31,
           "isStarter": true
         },
