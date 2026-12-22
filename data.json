@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T04:24:16.524Z",
+  "generatedAt": "2026-12-22T04:36:32.692Z",
   "managers": [
     {
       "name": "Ben",
       "totalStandingsPoints": 15.5,
       "sleeperPprSeasonPoints": 1927.84,
       "sleeperFinalPlacement": 2,
-      "pickemTotalCorrect": 112,
+      "pickemTotalCorrect": 122,
       "fdWins": 1,
       "fdTop5Total": 662.1800000000001,
       "fdTop10Total": 1213.6999999999998,
@@ -22,15 +22,34 @@
     },
     {
       "name": "Caleb",
-      "totalStandingsPoints": 20,
+      "totalStandingsPoints": 19.5,
       "sleeperPprSeasonPoints": 1975.16,
       "sleeperFinalPlacement": 1,
-      "pickemTotalCorrect": 106,
+      "pickemTotalCorrect": 110,
       "fdWins": 4,
       "fdTop5Total": 756.54,
       "fdTop10Total": 1387.1399999999999,
       "fdSeasonTotal": 1913.3999999999996,
       "playoffBracketScore": 8,
+      "mvpBonus": 0,
+      "overallLeagueRank": 3,
+      "seasonGrade": {
+        "score": 42,
+        "letter": "F",
+        "reasons": []
+      }
+    },
+    {
+      "name": "Kyle",
+      "totalStandingsPoints": 20,
+      "sleeperPprSeasonPoints": 1800.36,
+      "sleeperFinalPlacement": 3,
+      "pickemTotalCorrect": 112,
+      "fdWins": 3,
+      "fdTop5Total": 811.0799999999999,
+      "fdTop10Total": 1456.3200000000002,
+      "fdSeasonTotal": 1935.1399999999999,
+      "playoffBracketScore": 9,
       "mvpBonus": 0,
       "overallLeagueRank": 2,
       "seasonGrade": {
@@ -42,30 +61,11 @@
       }
     },
     {
-      "name": "Kyle",
-      "totalStandingsPoints": 19.5,
-      "sleeperPprSeasonPoints": 1800.36,
-      "sleeperFinalPlacement": 3,
-      "pickemTotalCorrect": 106,
-      "fdWins": 3,
-      "fdTop5Total": 811.0799999999999,
-      "fdTop10Total": 1456.3200000000002,
-      "fdSeasonTotal": 1935.1399999999999,
-      "playoffBracketScore": 9,
-      "mvpBonus": 0,
-      "overallLeagueRank": 3,
-      "seasonGrade": {
-        "score": 42,
-        "letter": "F",
-        "reasons": []
-      }
-    },
-    {
       "name": "Mason",
       "totalStandingsPoints": 25,
       "sleeperPprSeasonPoints": 1743.96,
       "sleeperFinalPlacement": 4,
-      "pickemTotalCorrect": 108,
+      "pickemTotalCorrect": 117,
       "fdWins": 8,
       "fdTop5Total": 868.8800000000001,
       "fdTop10Total": 1527.3400000000001,
@@ -1105,7 +1105,7 @@
       7,
       7,
       7,
-      0,
+      10,
       0,
       0,
       0
@@ -1125,7 +1125,7 @@
       6,
       11,
       9,
-      0,
+      4,
       0,
       0,
       0
@@ -1145,7 +1145,7 @@
       9,
       9,
       7,
-      0,
+      6,
       0,
       0,
       0
@@ -1165,7 +1165,7 @@
       7,
       6,
       5,
-      0,
+      9,
       0,
       0,
       0
@@ -11654,13 +11654,11 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 62,
-        "letter": "D-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 42,
+        "letter": "F",
+        "reasons": []
       },
-      "gradeNote": "Spent big on waivers and it paid off",
+      "gradeNote": "Performance matched the season's standings.",
       "faabSpent": 80,
       "transactions": {
         "adds": 30,
@@ -11937,11 +11935,13 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 42,
-        "letter": "F",
-        "reasons": []
+        "score": 62,
+        "letter": "D-",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       },
-      "gradeNote": "Performance matched the season's standings.",
+      "gradeNote": "Spent big on waivers and it paid off",
       "faabSpent": 76,
       "transactions": {
         "adds": 25,
@@ -12248,46 +12248,36 @@
     }
   ],
   "currentSummary": "Manager by manager\n\nMason, 1st overall. He’s 4-6 in the main league, last in points for, and has had one Sleeper score over 140 all year (week 1). He’s 0-2 over the last two weeks, with losses by 4.7 and 60.8. His lead is entirely FanDuel (best total and most weekly wins) and Pick’em. He also paid 26 and 27 in FAAB on Woody Marks and Braelon Allen, and Marks was cut by week 8. He keeps saying fantasy is mostly luck, and the standings are about to test that. Prediction: he stays on top, but only if FanDuel holds.\n\nKyle, 2nd overall. He started 0-4 and has gone 5-1 since, with points for now sitting 2nd of the four of you. He has had a bench-miss flag in at least five weeks, and he’s added and dropped Kaelon Black four and three times. He also paid 26 and 19 in FAAB for Dobbins and Allgeier and cut both by week 8. He’s the real threat to Mason, because his FanDuel Top 5 total is only 15 points behind. Prediction: he passes Mason on that category first, which flips the title race.\n\nCaleb, 3rd overall. He’s 9-1 with the best point differential in the group (+359) and scored 166.9, 153.2 and 186.4 in his last three. He’s also last in Pick’em, and the FanDuel-heavy scoring keeps pushing him down. He paid 24 in FAAB for Alvin Kamara in week 3 and dropped him in week 10 for a 27-FAAB pickup. Prediction: he wins the regular season and still finishes 3rd overall, so he’ll be screwed in a way that’s actually true.\n\nBen, 4th overall. At 8-2 with the second-most points, he’s last in the contest because he’s last in all four FanDuel categories, averaging about 112 a week against 123 for the next lowest. He has had no flagged bench blunders in the weeks I could see since week 4. His first loss of the year came in week 8, to Caleb by 48. Prediction: he’s the heavy favorite for last place, which would be his third in four years (2023, 2025 and now). There’s still a Sleeper title to chase, but that’s not what this contest pays.",
-  "currentWeekLabel": "Week 14 Recap",
+  "currentWeekLabel": "Week 15 Recap",
   "weeklyRoasts": [
     {
       "manager": "Ben",
-      "roast": "D : Won with 128.38 to reach 12-2, then posted 127.94 in FanDuel, last of the four for the 12th time in 14 weeks. The league's luckiest manager is somehow 12-2 and last overall at 16.5, 3 behind Kyle, because points-for is locked at second for 3 points and nothing more. A real-life football coach's best way out is a playoff run, and a two-time last-place finisher can't act surprised if the hot dog wheel starts feeling like a third trip."
+      "roast": "D+ : Spent the week on a bye, so Sleeper couldn't hurt him, and he still came last of the four in FanDuel with a 115.58. The best Pick'em of the week (10) stretches his lead in that category to 5 at 122, which makes it the lone category he's winning. At 15.5 he's last overall, 4 behind Caleb, and points-for is locked at second, so there's nothing left to farm there. A two-time last-place finisher can't blame a matchup when he didn't even have one."
     },
     {
       "manager": "Caleb",
-      "roast": "A- : A 166.08 beat Mason by more than 50 and was the best Sleeper score of the week by 36, which locks points-for at 1975.16 and the 4 points that come with it. He's 12-2 and had the week's best Pick'em (9), then took third in FanDuel (129.54) and watched Mason clinch FanDuel wins with eight. He's 3 behind Mason overall at 20.5. A guy who always says he's screwed just locked the points-for crown, so he'll need to be screwed by something else."
+      "roast": "B : Spent Sleeper on a bye, the one setting where he can't claim he's screwed, then posted the best FanDuel score of the four (146.1). He followed that with 4 Pick'em picks, the worst by 2, which leaves him last in that category at 110 for a single point. That's why the points-for champ is third overall at 19.5, half a point behind Kyle and 5.5 behind Mason. The screwed speech finally has a category to point at."
     },
     {
       "manager": "Kyle",
-      "roast": "B- : Snapped a three-game losing streak with a 129.92 to 90.2 win, which makes him 6-8 and nothing more, because points-for is locked at third for 2 points. His 171.74 was second in FanDuel, which puts him second in that total, 26.68 ahead of Caleb and 130.16 behind Mason. A 7 in Pick'em tied for second of the week. He's 19.5 overall, 1 behind Caleb. Getting hot the week points-for locked him into third is peak Kyle timing."
+      "roast": "D : Lost 114.78 to 145.44, 19.2 under projection, and is out of the Sleeper playoffs, locked into third place for 2 points. He started Carnell Tate's 5.1 over Garrett Wilson's 17.7, leaving 12.6 on the bench, after the sheet already caught him starting Wilson over Tate, so he's now wrong in both directions. A 141.16 in FanDuel was second of the week, which has him second overall at 20, 5 behind Mason. The defending champ goes out on a receiver decision he got wrong both ways."
     },
     {
       "manager": "Mason",
-      "roast": "C : Lost to Caleb by more than 50 and fell to 6-8, with points-for locked in dead last of the four for 1 point. He also had the week's best FanDuel score (182.94) and clinched FanDuel wins with eight, five clear of Caleb and Kyle with four weeks left, then went 5 in Pick'em, the worst of the four. He's still first overall at 23.5, 3 up on Caleb. The man who says fantasy is mostly luck just locked a category by five wins, so either skill exists or he's the luckiest programmer alive."
+      "roast": "C+ : Won 130.78 to 95.68 in a game that didn't matter and beat projection by 4.4, yet still started Jared Goff's 6.58 over Caleb Williams' 32.54 and left 26.0 on the bench, the biggest in the group. Sleeper is locked for him at 1 point for points-for and 1 for placing. He's still first overall at 25, 5 clear of Kyle, off a 121.56 in FanDuel (third) and 9 in Pick'em (second). The programmer who says it's all luck had a meaningless game and still managed to throw away 26 points."
     }
   ],
   "scenarios": {
-    "asOf": "Week 14 Recap",
+    "asOf": "Week 15 Recap",
     "sims": 4000,
     "thisWeek": [
-      {
-        "title": "FanDuel · Wins",
-        "tag": "CLINCH WATCH",
-        "lines": [
-          {
-            "who": "Mason",
-            "text": "clinches the 4 pts with 1 more win."
-          }
-        ]
-      },
       {
         "title": "FanDuel · Total",
         "tag": "SWING",
         "lines": [
           {
             "who": "Kyle vs Caleb",
-            "text": "21.7 apart for 3 pts vs 2. Caleb flips it 27% of the time this week."
+            "text": "21.7 apart for 3 pts vs 2. Caleb flips it 25% of the time this week."
           }
         ]
       },
@@ -12296,8 +12286,8 @@
         "tag": "SWING",
         "lines": [
           {
-            "who": "Mason vs Caleb",
-            "text": "2 apart for 3 pts vs 1.5. Caleb flips it 19% of the time this week."
+            "who": "Kyle vs Caleb",
+            "text": "2 apart for 2 pts vs 1. Caleb flips it 16% of the time this week."
           }
         ]
       }
@@ -12305,14 +12295,14 @@
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 4 behind Kyle and ends up last in 100% of sims."
+        "text": "is 4 behind Caleb and ends up last in 100% of sims."
       },
       {
         "who": "Best way out:",
         "text": "the Sleeper playoffs, worth +0.2 pts to him on average."
       },
       {
-        "who": "Kyle",
+        "who": "Caleb",
         "text": "is next man down (0% to finish last)."
       }
     ],
@@ -12322,11 +12312,11 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "clinches the 4 pts with 1 more win."
+            "text": "has clinched 1st (4 pts)."
           },
           {
             "who": "Ben",
-            "text": "can't catch Mason (max 5), but needs 3 wins to pass Kyle."
+            "text": "can't catch Mason (max 4), but needs 3 wins to pass Kyle."
           }
         ]
       },
@@ -12335,7 +12325,7 @@
         "lines": [
           {
             "who": "Kyle",
-            "text": "is 57.8 back of Mason. Only weeks better than his 5th-best score count, and Mason holds 1st in 94% of sims."
+            "text": "is 57.8 back of Mason. Only weeks better than his 5th-best score count, and Mason holds 1st in 96% of sims."
           },
           {
             "who": "Kyle vs Caleb",
@@ -12348,7 +12338,7 @@
         "lines": [
           {
             "who": "Kyle",
-            "text": "is 71 back of Mason. Only weeks better than his 10th-best score count, and Mason holds 1st in 95% of sims."
+            "text": "is 71 back of Mason. Only weeks better than his 10th-best score count, and Mason holds 1st in 92% of sims."
           },
           {
             "who": "Kyle vs Caleb",
@@ -12361,7 +12351,7 @@
         "lines": [
           {
             "who": "Kyle",
-            "text": "needs ~28 a week on Mason to take 1st. Mason holds on in 94% of sims."
+            "text": "needs ~37 a week on Mason to take 1st. Mason holds on in 95% of sims."
           },
           {
             "who": "Kyle vs Caleb",
@@ -12375,15 +12365,15 @@
         "final": "Final: Caleb 4 · Ben 3 · Kyle 2 · Mason 1"
       },
       "pickem": {
-        "status": "OPEN",
+        "status": "LIKELY",
         "lines": [
           {
             "who": "Mason",
-            "text": "needs 5 more correct picks than Ben over the last 4 weeks to take 1st. Ben holds on in 74% of sims."
+            "text": "needs 6 more correct picks than Ben over the last 3 weeks to take 1st. Ben holds on in 88% of sims."
           },
           {
-            "who": "Caleb and Kyle",
-            "text": "are tied at the bottom."
+            "who": "Caleb",
+            "text": "needs 3 more correct picks than Kyle over the last 3 weeks to get off the bottom."
           }
         ]
       },
@@ -12391,8 +12381,8 @@
         "status": "OPEN",
         "lines": [
           {
-            "who": "Ben",
-            "text": "finishes highest of the four in 43% of sims and wins the whole Sleeper league in 32%."
+            "who": "Caleb",
+            "text": "finishes highest of the four in 43% of sims and wins the whole Sleeper league in 37%."
           },
           {
             "who": "Mason",
@@ -12413,9 +12403,9 @@
     "odds": {
       "title": {
         "Ben": 0,
-        "Caleb": 1,
-        "Kyle": 5,
-        "Mason": 94
+        "Caleb": 0,
+        "Kyle": 3,
+        "Mason": 96
       },
       "last": {
         "Ben": 100,
@@ -12431,20 +12421,20 @@
           100
         ],
         "Caleb": [
-          1,
-          41,
-          58,
+          0,
+          36,
+          64,
           0
         ],
         "Kyle": [
-          5,
-          53,
-          42,
+          3,
+          61,
+          36,
           0
         ],
         "Mason": [
-          94,
-          6,
+          96,
+          4,
           0,
           0
         ]
@@ -12457,22 +12447,22 @@
           "high": 16.5
         },
         "Caleb": {
-          "now": 20,
+          "now": 19.5,
           "low": 18,
           "mid": 19.5,
-          "high": 21.5
+          "high": 20.5
         },
         "Kyle": {
-          "now": 19.5,
-          "low": 18.5,
+          "now": 20,
+          "low": 19,
           "mid": 20,
-          "high": 22.5
+          "high": 22
         },
         "Mason": {
           "now": 25,
-          "low": 23,
-          "mid": 24.5,
-          "high": 26
+          "low": 24,
+          "mid": 25,
+          "high": 25.5
         }
       }
     }
