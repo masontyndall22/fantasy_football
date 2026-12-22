@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:09:43.621Z",
+  "generatedAt": "2026-12-22T01:39:11.522Z",
   "managers": [
     {
       "name": "Ben",
@@ -2149,10 +2149,10 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 144.4,
+      "scoreA": 148.3,
       "managerB": "Ben",
       "scoreB": 146.28,
-      "winner": "Ben"
+      "winner": "Caleb"
     }
   ],
   "matchups": [
@@ -3033,10 +3033,10 @@
       "season": 2026,
       "week": 15,
       "managerA": "Caleb",
-      "scoreA": 144.4,
+      "scoreA": 148.3,
       "managerB": "Ben",
       "scoreB": 146.28,
-      "winner": "Ben"
+      "winner": "Caleb"
     }
   ],
   "memberHistory": [
@@ -11629,7 +11629,7 @@
           "name": "Travis Kelce",
           "tag": "kept",
           "tagWeek": null,
-          "points": 170.2,
+          "points": 174.1,
           "projectedPoints": 204.79,
           "isStarter": true
         },
@@ -11804,7 +11804,7 @@
           "name": "Patrick Mahomes",
           "tag": "kept",
           "tagWeek": null,
-          "points": 244.64,
+          "points": 245.7,
           "projectedPoints": 326.9,
           "isStarter": true
         },
@@ -11912,7 +11912,7 @@
           "name": "Kansas City Chiefs",
           "tag": "waiver",
           "tagWeek": 14,
-          "points": 0,
+          "points": 4,
           "projectedPoints": 31.31,
           "isStarter": true
         },
@@ -12121,7 +12121,7 @@
           "name": "Kenneth Walker",
           "tag": "kept",
           "tagWeek": null,
-          "points": 225.9,
+          "points": 226.6,
           "projectedPoints": 285.62,
           "isStarter": true
         },
