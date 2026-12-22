@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T04:36:32.692Z",
+  "generatedAt": "2026-12-22T04:54:44.216Z",
   "managers": [
     {
       "name": "Ben",
-      "totalStandingsPoints": 15.5,
+      "totalStandingsPoints": 15,
       "sleeperPprSeasonPoints": 1927.84,
       "sleeperFinalPlacement": 2,
       "pickemTotalCorrect": 122,
@@ -22,7 +22,7 @@
     },
     {
       "name": "Caleb",
-      "totalStandingsPoints": 19.5,
+      "totalStandingsPoints": 20.5,
       "sleeperPprSeasonPoints": 1975.16,
       "sleeperFinalPlacement": 1,
       "pickemTotalCorrect": 110,
@@ -30,18 +30,20 @@
       "fdTop5Total": 756.54,
       "fdTop10Total": 1387.1399999999999,
       "fdSeasonTotal": 1913.3999999999996,
-      "playoffBracketScore": 8,
+      "playoffBracketScore": 9,
       "mvpBonus": 0,
-      "overallLeagueRank": 3,
+      "overallLeagueRank": 2,
       "seasonGrade": {
-        "score": 42,
-        "letter": "F",
-        "reasons": []
+        "score": 70,
+        "letter": "C-",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       }
     },
     {
       "name": "Kyle",
-      "totalStandingsPoints": 20,
+      "totalStandingsPoints": 19.5,
       "sleeperPprSeasonPoints": 1800.36,
       "sleeperFinalPlacement": 3,
       "pickemTotalCorrect": 112,
@@ -51,13 +53,11 @@
       "fdSeasonTotal": 1935.1399999999999,
       "playoffBracketScore": 9,
       "mvpBonus": 0,
-      "overallLeagueRank": 2,
+      "overallLeagueRank": 3,
       "seasonGrade": {
-        "score": 62,
-        "letter": "D-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 45,
+        "letter": "F",
+        "reasons": []
       }
     },
     {
@@ -70,7 +70,7 @@
       "fdTop5Total": 868.8800000000001,
       "fdTop10Total": 1527.3400000000001,
       "fdSeasonTotal": 2045.6999999999998,
-      "playoffBracketScore": 11,
+      "playoffBracketScore": 12,
       "mvpBonus": 0,
       "overallLeagueRank": 1,
       "seasonGrade": {
@@ -592,8 +592,8 @@
     "nfcSouth": "Panthers",
     "nfcWest": "49ers",
     "afcWc1": "Chiefs",
-    "afcWc2": "Browns",
-    "afcWc3": "Steelers",
+    "afcWc2": "Steelers",
+    "afcWc3": "Patriots",
     "nfcWc1": "Lions",
     "nfcWc2": "Vikings",
     "nfcWc3": "Seahawks"
@@ -11232,7 +11232,7 @@
           "tag": "waiver",
           "tagWeek": 13,
           "points": 6.4,
-          "projectedPoints": 22.09,
+          "projectedPoints": 22.08,
           "isStarter": true
         },
         {
@@ -11250,7 +11250,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 329.5,
-          "projectedPoints": 283.01,
+          "projectedPoints": 283.02,
           "isStarter": true
         },
         {
@@ -11259,7 +11259,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 383.1,
-          "projectedPoints": 406.38,
+          "projectedPoints": 406.33,
           "isStarter": true
         },
         {
@@ -11295,7 +11295,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 102,
-          "projectedPoints": 121.25,
+          "projectedPoints": 121.23,
           "isStarter": true
         },
         {
@@ -11331,7 +11331,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 136.7,
-          "projectedPoints": 206.98,
+          "projectedPoints": 206.93,
           "isStarter": true
         },
         {
@@ -11358,7 +11358,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 128,
-          "projectedPoints": 140.87,
+          "projectedPoints": 140.83,
           "isStarter": true
         }
       ],
@@ -11531,7 +11531,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 192.5,
-          "projectedPoints": 186.32,
+          "projectedPoints": 186.33,
           "isStarter": true
         },
         {
@@ -11594,7 +11594,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 141.8,
-          "projectedPoints": 180.03,
+          "projectedPoints": 180.02,
           "isStarter": true
         },
         {
@@ -11612,7 +11612,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 354.76,
-          "projectedPoints": 394.37,
+          "projectedPoints": 394.35,
           "isStarter": true
         },
         {
@@ -11654,11 +11654,13 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 42,
-        "letter": "F",
-        "reasons": []
+        "score": 70,
+        "letter": "C-",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       },
-      "gradeNote": "Performance matched the season's standings.",
+      "gradeNote": "Spent big on waivers and it paid off",
       "faabSpent": 80,
       "transactions": {
         "adds": 30,
@@ -11821,7 +11823,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 136.1,
-          "projectedPoints": 187.98,
+          "projectedPoints": 187.96,
           "isStarter": true
         },
         {
@@ -11857,7 +11859,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 86,
-          "projectedPoints": 126.8,
+          "projectedPoints": 126.81,
           "isStarter": true
         },
         {
@@ -11866,7 +11868,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 207.1,
-          "projectedPoints": 251.41,
+          "projectedPoints": 251.35,
           "isStarter": true
         },
         {
@@ -11893,7 +11895,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 174.9,
-          "projectedPoints": 244.07,
+          "projectedPoints": 244.08,
           "isStarter": true
         },
         {
@@ -11935,13 +11937,11 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 62,
-        "letter": "D-",
-        "reasons": [
-          "Spent big on waivers and it paid off"
-        ]
+        "score": 45,
+        "letter": "F",
+        "reasons": []
       },
-      "gradeNote": "Spent big on waivers and it paid off",
+      "gradeNote": "Performance matched the season's standings.",
       "faabSpent": 76,
       "transactions": {
         "adds": 25,
@@ -12095,7 +12095,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 210.48,
-          "projectedPoints": 285.06,
+          "projectedPoints": 284.95,
           "isStarter": true
         },
         {
@@ -12131,7 +12131,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 104.8,
-          "projectedPoints": 153.3,
+          "projectedPoints": 153.29,
           "isStarter": true
         },
         {
@@ -12295,14 +12295,14 @@
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 4 behind Caleb and ends up last in 100% of sims."
+        "text": "is 4.5 behind Kyle and ends up last in 100% of sims."
       },
       {
         "who": "Best way out:",
         "text": "the Sleeper playoffs, worth +0.2 pts to him on average."
       },
       {
-        "who": "Caleb",
+        "who": "Kyle",
         "text": "is next man down (0% to finish last)."
       }
     ],
@@ -12338,7 +12338,7 @@
         "lines": [
           {
             "who": "Kyle",
-            "text": "is 71 back of Mason. Only weeks better than his 10th-best score count, and Mason holds 1st in 92% of sims."
+            "text": "is 71 back of Mason. Only weeks better than his 10th-best score count, and Mason holds 1st in 93% of sims."
           },
           {
             "who": "Kyle vs Caleb",
@@ -12351,7 +12351,7 @@
         "lines": [
           {
             "who": "Kyle",
-            "text": "needs ~37 a week on Mason to take 1st. Mason holds on in 95% of sims."
+            "text": "needs ~37 a week on Mason to take 1st. Mason holds on in 96% of sims."
           },
           {
             "who": "Kyle vs Caleb",
@@ -12381,8 +12381,8 @@
         "status": "OPEN",
         "lines": [
           {
-            "who": "Caleb",
-            "text": "finishes highest of the four in 43% of sims and wins the whole Sleeper league in 37%."
+            "who": "Ben",
+            "text": "finishes highest of the four in 43% of sims and wins the whole Sleeper league in 32%."
           },
           {
             "who": "Mason",
@@ -12395,7 +12395,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "leads by 2."
+            "text": "leads by 3."
           }
         ]
       }
@@ -12404,8 +12404,8 @@
       "title": {
         "Ben": 0,
         "Caleb": 0,
-        "Kyle": 3,
-        "Mason": 96
+        "Kyle": 2,
+        "Mason": 97
       },
       "last": {
         "Ben": 100,
@@ -12422,41 +12422,41 @@
         ],
         "Caleb": [
           0,
-          36,
-          64,
+          58,
+          42,
           0
         ],
         "Kyle": [
-          3,
-          61,
-          36,
+          2,
+          39,
+          59,
           0
         ],
         "Mason": [
-          96,
-          4,
+          97,
+          3,
           0,
           0
         ]
       },
       "totals": {
         "Ben": {
-          "now": 15.5,
-          "low": 14.5,
-          "mid": 15.5,
-          "high": 16.5
+          "now": 15,
+          "low": 14,
+          "mid": 15,
+          "high": 16
         },
         "Caleb": {
-          "now": 19.5,
-          "low": 18,
-          "mid": 19.5,
-          "high": 20.5
+          "now": 20.5,
+          "low": 19,
+          "mid": 20.5,
+          "high": 21.5
         },
         "Kyle": {
-          "now": 20,
-          "low": 19,
-          "mid": 20,
-          "high": 22
+          "now": 19.5,
+          "low": 18.5,
+          "mid": 19.5,
+          "high": 21.5
         },
         "Mason": {
           "now": 25,
