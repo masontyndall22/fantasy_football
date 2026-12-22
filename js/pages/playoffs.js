@@ -70,15 +70,28 @@ function computeGroupCompleteness_(groupCats, actual) {
   return { setActualByConf, setCompleteByConf, fullFieldActualByConf, fullFieldCompleteByConf };
 }
 
-// Which teams can no longer score in the later rounds. Until the first
-// playoff result is entered, the field in the sheet is only "if the season
-// ended today", so nobody is ruled out yet. After that a team is out once
-// it misses the field or isn't among the winners of a finished round.
+// Which teams can no longer score. Until the first playoff result is
+// entered, the field in the sheet is only "if the season ended today", so
+// the only teams ruled out are the ones NFL_Status (ESPN standings, via
+// data.nflStatus) marks as eliminated. After that a team is out once it
+// misses the field or isn't among the winners of a finished round.
 //
 // closedByConf marks rounds that are over even if a slot was left blank
 // (e.g. WC Game 4, the bye team), because a later round is already in.
 const FIELD_GROUP = GROUP_ORDER[0];
-function computeBracketStatus_(cats, actual) {
+function nflHelper_(nflStatus) {
+  const teams = (nflStatus && nflStatus.teams) || {};
+  const code = t => String((teams[t] && teams[t].code) || "");
+  return {
+    has: Object.keys(teams).length > 0,
+    eliminated: t => code(t) === "e",
+    // Team that has clinched this division ("AFC East"), or undefined.
+    divClinchedBy: div => Object.keys(teams).find(t => teams[t].div === div && /[z*]/.test(code(t))),
+  };
+}
+
+function computeBracketStatus_(cats, actual, nflStatus) {
+  const nfl = nflHelper_(nflStatus);
   const started = cats.some(c => c.group !== FIELD_GROUP && actual[c.key]);
   const field = {}, survivors = {}, closedByConf = {};
   const champ = cats.filter(c => c.group === "Super Bowl").map(c => actual[c.key]).find(Boolean);
@@ -97,13 +110,15 @@ function computeBracketStatus_(cats, actual) {
     });
   });
   const isOut = team => {
-    if (!started || !team) return false;
+    if (!team) return false;
+    if (nfl.eliminated(team)) return true;
+    if (!started) return false;
     if (champ) return team !== champ;
     const conf = ["AFC", "NFC"].find(c => field[c] && field[c].includes(team));
     if (!conf) return !!(field.AFC && field.NFC);
     return !survivors[conf].includes(team);
   };
-  return { isOut, closedByConf };
+  return { isOut, closedByConf, started, nfl };
 }
 
 // One pick's result — shared by both the single-manager detail rows and
@@ -121,12 +136,19 @@ function computeBracketStatus_(cats, actual) {
 // Wild card picks: worth 1 point if the team makes the playoffs at all, so
 // one that wins its division still counts. They check the conference's full
 // field (division winners + wild cards), matching Playoff_Scoring_Detail.
+//
+// Before the playoffs start (with NFL_Status data), a "Make the Playoffs"
+// pick on a team that's outside today's field but not eliminated stays
+// pending rather than wrong.
+//
+// "max" is the most the pick can still be worth, for points possible.
 function pickRowState_(c, pickVal, actualVal, conf, completeness, bracket) {
   let rowState, pts = 0;
+  const holdOpen = !bracket.started && bracket.nfl.has;
   if (c.weight === WILDCARD_TIER_WEIGHT && conf) {
     if (!pickVal) rowState = "pending";
     else if (completeness.fullFieldActualByConf[conf].includes(pickVal)) { rowState = "correct"; pts = c.weight; }
-    else if (completeness.fullFieldCompleteByConf[conf]) rowState = "wrong";
+    else if (completeness.fullFieldCompleteByConf[conf] && !holdOpen) rowState = "wrong";
     else rowState = "pending";
   } else if (SET_MATCH_WEIGHTS.includes(c.weight)) {
     const complete = conf && completeness.setCompleteByConf[conf];
@@ -143,7 +165,7 @@ function pickRowState_(c, pickVal, actualVal, conf, completeness, bracket) {
       rowState = "correct-division"; pts = c.weight;
     } else if (fullFieldActuals.includes(pickVal)) {
       rowState = "partial"; pts = WILDCARD_TIER_WEIGHT;
-    } else if (actualVal) {
+    } else if (actualVal && !holdOpen) {
       // We already know who actually won the division and it isn't this
       // pick. They could still turn up as a wildcard team once more of the
       // conference's results land (which would flip this to "partial"
@@ -158,9 +180,17 @@ function pickRowState_(c, pickVal, actualVal, conf, completeness, bracket) {
   }
   // Later rounds: a pending pick on a team that's already out, or in a round
   // that's already over, can't score anymore.
-  if (rowState === "pending" && pickVal && c.group !== FIELD_GROUP &&
-      (bracket.isOut(pickVal) || (conf && bracket.closedByConf[conf][c.group]))) rowState = "wrong";
-  return { rowState, pts };
+  if (rowState === "pending" && pickVal && (bracket.isOut(pickVal) ||
+      (c.group !== FIELD_GROUP && conf && bracket.closedByConf[conf][c.group]))) rowState = "wrong";
+
+  let max = rowState === "pending" ? c.weight : pts;
+  // A division pick that's not the leader yet: still worth 2 unless another
+  // team has clinched the division, then only the 1 for making the field.
+  if (holdOpen && c.weight === DIVISION_WINNER_WEIGHT && conf && (rowState === "partial" || rowState === "pending")) {
+    const clincher = bracket.nfl.divClinchedBy(c.label);
+    max = clincher && clincher !== pickVal ? WILDCARD_TIER_WEIGHT : c.weight;
+  }
+  return { rowState, pts, max };
 }
 
 // Maps a pick's result to the CSS class used for its logo tile in the
@@ -234,11 +264,12 @@ const groupCatsFor_ = (cats, group) => cats.filter(c => c.group === group).sort(
 // pointsFor() does for every other category, so this card's Pts column
 // always matches the Scoring tab's breakdown table.
 //
-// "possible" is the most the manager can still finish with: score plus the
-// weight of every pick that's still pending. MVP is left out of both (it's a
-// separate standings bonus).
+// "possible" is the most the manager can still finish with: the sum of each
+// pick's max (see pickRowState_) — what it's earned, or what it could still
+// earn if it's open. MVP is left out of both (it's a separate standings
+// bonus).
 function computePlayoffResultsForManager_(current, data, cats, actual, bracket) {
-  let score = 0, open = 0;
+  let score = 0, possible = 0;
   const mvpPick = current.mvp;
   const actualMvp = data.actualMvp;
   const mvpState = !mvpPick || !actualMvp ? "pending" : mvpPick === actualMvp ? "correct" : "wrong";
@@ -262,9 +293,9 @@ function computePlayoffResultsForManager_(current, data, cats, actual, bracket) 
       const pickVal = current.picks[c.key];
       const actualVal = actual[c.key];
       const conf = conferenceOf_(c.label);
-      const { rowState, pts } = pickRowState_(c, pickVal, actualVal, conf, completeness, bracket);
+      const { rowState, pts, max } = pickRowState_(c, pickVal, actualVal, conf, completeness, bracket);
       score += pts || 0;
-      if (pickVal && rowState === "pending") open += c.weight;
+      if (pickVal) possible += max;
       const ptsBadge = pts ? `<span class="pick-row__pts-badge ${rowState === "correct-division" ? "is-gold" : "is-green"}">+${fmtPoolPts_(pts)}</span>` : "";
       return `
         <div class="pick-row">
@@ -281,7 +312,7 @@ function computePlayoffResultsForManager_(current, data, cats, actual, bracket) 
     return `<div class="playoff-group-label">${escapeHtml(group)}</div>${rowsHtml}`;
   }).join("");
 
-  return { mvpHtml: mvpHtml, groupsHtml: groupsHtml, score: score, possible: score + open };
+  return { mvpHtml: mvpHtml, groupsHtml: groupsHtml, score: score, possible: possible };
 }
 
 const COMPARE_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="2"></rect><rect x="13" y="4" width="8" height="16" rx="2"></rect></svg>`;
@@ -293,7 +324,7 @@ export function renderPlayoffPoolSection(slot, data) {
 
   const cats = data.playoffCategories || [];
   const actual = data.playoffActual || {};
-  const bracket = computeBracketStatus_(cats, actual);
+  const bracket = computeBracketStatus_(cats, actual, data.nflStatus);
 
   // Computed once per manager here — feeds both the all-managers score
   // card and the selected manager's detail view below, so the same
