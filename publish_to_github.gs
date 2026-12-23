@@ -739,6 +739,12 @@ function readStats_(ss) {
  
 // Column-key map matches Playoff_Picks / Playoff_Actual headers exactly.
 // If you ever rename a playoff column header, update the matching key here too.
+// Playoff_Picks and Playoff_Actual: picks in B:AD (29 columns: 8 division
+// winners, 6 wild cards, 8 Wild Card games, 4 Divisional games, 2 conference
+// championships, Super Bowl), MVP in AE.
+const PLAYOFF_PICK_COUNT = 29;
+const PLAYOFF_MVP_COL = 31; // AE
+
 const PLAYOFF_KEY_MAP = {
   'AFC East': 'afcEast', 'AFC North': 'afcNorth', 'AFC South': 'afcSouth', 'AFC West': 'afcWest',
   'NFC East': 'nfcEast', 'NFC North': 'nfcNorth', 'NFC South': 'nfcSouth', 'NFC West': 'nfcWest',
@@ -763,8 +769,8 @@ function groupForWeight_(weight) {
  
 function readPlayoffCategories_(ss) {
   const sheet = ss.getSheetByName('Playoff_Actual');
-  const headers = sheet.getRange(1, 2, 1, 27).getValues()[0]; // B:AB — the 27 real scored picks (MVP excluded)
-  const weights = sheet.getRange(2, 2, 1, 27).getValues()[0];
+  const headers = sheet.getRange(1, 2, 1, PLAYOFF_PICK_COUNT).getValues()[0]; // B:AD — the 29 real scored picks (MVP excluded)
+  const weights = sheet.getRange(2, 2, 1, PLAYOFF_PICK_COUNT).getValues()[0];
   return headers.map((h, i) => ({
     key: PLAYOFF_KEY_MAP[h] || h,
     label: h,
@@ -775,9 +781,9 @@ function readPlayoffCategories_(ss) {
  
 function readPlayoffPicks_(ss) {
   const sheet = ss.getSheetByName('Playoff_Picks');
-  const headers = sheet.getRange(1, 2, 1, 27).getValues()[0]; // B:AB
-  const mvpCol = 29; // AC
-  const rows = sheet.getRange(2, 1, 4, 29).getValues();
+  const headers = sheet.getRange(1, 2, 1, PLAYOFF_PICK_COUNT).getValues()[0]; // B:AD
+  const mvpCol = PLAYOFF_MVP_COL; // AE
+  const rows = sheet.getRange(2, 1, 4, PLAYOFF_MVP_COL).getValues();
   return rows.filter(r => r[0]).map(r => {
     const picks = {};
     headers.forEach((h, i) => {
@@ -790,8 +796,8 @@ function readPlayoffPicks_(ss) {
  
 function readPlayoffActual_(ss) {
   const sheet = ss.getSheetByName('Playoff_Actual');
-  const headers = sheet.getRange(1, 2, 1, 27).getValues()[0]; // B:AB
-  const actualRow = sheet.getRange(3, 2, 1, 27).getValues()[0];
+  const headers = sheet.getRange(1, 2, 1, PLAYOFF_PICK_COUNT).getValues()[0]; // B:AD
+  const actualRow = sheet.getRange(3, 2, 1, PLAYOFF_PICK_COUNT).getValues()[0];
   const actual = {};
   headers.forEach((h, i) => {
     const key = PLAYOFF_KEY_MAP[h] || h;
@@ -802,7 +808,7 @@ function readPlayoffActual_(ss) {
  
 function readActualMvp_(ss) {
   const sheet = ss.getSheetByName('Playoff_Actual');
-  return sheet.getRange(3, 29).getValue() || ''; // AC3
+  return sheet.getRange(3, PLAYOFF_MVP_COL).getValue() || ''; // AE3
 }
  
 function readHomeContent_(ss) {
