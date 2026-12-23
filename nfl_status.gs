@@ -21,7 +21,18 @@
  */
 
 const NFL_STATUS_SHEET = 'NFL_Status';
-const NFL_STATUS_URL = 'https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3';
+// Tried in order until one answers. ESPN refuses some requests from Google's
+// servers (HTTP 403), so there are a few hosts and browser-like headers.
+const NFL_STATUS_URLS = [
+  'https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?level=3',
+  'https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3',
+  'https://cdn.espn.com/core/nfl/standings?xhr=1',
+];
+const NFL_STATUS_HEADERS = {
+  'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+  'Accept': 'application/json, text/plain, */*',
+  'Referer': 'https://www.espn.com/nfl/standings',
+};
 const NFL_STATUS_LABELS = { e: 'Eliminated', x: 'Clinched playoffs', y: 'Clinched playoffs', z: 'Clinched division', '*': 'Clinched No. 1 seed' };
 
 function updateNflStatus() {
@@ -61,16 +72,27 @@ const NFL_DIVISIONS = {
 
 // [{ team, conf, div, code }] for all 32 teams.
 function fetchEspnStandings_() {
-  const res = UrlFetchApp.fetch(NFL_STATUS_URL, { muteHttpExceptions: true });
-  if (res.getResponseCode() !== 200) throw new Error('ESPN standings → HTTP ' + res.getResponseCode());
-  const json = JSON.parse(res.getContentText());
+  let json = null;
+  const tried = [];
+  for (const url of NFL_STATUS_URLS) {
+    try {
+      const res = UrlFetchApp.fetch(url, { muteHttpExceptions: true, headers: NFL_STATUS_HEADERS });
+      tried.push(url.split('/')[2] + ' → ' + res.getResponseCode());
+      if (res.getResponseCode() === 200) { json = JSON.parse(res.getContentText()); break; }
+    } catch (err) {
+      tried.push(url.split('/')[2] + ' → ' + err.message);
+    }
+  }
+  if (!json) throw new Error('ESPN standings: ' + tried.join('; '));
+  Logger.log('NFL status: ' + tried.join('; '));
 
   // Collect every standings entry anywhere in the response.
   const codeByTeam = {};
   let entries = 0;
   const walk = node => {
     if (!node || typeof node !== 'object') return;
-    ((node.standings && node.standings.entries) || []).forEach(e => {
+    if (Array.isArray(node)) { node.forEach(walk); return; }
+    (Array.isArray(node.entries) ? node.entries.filter(e => e && e.team) : []).forEach(e => {
       entries++;
       const t = e.team || {};
       const names = [t.name, t.shortDisplayName, String(t.displayName || '').split(' ').pop()].filter(Boolean);
@@ -78,7 +100,7 @@ function fetchEspnStandings_() {
       const code = clinch ? String(clinch.displayValue || '').trim().toLowerCase() : '';
       names.forEach(n => { if (!(n in codeByTeam) || code) codeByTeam[n] = code; });
     });
-    (node.children || []).forEach(walk);
+    Object.keys(node).forEach(k => { if (k !== 'entries' && k !== 'team' && k !== 'stats') walk(node[k]); });
   };
   walk(json);
 
