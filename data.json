@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:15:34.750Z",
+  "generatedAt": "2026-12-23T15:19:17.368Z",
   "managers": [
     {
       "name": "Ben",
@@ -425,13 +425,25 @@
       "key": "afcChampionship",
       "label": "AFC Championship",
       "weight": 1.75,
+      "group": "Conference Championship"
+    },
+    {
+      "key": "nfcChampionship",
+      "label": "NFC Championship",
+      "weight": 1.75,
+      "group": "Conference Championship"
+    },
+    {
+      "key": "superBowlWinner",
+      "label": "Super Bowl Winner",
+      "weight": 2,
       "group": "Super Bowl"
     }
   ],
   "playoffPicks": [
     {
       "manager": "Ben",
-      "mvp": "Rams",
+      "mvp": "Josh Allen",
       "picks": {
         "afcEast": "Bills",
         "afcNorth": "Ravens",
@@ -459,12 +471,14 @@
         "AFC Divisional Game 2": "Bills",
         "NFC Divisional Game 1": "Cowboys",
         "NFC Divisional Game 2": "Rams",
-        "afcChampionship": "Bills"
+        "afcChampionship": "Bills",
+        "nfcChampionship": "Rams",
+        "superBowlWinner": "Rams"
       }
     },
     {
       "manager": "Caleb",
-      "mvp": "Rams",
+      "mvp": "Josh Allen",
       "picks": {
         "afcEast": "Bills",
         "afcNorth": "Ravens",
@@ -492,12 +506,14 @@
         "AFC Divisional Game 2": "Bills",
         "NFC Divisional Game 1": "Eagles",
         "NFC Divisional Game 2": "Rams",
-        "afcChampionship": "Bills"
+        "afcChampionship": "Bills",
+        "nfcChampionship": "Rams",
+        "superBowlWinner": "Rams"
       }
     },
     {
       "manager": "Kyle",
-      "mvp": "Rams",
+      "mvp": "Dak Prescott",
       "picks": {
         "afcEast": "Bills",
         "afcNorth": "Ravens",
@@ -525,12 +541,14 @@
         "AFC Divisional Game 2": "Bills",
         "NFC Divisional Game 1": "Bears",
         "NFC Divisional Game 2": "Rams",
-        "afcChampionship": "Broncos"
+        "afcChampionship": "Broncos",
+        "nfcChampionship": "Rams",
+        "superBowlWinner": "Rams"
       }
     },
     {
       "manager": "Mason",
-      "mvp": "Rams",
+      "mvp": "Josh Allen",
       "picks": {
         "afcEast": "Bills",
         "afcNorth": "Ravens",
@@ -558,7 +576,9 @@
         "AFC Divisional Game 2": "Bills",
         "NFC Divisional Game 1": "Bears",
         "NFC Divisional Game 2": "Rams",
-        "afcChampionship": "Bills"
+        "afcChampionship": "Bills",
+        "nfcChampionship": "Rams",
+        "superBowlWinner": "Rams"
       }
     }
   ],
