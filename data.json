@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:09:12.325Z",
+  "generatedAt": "2026-12-24T21:25:02.388Z",
   "managers": [
     {
       "name": "Ben",
@@ -11639,7 +11639,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 70,
-          "projectedPoints": 79.68,
+          "projectedPoints": 79.72,
           "isStarter": true
         }
       ],
@@ -11850,7 +11850,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 86,
-          "projectedPoints": 125.81,
+          "projectedPoints": 113.99,
           "isStarter": true
         },
         {
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-24T21:09:15.637Z",
+    "updated": "2026-12-24T21:25:05.899Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
