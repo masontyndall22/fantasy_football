@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:54:27.271Z",
+  "generatedAt": "2026-12-25T04:09:12.610Z",
   "managers": [
     {
       "name": "Ben",
@@ -12211,7 +12211,7 @@
           "name": "Ka'imi Fairbairn",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 74,
+          "points": 75,
           "projectedPoints": 88.38,
           "isStarter": true
         }
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-25T03:54:31.329Z",
+    "updated": "2026-12-25T04:09:15.614Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
