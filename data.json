@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:39:09.855Z",
+  "generatedAt": "2026-12-26T21:56:11.892Z",
   "managers": [
     {
       "name": "Ben",
@@ -11602,7 +11602,7 @@
           "name": "Tyler Warren",
           "tag": "kept",
           "tagWeek": null,
-          "points": 120.9,
+          "points": 124.6,
           "projectedPoints": 170.55,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-26T21:39:13.076Z",
+    "updated": "2026-12-26T21:56:19.003Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
