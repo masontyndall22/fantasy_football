@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:09:36.696Z",
+  "generatedAt": "2026-12-26T23:25:29.127Z",
   "managers": [
     {
       "name": "Ben",
@@ -11584,7 +11584,7 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 280.6,
+          "points": 288.2,
           "projectedPoints": 307.92,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-26T23:09:41.211Z",
+    "updated": "2026-12-26T23:25:35.430Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
