@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:53:43.035Z",
+  "generatedAt": "2026-12-27T03:08:47.482Z",
   "managers": [
     {
       "name": "Ben",
@@ -11250,7 +11250,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 383.1,
-          "projectedPoints": 404.24,
+          "projectedPoints": 404.29,
           "isStarter": true
         },
         {
@@ -11304,7 +11304,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 53.1,
-          "projectedPoints": 68.76,
+          "projectedPoints": 68.72,
           "isStarter": true
         },
         {
@@ -11313,7 +11313,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 264.86,
-          "projectedPoints": 276.83,
+          "projectedPoints": 276.81,
           "isStarter": true
         },
         {
@@ -11322,7 +11322,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 136.7,
-          "projectedPoints": 206,
+          "projectedPoints": 205.97,
           "isStarter": true
         },
         {
@@ -11504,7 +11504,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 218.86,
-          "projectedPoints": 231.67,
+          "projectedPoints": 231.65,
           "isStarter": true
         },
         {
@@ -11576,7 +11576,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 141.8,
-          "projectedPoints": 180.57,
+          "projectedPoints": 180.56,
           "isStarter": true
         },
         {
@@ -11832,7 +11832,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 312.9,
-          "projectedPoints": 346.22,
+          "projectedPoints": 346.23,
           "isStarter": true
         },
         {
@@ -11868,7 +11868,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 172.2,
-          "projectedPoints": 176.65,
+          "projectedPoints": 176.64,
           "isStarter": true
         },
         {
@@ -11886,7 +11886,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 174.9,
-          "projectedPoints": 244.22,
+          "projectedPoints": 244.23,
           "isStarter": true
         },
         {
@@ -12077,7 +12077,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 234.96,
-          "projectedPoints": 258.72,
+          "projectedPoints": 258.69,
           "isStarter": true
         },
         {
@@ -12086,7 +12086,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 210.48,
-          "projectedPoints": 283.67,
+          "projectedPoints": 283.62,
           "isStarter": true
         },
         {
@@ -12130,7 +12130,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 83.9,
+          "points": 85.2,
           "projectedPoints": 126.98,
           "isStarter": true
         },
@@ -12158,7 +12158,7 @@
           "tag": "waiver",
           "tagWeek": 13,
           "points": 66.4,
-          "projectedPoints": 64.32,
+          "projectedPoints": 64.33,
           "isStarter": true
         },
         {
@@ -12167,7 +12167,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 196.1,
-          "projectedPoints": 225.8,
+          "projectedPoints": 225.76,
           "isStarter": true
         },
         {
@@ -12185,7 +12185,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 220.7,
-          "projectedPoints": 284.15,
+          "projectedPoints": 284.16,
           "isStarter": true
         },
         {
@@ -12194,7 +12194,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 199.2,
-          "projectedPoints": 230.86,
+          "projectedPoints": 230.85,
           "isStarter": true
         },
         {
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T02:53:47.152Z",
+    "updated": "2026-12-27T03:08:49.708Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
