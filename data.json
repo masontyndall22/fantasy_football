@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:10:53.081Z",
+  "generatedAt": "2026-12-27T19:25:33.628Z",
   "managers": [
     {
       "name": "Ben",
@@ -11240,7 +11240,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 337.1,
+          "points": 337.8,
           "projectedPoints": 284.15,
           "isStarter": true
         },
@@ -11276,7 +11276,7 @@
           "name": "Omar Cooper",
           "tag": "waiver",
           "tagWeek": 6,
-          "points": 45.9,
+          "points": 48.7,
           "projectedPoints": 89.52,
           "isStarter": true
         },
@@ -11575,7 +11575,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 141.8,
+          "points": 146.1,
           "projectedPoints": 180.51,
           "isStarter": true
         },
@@ -11629,7 +11629,7 @@
           "name": "New Orleans Saints",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 27,
+          "points": 24,
           "projectedPoints": 25.63,
           "isStarter": true
         },
@@ -11840,7 +11840,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 102.9,
+          "points": 104,
           "projectedPoints": 140.11,
           "isStarter": true
         },
@@ -11894,7 +11894,7 @@
           "name": "Trey McBride",
           "tag": "kept",
           "tagWeek": null,
-          "points": 234.1,
+          "points": 235.7,
           "projectedPoints": 269.84,
           "isStarter": true
         },
@@ -12202,7 +12202,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 149,
+          "points": 150,
           "projectedPoints": 119.93,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T19:11:02.615Z",
+    "updated": "2026-12-27T19:25:38.276Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
