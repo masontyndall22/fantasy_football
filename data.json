@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:10:09.837Z",
+  "generatedAt": "2026-12-27T20:25:10.669Z",
   "managers": [
     {
       "name": "Ben",
@@ -11240,7 +11240,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 339.6,
+          "points": 343.8,
           "projectedPoints": 284.15,
           "isStarter": true
         },
@@ -11267,7 +11267,7 @@
           "name": "Emeka Egbuka",
           "tag": "kept",
           "tagWeek": null,
-          "points": 147.2,
+          "points": 148.9,
           "projectedPoints": 155.86,
           "isStarter": true
         },
@@ -11276,7 +11276,7 @@
           "name": "Omar Cooper",
           "tag": "waiver",
           "tagWeek": 6,
-          "points": 51.7,
+          "points": 59.8,
           "projectedPoints": 89.52,
           "isStarter": true
         },
@@ -11539,7 +11539,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 213.48,
+          "points": 213.78,
           "projectedPoints": 262.32,
           "isStarter": true
         },
@@ -11557,7 +11557,7 @@
           "name": "Ladd McConkey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 103.3,
+          "points": 107.1,
           "projectedPoints": 167.92,
           "isStarter": true
         },
@@ -11575,7 +11575,7 @@
           "name": "DK Metcalf",
           "tag": "kept",
           "tagWeek": null,
-          "points": 146.1,
+          "points": 148.1,
           "projectedPoints": 180.51,
           "isStarter": true
         },
@@ -11629,7 +11629,7 @@
           "name": "New Orleans Saints",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 21,
+          "points": 24,
           "projectedPoints": 25.63,
           "isStarter": true
         },
@@ -11804,7 +11804,7 @@
           "name": "Baker Mayfield",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 18.44,
+          "points": 18.8,
           "projectedPoints": 64.39,
           "isStarter": true
         },
@@ -11840,7 +11840,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 104.4,
+          "points": 104.9,
           "projectedPoints": 140.11,
           "isStarter": true
         },
@@ -11876,7 +11876,7 @@
           "name": "Chris Olave",
           "tag": "kept",
           "tagWeek": null,
-          "points": 237.3,
+          "points": 244.9,
           "projectedPoints": 269.66,
           "isStarter": true
         },
@@ -11885,7 +11885,7 @@
           "name": "Garrett Wilson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 192.6,
+          "points": 196.3,
           "projectedPoints": 244.17,
           "isStarter": true
         },
@@ -12094,7 +12094,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 157.6,
+          "points": 158.7,
           "projectedPoints": 160.18,
           "isStarter": true
         },
@@ -12103,7 +12103,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 151.8,
+          "points": 152,
           "projectedPoints": 200.61,
           "isStarter": true
         },
@@ -12202,7 +12202,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 150,
+          "points": 156,
           "projectedPoints": 119.93,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T20:10:17.031Z",
+    "updated": "2026-12-27T20:25:19.648Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
