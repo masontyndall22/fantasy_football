@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:54:53.767Z",
+  "generatedAt": "2026-12-27T19:10:53.081Z",
   "managers": [
     {
       "name": "Ben",
@@ -11240,7 +11240,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 328.6,
+          "points": 337.1,
           "projectedPoints": 284.15,
           "isStarter": true
         },
@@ -11339,7 +11339,7 @@
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 36,
+          "points": 37,
           "projectedPoints": 44.67,
           "isStarter": true
         },
@@ -11539,7 +11539,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 211.98,
+          "points": 212.48,
           "projectedPoints": 262.32,
           "isStarter": true
         },
@@ -11557,7 +11557,7 @@
           "name": "Ladd McConkey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 99.6,
+          "points": 101.8,
           "projectedPoints": 167.92,
           "isStarter": true
         },
@@ -11629,7 +11629,7 @@
           "name": "New Orleans Saints",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 26,
+          "points": 27,
           "projectedPoints": 25.63,
           "isStarter": true
         },
@@ -11804,7 +11804,7 @@
           "name": "Baker Mayfield",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 15.22,
+          "points": 15.82,
           "projectedPoints": 64.39,
           "isStarter": true
         },
@@ -11840,7 +11840,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 102.3,
+          "points": 102.9,
           "projectedPoints": 140.11,
           "isStarter": true
         },
@@ -11885,7 +11885,7 @@
           "name": "Garrett Wilson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 177.6,
+          "points": 188.8,
           "projectedPoints": 244.17,
           "isStarter": true
         },
@@ -12094,7 +12094,7 @@
           "name": "Braelon Allen",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 141.2,
+          "points": 142.4,
           "projectedPoints": 160.18,
           "isStarter": true
         },
@@ -12103,7 +12103,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 144.7,
+          "points": 148.4,
           "projectedPoints": 200.61,
           "isStarter": true
         },
@@ -12121,7 +12121,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 108.5,
+          "points": 108.4,
           "projectedPoints": 149.87,
           "isStarter": true
         },
@@ -12202,7 +12202,7 @@
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
           "tagWeek": 11,
-          "points": 154,
+          "points": 149,
           "projectedPoints": 119.93,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T18:54:56.933Z",
+    "updated": "2026-12-27T19:11:02.615Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
