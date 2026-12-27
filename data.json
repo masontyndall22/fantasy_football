@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:54:27.802Z",
+  "generatedAt": "2026-12-27T21:09:27.079Z",
   "managers": [
     {
       "name": "Ben",
@@ -11240,7 +11240,7 @@
           "name": "Chuba Hubbard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 346,
+          "points": 347.2,
           "projectedPoints": 284.15,
           "isStarter": true
         },
@@ -11339,7 +11339,7 @@
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 37,
+          "points": 39,
           "projectedPoints": 44.67,
           "isStarter": true
         },
@@ -11539,7 +11539,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 213.88,
+          "points": 212.38,
           "projectedPoints": 262.32,
           "isStarter": true
         },
@@ -11840,7 +11840,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 105,
+          "points": 106.2,
           "projectedPoints": 140.11,
           "isStarter": true
         },
@@ -12103,7 +12103,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 152.2,
+          "points": 153.1,
           "projectedPoints": 200.61,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T20:54:29.907Z",
+    "updated": "2026-12-27T21:09:30.690Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
@@ -12514,7 +12514,7 @@
       "Broncos": {
         "conf": "AFC",
         "div": "AFC West",
-        "code": ""
+        "code": "x"
       },
       "Chargers": {
         "conf": "AFC",
