@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:24:47.844Z",
+  "generatedAt": "2026-12-27T18:39:31.051Z",
   "managers": [
     {
       "name": "Ben",
@@ -11267,7 +11267,7 @@
           "name": "Emeka Egbuka",
           "tag": "kept",
           "tagWeek": null,
-          "points": 136.6,
+          "points": 140.1,
           "projectedPoints": 155.95,
           "isStarter": true
         },
@@ -11276,7 +11276,7 @@
           "name": "Omar Cooper",
           "tag": "waiver",
           "tagWeek": 6,
-          "points": 43.6,
+          "points": 45.9,
           "projectedPoints": 89.52,
           "isStarter": true
         },
@@ -11539,7 +11539,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 212.08,
+          "points": 211.98,
           "projectedPoints": 263.15,
           "isStarter": true
         },
@@ -11629,7 +11629,7 @@
           "name": "New Orleans Saints",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 22,
+          "points": 24,
           "projectedPoints": 25.63,
           "isStarter": true
         },
@@ -11804,7 +11804,7 @@
           "name": "Baker Mayfield",
           "tag": "waiver",
           "tagWeek": 15,
-          "points": 12.36,
+          "points": 14.44,
           "projectedPoints": 64.59,
           "isStarter": true
         },
@@ -11840,7 +11840,7 @@
           "name": "Travis Etienne",
           "tag": "kept",
           "tagWeek": null,
-          "points": 101.4,
+          "points": 102,
           "projectedPoints": 140.11,
           "isStarter": true
         },
@@ -12103,7 +12103,7 @@
           "name": "Omarion Hampton",
           "tag": "kept",
           "tagWeek": null,
-          "points": 144.3,
+          "points": 145,
           "projectedPoints": 200.61,
           "isStarter": true
         },
@@ -12121,7 +12121,7 @@
           "name": "Breece Hall",
           "tag": "kept",
           "tagWeek": null,
-          "points": 107.9,
+          "points": 109.3,
           "projectedPoints": 149.87,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T18:24:50.992Z",
+    "updated": "2026-12-27T18:39:35.783Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
