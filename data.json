@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:39:09.185Z",
+  "generatedAt": "2026-12-27T23:55:43.316Z",
   "managers": [
     {
       "name": "Ben",
@@ -11222,7 +11222,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 258.76,
+          "points": 257.76,
           "projectedPoints": 295.85,
           "isStarter": true
         },
@@ -11231,8 +11231,8 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 250.3,
-          "projectedPoints": 247.55,
+          "points": 252.1,
+          "projectedPoints": 247.59,
           "isStarter": true
         },
         {
@@ -11250,7 +11250,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 383.1,
-          "projectedPoints": 404.19,
+          "projectedPoints": 403.92,
           "isStarter": true
         },
         {
@@ -11277,7 +11277,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 59.8,
-          "projectedPoints": 89.73,
+          "projectedPoints": 89.48,
           "isStarter": true
         },
         {
@@ -11322,7 +11322,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 136.7,
-          "projectedPoints": 206.04,
+          "projectedPoints": 205.9,
           "isStarter": true
         },
         {
@@ -11349,7 +11349,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 128,
-          "projectedPoints": 141.22,
+          "projectedPoints": 141.15,
           "isStarter": true
         }
       ],
@@ -11548,7 +11548,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 230.2,
+          "points": 240.4,
           "projectedPoints": 229.65,
           "isStarter": true
         },
@@ -11603,7 +11603,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 142.2,
-          "projectedPoints": 170.82,
+          "projectedPoints": 170.83,
           "isStarter": true
         },
         {
@@ -11630,7 +11630,7 @@
           "tag": "waiver",
           "tagWeek": 15,
           "points": 27,
-          "projectedPoints": 25.63,
+          "projectedPoints": 25.86,
           "isStarter": true
         },
         {
@@ -11795,7 +11795,7 @@
           "name": "Patrick Mahomes",
           "tag": "kept",
           "tagWeek": null,
-          "points": 260.4,
+          "points": 265.72,
           "projectedPoints": 324.94,
           "isStarter": true
         },
@@ -11841,7 +11841,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 106.2,
-          "projectedPoints": 140.11,
+          "projectedPoints": 140.54,
           "isStarter": true
         },
         {
@@ -11877,7 +11877,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 252.3,
-          "projectedPoints": 269.66,
+          "projectedPoints": 269.77,
           "isStarter": true
         },
         {
@@ -11886,7 +11886,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 200.5,
-          "projectedPoints": 244.38,
+          "projectedPoints": 244.09,
           "isStarter": true
         },
         {
@@ -11895,7 +11895,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 235.7,
-          "projectedPoints": 269.84,
+          "projectedPoints": 269.79,
           "isStarter": true
         },
         {
@@ -11903,7 +11903,7 @@
           "name": "Kansas City Chiefs",
           "tag": "waiver",
           "tagWeek": 14,
-          "points": 16,
+          "points": 13,
           "projectedPoints": 32.8,
           "isStarter": true
         },
@@ -11913,7 +11913,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 141,
-          "projectedPoints": 122.9,
+          "projectedPoints": 122.8,
           "isStarter": true
         },
         {
@@ -12077,7 +12077,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 234.96,
-          "projectedPoints": 258.4,
+          "projectedPoints": 258.07,
           "isStarter": true
         },
         {
@@ -12086,7 +12086,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 210.48,
-          "projectedPoints": 283.73,
+          "projectedPoints": 283.4,
           "isStarter": true
         },
         {
@@ -12095,7 +12095,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 160.1,
-          "projectedPoints": 160.43,
+          "projectedPoints": 160.27,
           "isStarter": true
         },
         {
@@ -12112,7 +12112,7 @@
           "name": "Kenneth Walker",
           "tag": "kept",
           "tagWeek": null,
-          "points": 258.4,
+          "points": 267.9,
           "projectedPoints": 284.48,
           "isStarter": true
         },
@@ -12122,7 +12122,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 112.8,
-          "projectedPoints": 150.1,
+          "projectedPoints": 149.92,
           "isStarter": true
         },
         {
@@ -12131,7 +12131,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 85.8,
-          "projectedPoints": 126.91,
+          "projectedPoints": 126.9,
           "isStarter": true
         },
         {
@@ -12139,7 +12139,7 @@
           "name": "Rashee Rice",
           "tag": "kept",
           "tagWeek": null,
-          "points": 126.6,
+          "points": 129.8,
           "projectedPoints": 194.98,
           "isStarter": true
         },
@@ -12167,7 +12167,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 196.1,
-          "projectedPoints": 225.85,
+          "projectedPoints": 225.67,
           "isStarter": true
         },
         {
@@ -12185,7 +12185,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 228.2,
-          "projectedPoints": 283.97,
+          "projectedPoints": 283.68,
           "isStarter": true
         },
         {
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T23:39:11.873Z",
+    "updated": "2026-12-27T23:55:55.113Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
