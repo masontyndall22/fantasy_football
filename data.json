@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:24:29.676Z",
+  "generatedAt": "2026-12-27T23:39:09.185Z",
   "managers": [
     {
       "name": "Ben",
@@ -11222,7 +11222,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 257.92,
+          "points": 258.76,
           "projectedPoints": 295.85,
           "isStarter": true
         },
@@ -11231,7 +11231,7 @@
           "name": "Ashton Jeanty",
           "tag": "kept",
           "tagWeek": null,
-          "points": 250.2,
+          "points": 250.3,
           "projectedPoints": 247.55,
           "isStarter": true
         },
@@ -11304,7 +11304,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 53.1,
-          "projectedPoints": 68.86,
+          "projectedPoints": 68.9,
           "isStarter": true
         },
         {
@@ -11331,7 +11331,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 67,
-          "projectedPoints": 83.65,
+          "projectedPoints": 83.67,
           "isStarter": true
         },
         {
@@ -11548,7 +11548,7 @@
           "name": "Tony Pollard",
           "tag": "kept",
           "tagWeek": null,
-          "points": 227.7,
+          "points": 230.2,
           "projectedPoints": 229.65,
           "isStarter": true
         },
@@ -11639,7 +11639,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 70,
-          "projectedPoints": 79.77,
+          "projectedPoints": 79.81,
           "isStarter": true
         }
       ],
@@ -11822,7 +11822,7 @@
           "name": "Kaelon Black",
           "tag": "waiver",
           "tagWeek": 10,
-          "points": 74.7,
+          "points": 75.6,
           "projectedPoints": 78.41,
           "isStarter": true
         },
@@ -11831,7 +11831,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 317.2,
+          "points": 319.1,
           "projectedPoints": 346.22,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T23:24:33.134Z",
+    "updated": "2026-12-27T23:39:11.873Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
