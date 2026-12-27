@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:09:19.782Z",
+  "generatedAt": "2026-12-27T01:23:52.229Z",
   "managers": [
     {
       "name": "Ben",
@@ -11912,7 +11912,7 @@
           "name": "Minnesota Vikings",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 134,
+          "points": 144,
           "projectedPoints": 122.99,
           "isStarter": true
         },
@@ -12130,7 +12130,7 @@
           "name": "Jordan Mason",
           "tag": "kept",
           "tagWeek": null,
-          "points": 77.3,
+          "points": 80.2,
           "projectedPoints": 126.98,
           "isStarter": true
         },
@@ -12184,7 +12184,7 @@
           "name": "Justin Jefferson",
           "tag": "kept",
           "tagWeek": null,
-          "points": 216.3,
+          "points": 218.6,
           "projectedPoints": 284.15,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T01:09:22.239Z",
+    "updated": "2026-12-27T01:23:54.658Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
