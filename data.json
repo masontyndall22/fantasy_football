@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:09:36.180Z",
+  "generatedAt": "2026-12-28T01:25:16.666Z",
   "managers": [
     {
       "name": "Ben",
@@ -11330,7 +11330,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 67,
+          "points": 77,
           "projectedPoints": 83.67,
           "isStarter": true
         },
@@ -11639,7 +11639,7 @@
           "tag": "waiver",
           "tagWeek": 9,
           "points": 70,
-          "projectedPoints": 79.77,
+          "projectedPoints": 79.81,
           "isStarter": true
         }
       ],
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-28T01:09:39.648Z",
+    "updated": "2026-12-28T01:25:21.333Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
