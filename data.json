@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:39:32.247Z",
+  "generatedAt": "2026-12-28T02:54:50.328Z",
   "managers": [
     {
       "name": "Ben",
@@ -11223,7 +11223,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 256.6,
-          "projectedPoints": 296.18,
+          "projectedPoints": 296.19,
           "isStarter": true
         },
         {
@@ -11268,7 +11268,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 148.8,
-          "projectedPoints": 155.86,
+          "projectedPoints": 155.87,
           "isStarter": true
         },
         {
@@ -11277,7 +11277,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 59.8,
-          "projectedPoints": 89.29,
+          "projectedPoints": 89.4,
           "isStarter": true
         },
         {
@@ -11313,7 +11313,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 264.86,
-          "projectedPoints": 276.59,
+          "projectedPoints": 276.58,
           "isStarter": true
         },
         {
@@ -11330,7 +11330,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 74,
+          "points": 71,
           "projectedPoints": 83.67,
           "isStarter": true
         },
@@ -11504,7 +11504,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 218.86,
-          "projectedPoints": 231.36,
+          "projectedPoints": 231.35,
           "isStarter": true
         },
         {
@@ -11603,7 +11603,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 142.2,
-          "projectedPoints": 170.5,
+          "projectedPoints": 170.46,
           "isStarter": true
         },
         {
@@ -11638,7 +11638,7 @@
           "name": "Cam Little",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 72,
+          "points": 77,
           "projectedPoints": 79.81,
           "isStarter": true
         }
@@ -11823,7 +11823,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 75.6,
-          "projectedPoints": 78.55,
+          "projectedPoints": 78.54,
           "isStarter": true
         },
         {
@@ -11832,7 +11832,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 322.6,
-          "projectedPoints": 346.56,
+          "projectedPoints": 346.55,
           "isStarter": true
         },
         {
@@ -11868,7 +11868,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 172.2,
-          "projectedPoints": 176.19,
+          "projectedPoints": 176.2,
           "isStarter": true
         },
         {
@@ -11886,7 +11886,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 200.5,
-          "projectedPoints": 243.87,
+          "projectedPoints": 244.01,
           "isStarter": true
         },
         {
@@ -11913,7 +11913,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 141,
-          "projectedPoints": 122.8,
+          "projectedPoints": 122.86,
           "isStarter": true
         },
         {
@@ -12095,7 +12095,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 160.1,
-          "projectedPoints": 160.1,
+          "projectedPoints": 160.17,
           "isStarter": true
         },
         {
@@ -12122,7 +12122,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 112.8,
-          "projectedPoints": 149.74,
+          "projectedPoints": 149.83,
           "isStarter": true
         },
         {
@@ -12131,7 +12131,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 85.8,
-          "projectedPoints": 126.95,
+          "projectedPoints": 126.97,
           "isStarter": true
         },
         {
@@ -12185,7 +12185,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 228.2,
-          "projectedPoints": 283.57,
+          "projectedPoints": 283.73,
           "isStarter": true
         },
         {
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-28T02:39:35.956Z",
+    "updated": "2026-12-28T02:54:53.063Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
