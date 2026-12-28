@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:54:50.328Z",
+  "generatedAt": "2026-12-28T03:09:23.021Z",
   "managers": [
     {
       "name": "Ben",
@@ -11250,7 +11250,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 383.1,
-          "projectedPoints": 403.55,
+          "projectedPoints": 403.64,
           "isStarter": true
         },
         {
@@ -11322,7 +11322,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 136.7,
-          "projectedPoints": 206.16,
+          "projectedPoints": 206.17,
           "isStarter": true
         },
         {
@@ -11349,7 +11349,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 128,
-          "projectedPoints": 141.15,
+          "projectedPoints": 141.18,
           "isStarter": true
         }
       ],
@@ -11638,7 +11638,7 @@
           "name": "Cam Little",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 77,
+          "points": 82,
           "projectedPoints": 79.81,
           "isStarter": true
         }
@@ -11814,7 +11814,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 136.1,
-          "projectedPoints": 189.05,
+          "projectedPoints": 189,
           "isStarter": true
         },
         {
@@ -11859,7 +11859,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 207.1,
-          "projectedPoints": 252.71,
+          "projectedPoints": 252.67,
           "isStarter": true
         },
         {
@@ -12086,7 +12086,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 210.48,
-          "projectedPoints": 283.74,
+          "projectedPoints": 283.8,
           "isStarter": true
         },
         {
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-28T02:54:53.063Z",
+    "updated": "2026-12-28T03:09:25.937Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
