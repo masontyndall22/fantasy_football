@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:55:43.316Z",
+  "generatedAt": "2026-12-28T00:11:13.373Z",
   "managers": [
     {
       "name": "Ben",
@@ -11222,7 +11222,7 @@
           "name": "Brock Purdy",
           "tag": "waiver",
           "tagWeek": 2,
-          "points": 257.76,
+          "points": 258.4,
           "projectedPoints": 295.85,
           "isStarter": true
         },
@@ -11795,7 +11795,7 @@
           "name": "Patrick Mahomes",
           "tag": "kept",
           "tagWeek": null,
-          "points": 265.72,
+          "points": 266.24,
           "projectedPoints": 324.94,
           "isStarter": true
         },
@@ -11831,7 +11831,7 @@
           "name": "Christian McCaffrey",
           "tag": "kept",
           "tagWeek": null,
-          "points": 319.1,
+          "points": 321.1,
           "projectedPoints": 346.22,
           "isStarter": true
         },
@@ -11903,7 +11903,7 @@
           "name": "Kansas City Chiefs",
           "tag": "waiver",
           "tagWeek": 14,
-          "points": 13,
+          "points": 15,
           "projectedPoints": 32.8,
           "isStarter": true
         },
@@ -12112,7 +12112,7 @@
           "name": "Kenneth Walker",
           "tag": "kept",
           "tagWeek": null,
-          "points": 267.9,
+          "points": 267.8,
           "projectedPoints": 284.48,
           "isStarter": true
         },
@@ -12139,7 +12139,7 @@
           "name": "Rashee Rice",
           "tag": "kept",
           "tagWeek": null,
-          "points": 129.8,
+          "points": 131.6,
           "projectedPoints": 194.98,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-27T23:55:55.113Z",
+    "updated": "2026-12-28T00:11:18.643Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
