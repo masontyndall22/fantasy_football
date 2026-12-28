@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:24:37.559Z",
+  "generatedAt": "2026-12-28T02:39:32.247Z",
   "managers": [
     {
       "name": "Ben",
@@ -11303,7 +11303,7 @@
           "name": "Jakobi Meyers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 63.5,
+          "points": 67.2,
           "projectedPoints": 68.92,
           "isStarter": true
         },
@@ -11330,7 +11330,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 77,
+          "points": 74,
           "projectedPoints": 83.67,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-28T02:24:40.907Z",
+    "updated": "2026-12-28T02:39:35.956Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
