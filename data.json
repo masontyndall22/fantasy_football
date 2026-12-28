@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:25:16.666Z",
+  "generatedAt": "2026-12-28T01:39:33.028Z",
   "managers": [
     {
       "name": "Ben",
@@ -11303,7 +11303,7 @@
           "name": "Jakobi Meyers",
           "tag": "waiver",
           "tagWeek": 12,
-          "points": 53.1,
+          "points": 56,
           "projectedPoints": 68.92,
           "isStarter": true
         },
@@ -11638,7 +11638,7 @@
           "name": "Cam Little",
           "tag": "waiver",
           "tagWeek": 9,
-          "points": 70,
+          "points": 71,
           "projectedPoints": 79.81,
           "isStarter": true
         }
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-28T01:25:21.333Z",
+    "updated": "2026-12-28T01:39:35.732Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
