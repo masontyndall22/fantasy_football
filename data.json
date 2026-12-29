@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:09:14.714Z",
+  "generatedAt": "2026-12-29T05:23:54.442Z",
   "managers": [
     {
       "name": "Ben",
@@ -12216,7 +12216,7 @@
           "tag": "waiver",
           "tagWeek": 11,
           "points": 153,
-          "projectedPoints": 119.7,
+          "projectedPoints": 119.73,
           "isStarter": true
         },
         {
@@ -12399,15 +12399,15 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 74% of sims. If the Bills win the AFC (46%), that goes to 91%."
+            "text": "finishes 1st in the pool (or tied) in 75% of sims. If the Bills win the AFC (46%), that goes to 92%."
           },
           {
             "who": "Kyle",
-            "text": "finishes 1st in the pool (or tied) in 25% of sims. If the Broncos win the AFC (12%), that goes to >99%."
+            "text": "finishes 1st in the pool (or tied) in 24% of sims. If the Broncos win the AFC (12%), that goes to >99%."
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (28%), that goes to 9%."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (29%), that goes to 8%."
           },
           {
             "who": "Caleb",
@@ -12484,7 +12484,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-29T05:09:17.448Z",
+    "updated": "2026-12-29T05:23:58.993Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
