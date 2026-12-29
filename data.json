@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:38:56.532Z",
+  "generatedAt": "2026-12-29T04:47:21.939Z",
   "managers": [
     {
       "name": "Ben",
@@ -12299,15 +12299,15 @@
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 3.5 behind Kyle and ends up last in 100% of sims."
+        "text": "is 3.5 behind Kyle and ends up last in 88% of sims."
       },
       {
         "who": "Best way out:",
-        "text": "the Sleeper playoffs, worth +0.5 pts to him on average."
+        "text": "Playoff Pool, where he’s 1 back of Caleb."
       },
       {
         "who": "Kyle",
-        "text": "is next man down (0% to finish last)."
+        "text": "is next man down (11% to finish last)."
       }
     ],
     "categories": {
@@ -12399,7 +12399,19 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "leads by 3."
+            "text": "finishes 1st in the pool (or tied) in 74% of sims. If the Bills win the AFC (46%), that goes to 91%."
+          },
+          {
+            "who": "Kyle",
+            "text": "finishes 1st in the pool (or tied) in 25% of sims. If the Broncos win the AFC (12%), that goes to >99%."
+          },
+          {
+            "who": "Ben",
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (28%), that goes to 9%."
+          },
+          {
+            "who": "Caleb",
+            "text": "finishes 1st in the pool (or tied) in 1% of sims."
           }
         ]
       }
@@ -12408,37 +12420,37 @@
       "title": {
         "Ben": 0,
         "Caleb": 2,
-        "Kyle": 1,
-        "Mason": 97
+        "Kyle": 2,
+        "Mason": 96
       },
       "last": {
-        "Ben": 100,
-        "Caleb": 0,
-        "Kyle": 0,
+        "Ben": 88,
+        "Caleb": 1,
+        "Kyle": 11,
         "Mason": 0
       },
       "places": {
         "Ben": [
           0,
           0,
-          0,
-          100
+          12,
+          88
         ],
         "Caleb": [
           2,
-          82,
-          16,
-          0
+          64,
+          33,
+          1
         ],
         "Kyle": [
-          1,
-          15,
-          84,
-          0
+          2,
+          32,
+          55,
+          11
         ],
         "Mason": [
-          97,
-          3,
+          96,
+          4,
           0,
           0
         ]
@@ -12447,32 +12459,32 @@
         "Ben": {
           "now": 15,
           "low": 15,
-          "mid": 15.5,
-          "high": 16
+          "mid": 16.5,
+          "high": 18
         },
         "Caleb": {
           "now": 21.5,
-          "low": 19.5,
-          "mid": 21,
-          "high": 22.5
+          "low": 18.5,
+          "mid": 20,
+          "high": 22
         },
         "Kyle": {
           "now": 18.5,
           "low": 17.5,
           "mid": 19,
-          "high": 20.5
+          "high": 21
         },
         "Mason": {
           "now": 25,
           "low": 23,
-          "mid": 25,
+          "mid": 24,
           "high": 25
         }
       }
     }
   },
   "nflStatus": {
-    "updated": "2026-12-29T04:38:59.073Z",
+    "updated": "2026-12-29T04:47:25.313Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
