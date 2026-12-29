@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:39:03.805Z",
+  "generatedAt": "2026-12-29T01:54:33.370Z",
   "managers": [
     {
       "name": "Ben",
@@ -11223,7 +11223,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 256.6,
-          "projectedPoints": 295.27,
+          "projectedPoints": 295.03,
           "isStarter": true
         },
         {
@@ -11249,7 +11249,7 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 386.4,
+          "points": 386.5,
           "projectedPoints": 403.74,
           "isStarter": true
         },
@@ -11295,7 +11295,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 134.6,
-          "projectedPoints": 119.89,
+          "projectedPoints": 119.82,
           "isStarter": true
         },
         {
@@ -11313,7 +11313,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 264.86,
-          "projectedPoints": 276.21,
+          "projectedPoints": 276.28,
           "isStarter": true
         },
         {
@@ -11504,7 +11504,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 218.86,
-          "projectedPoints": 230.65,
+          "projectedPoints": 230.76,
           "isStarter": true
         },
         {
@@ -11813,7 +11813,7 @@
           "name": "Cam Skattebo",
           "tag": "kept",
           "tagWeek": null,
-          "points": 136.9,
+          "points": 138.6,
           "projectedPoints": 188.96,
           "isStarter": true
         },
@@ -11823,7 +11823,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 75.6,
-          "projectedPoints": 78.3,
+          "projectedPoints": 78.29,
           "isStarter": true
         },
         {
@@ -11832,7 +11832,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 322.6,
-          "projectedPoints": 345.7,
+          "projectedPoints": 345.59,
           "isStarter": true
         },
         {
@@ -12085,7 +12085,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 211.56,
+          "points": 211.96,
           "projectedPoints": 283.37,
           "isStarter": true
         },
@@ -12194,7 +12194,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 203.9,
-          "projectedPoints": 230.55,
+          "projectedPoints": 230.42,
           "isStarter": true
         },
         {
@@ -12212,7 +12212,7 @@
           "tag": "waiver",
           "tagWeek": 8,
           "points": 75,
-          "projectedPoints": 88.2,
+          "projectedPoints": 88.23,
           "isStarter": true
         }
       ],
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-29T01:39:06.607Z",
+    "updated": "2026-12-29T01:54:36.810Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
