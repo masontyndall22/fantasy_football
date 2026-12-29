@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:09:12.570Z",
+  "generatedAt": "2026-12-29T02:24:45.656Z",
   "managers": [
     {
       "name": "Ben",
@@ -11249,7 +11249,7 @@
           "name": "Jahmyr Gibbs",
           "tag": "kept",
           "tagWeek": null,
-          "points": 394.2,
+          "points": 395,
           "projectedPoints": 403.74,
           "isStarter": true
         },
@@ -11858,7 +11858,7 @@
           "name": "Malik Nabers",
           "tag": "kept",
           "tagWeek": null,
-          "points": 209.1,
+          "points": 210.4,
           "projectedPoints": 252.73,
           "isStarter": true
         },
@@ -12085,7 +12085,7 @@
           "name": "Jared Goff",
           "tag": "waiver",
           "tagWeek": 3,
-          "points": 219,
+          "points": 219.04,
           "projectedPoints": 283.37,
           "isStarter": true
         },
@@ -12449,7 +12449,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-29T02:09:15.798Z",
+    "updated": "2026-12-29T02:24:49.960Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
