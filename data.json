@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:24:13.792Z",
+  "generatedAt": "2026-12-29T06:40:59.869Z",
   "managers": [
     {
       "name": "Ben",
@@ -12299,7 +12299,7 @@
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 3.5 behind Kyle and ends up last in 88% of sims."
+        "text": "is 3.5 behind Kyle and ends up last in 87% of sims."
       },
       {
         "who": "Best way out:",
@@ -12307,7 +12307,7 @@
       },
       {
         "who": "Kyle",
-        "text": "is next man down (11% to finish last)."
+        "text": "is next man down (12% to finish last)."
       }
     ],
     "categories": {
@@ -12399,7 +12399,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 75% of sims. If the Bills win the AFC (46%), that goes to 92%."
+            "text": "finishes 1st in the pool (or tied) in 74% of sims. If the Bills win the AFC (45%), that goes to 91%."
           },
           {
             "who": "Kyle",
@@ -12407,7 +12407,7 @@
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (29%), that goes to 8%."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (28%), that goes to 9%."
           },
           {
             "who": "Caleb",
@@ -12424,29 +12424,29 @@
         "Mason": 96
       },
       "last": {
-        "Ben": 88,
-        "Caleb": 1,
-        "Kyle": 11,
+        "Ben": 87,
+        "Caleb": 2,
+        "Kyle": 12,
         "Mason": 0
       },
       "places": {
         "Ben": [
           0,
           0,
-          12,
-          88
+          13,
+          87
         ],
         "Caleb": [
           2,
-          64,
+          63,
           33,
-          1
+          2
         ],
         "Kyle": [
           2,
           32,
-          55,
-          11
+          54,
+          12
         ],
         "Mason": [
           96,
@@ -12484,7 +12484,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-29T06:24:19.068Z",
+    "updated": "2026-12-29T06:41:06.646Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
