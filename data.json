@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:38:25.205Z",
+  "generatedAt": "2026-12-29T04:38:56.532Z",
   "managers": [
     {
       "name": "Ben",
@@ -34,9 +34,11 @@
       "mvpBonus": 0,
       "overallLeagueRank": 2,
       "seasonGrade": {
-        "score": 65,
-        "letter": "D",
-        "reasons": []
+        "score": 80,
+        "letter": "B-",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       }
     },
     {
@@ -53,11 +55,9 @@
       "mvpBonus": 0,
       "overallLeagueRank": 3,
       "seasonGrade": {
-        "score": 25,
+        "score": 35,
         "letter": "F",
-        "reasons": [
-          "Passive on waivers while the team struggled"
-        ]
+        "reasons": []
       }
     },
     {
@@ -77,7 +77,7 @@
         "score": 100,
         "letter": "A+",
         "reasons": [
-          "Drafted well, barely touched waivers"
+          "Spent big on waivers and it paid off"
         ]
       }
     }
@@ -11178,7 +11178,7 @@
           "name": "Makai Lemon",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 2
         },
         {
           "round": 10,
@@ -11186,7 +11186,7 @@
           "name": "Jaxson Dart",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 3
         },
         {
           "round": 11,
@@ -11194,7 +11194,7 @@
           "name": "Matthew Stafford",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 12
         },
         {
           "round": 12,
@@ -11210,7 +11210,7 @@
           "name": "Isiah Pacheco",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 4
         },
         {
           "round": 14,
@@ -11226,7 +11226,7 @@
           "name": "Philadelphia Eagles",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 3
         }
       ],
       "final": [
@@ -11234,7 +11234,7 @@
           "position": "QB",
           "name": "Brock Purdy",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 2,
           "points": 256.6,
           "projectedPoints": 294.97,
           "isStarter": true
@@ -11288,7 +11288,7 @@
           "position": "WR",
           "name": "Omar Cooper",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 6,
           "points": 59.8,
           "projectedPoints": 89.12,
           "isStarter": true
@@ -11315,7 +11315,7 @@
           "position": "WR",
           "name": "Jakobi Meyers",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 12,
           "points": 68.7,
           "projectedPoints": 68.79,
           "isStarter": true
@@ -11342,7 +11342,7 @@
           "position": "DEF",
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 8,
           "points": 73,
           "projectedPoints": 83.65,
           "isStarter": true
@@ -11351,7 +11351,7 @@
           "position": "DEF",
           "name": "Tampa Bay Buccaneers",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 12,
           "points": 39,
           "projectedPoints": 44.34,
           "isStarter": true
@@ -11373,8 +11373,12 @@
         "reasons": []
       },
       "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 21,
-      "transactions": null,
+      "faabSpent": 89,
+      "transactions": {
+        "adds": 17,
+        "trades": 0,
+        "total": 17
+      },
       "starterPoints": {
         "pointsFor": 1927.84,
         "pointsAgainst": 1639.1,
@@ -11422,8 +11426,8 @@
           "position": "RB",
           "name": "Josh Jacobs",
           "isKeeper": false,
-          "exitTag": "dropped",
-          "exitWeek": null
+          "exitTag": "traded",
+          "exitWeek": 6
         },
         {
           "round": 6,
@@ -11431,7 +11435,7 @@
           "name": "Jalen Hurts",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 6
         },
         {
           "round": 7,
@@ -11479,7 +11483,7 @@
           "name": "MarShawn Lloyd",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 4
         },
         {
           "round": 13,
@@ -11487,7 +11491,7 @@
           "name": "Ka'imi Fairbairn",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 7
         },
         {
           "round": 14,
@@ -11495,7 +11499,7 @@
           "name": "Jacksonville Jaguars",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 6
         },
         {
           "round": 15,
@@ -11503,7 +11507,7 @@
           "name": "Adam Randall",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 1
         }
       ],
       "final": [
@@ -11511,7 +11515,7 @@
           "position": "QB",
           "name": "Jordan Love",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 5,
           "points": 218.86,
           "projectedPoints": 230.56,
           "isStarter": true
@@ -11519,8 +11523,8 @@
         {
           "position": "RB",
           "name": "Bucky Irving",
-          "tag": "waiver",
-          "tagWeek": null,
+          "tag": "trade",
+          "tagWeek": 6,
           "points": 152.8,
           "projectedPoints": 130.44,
           "isStarter": true
@@ -11538,7 +11542,7 @@
           "position": "RB",
           "name": "Emmett Johnson",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 10,
           "points": 92.6,
           "projectedPoints": 97.09,
           "isStarter": true
@@ -11574,7 +11578,7 @@
           "position": "WR",
           "name": "Stefon Diggs",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 7,
           "points": 92.2,
           "projectedPoints": 134.63,
           "isStarter": true
@@ -11628,7 +11632,7 @@
           "position": "DEF",
           "name": "Buffalo Bills",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 15,
           "points": 9,
           "projectedPoints": 32.35,
           "isStarter": true
@@ -11637,7 +11641,7 @@
           "position": "DEF",
           "name": "New Orleans Saints",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 15,
           "points": 27,
           "projectedPoints": 26.85,
           "isStarter": true
@@ -11646,7 +11650,7 @@
           "position": "K",
           "name": "Cam Little",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 9,
           "points": 88,
           "projectedPoints": 79.69,
           "isStarter": true
@@ -11654,13 +11658,19 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 65,
-        "letter": "D",
-        "reasons": []
+        "score": 80,
+        "letter": "B-",
+        "reasons": [
+          "Spent big on waivers and it paid off"
+        ]
       },
-      "gradeNote": "Performance matched the season's standings.",
-      "faabSpent": 27,
-      "transactions": null,
+      "gradeNote": "Spent big on waivers and it paid off",
+      "faabSpent": 80,
+      "transactions": {
+        "adds": 31,
+        "trades": 1,
+        "total": 32
+      },
       "starterPoints": {
         "pointsFor": 1975.16,
         "pointsAgainst": 1554.42,
@@ -11725,7 +11735,7 @@
           "name": "Jayden Daniels",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 13
         },
         {
           "round": 8,
@@ -11749,7 +11759,7 @@
           "name": "Jordyn Tyson",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 15
         },
         {
           "round": 11,
@@ -11765,7 +11775,7 @@
           "name": "Stefon Diggs",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 6
         },
         {
           "round": 13,
@@ -11773,7 +11783,7 @@
           "name": "Cam Little",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 6
         },
         {
           "round": 14,
@@ -11806,7 +11816,7 @@
           "position": "QB",
           "name": "Baker Mayfield",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 15,
           "points": 19.96,
           "projectedPoints": 64.13,
           "isStarter": true
@@ -11824,7 +11834,7 @@
           "position": "RB",
           "name": "Kaelon Black",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 10,
           "points": 75.6,
           "projectedPoints": 78.27,
           "isStarter": true
@@ -11905,7 +11915,7 @@
           "position": "DEF",
           "name": "Kansas City Chiefs",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 14,
           "points": 20,
           "projectedPoints": 32.65,
           "isStarter": true
@@ -11914,7 +11924,7 @@
           "position": "DEF",
           "name": "Minnesota Vikings",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 2,
           "points": 141,
           "projectedPoints": 122.74,
           "isStarter": true
@@ -11923,7 +11933,7 @@
           "position": "K",
           "name": "Tyler Bass",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 9,
           "points": 71,
           "projectedPoints": 83.68,
           "isStarter": true
@@ -11931,15 +11941,17 @@
       ],
       "hasBenchSplit": false,
       "seasonGrade": {
-        "score": 25,
+        "score": 35,
         "letter": "F",
-        "reasons": [
-          "Passive on waivers while the team struggled"
-        ]
+        "reasons": []
       },
-      "gradeNote": "Passive on waivers while the team struggled",
-      "faabSpent": 2,
-      "transactions": null,
+      "gradeNote": "Performance matched the season's standings.",
+      "faabSpent": 76,
+      "transactions": {
+        "adds": 25,
+        "trades": 0,
+        "total": 25
+      },
       "starterPoints": {
         "pointsFor": 1800.36,
         "pointsAgainst": 1719.36,
@@ -12020,7 +12032,7 @@
           "name": "J.K. Dobbins",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 3
         },
         {
           "round": 10,
@@ -12044,7 +12056,7 @@
           "name": "Bo Nix",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 5
         },
         {
           "round": 13,
@@ -12052,7 +12064,7 @@
           "name": "Mike Washington",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 8
         },
         {
           "round": 14,
@@ -12060,7 +12072,7 @@
           "name": "Tyler Loop",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 8
         },
         {
           "round": 15,
@@ -12068,7 +12080,7 @@
           "name": "Tyreek Hill",
           "isKeeper": false,
           "exitTag": "dropped",
-          "exitWeek": null
+          "exitWeek": 1
         }
       ],
       "final": [
@@ -12085,7 +12097,7 @@
           "position": "QB",
           "name": "Jared Goff",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 3,
           "points": 223.48,
           "projectedPoints": 283.69,
           "isStarter": true
@@ -12094,7 +12106,7 @@
           "position": "RB",
           "name": "Braelon Allen",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 3,
           "points": 160.1,
           "projectedPoints": 159.95,
           "isStarter": true
@@ -12157,7 +12169,7 @@
           "position": "WR",
           "name": "Pat Bryant",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 13,
           "points": 66.4,
           "projectedPoints": 64.21,
           "isStarter": true
@@ -12175,7 +12187,7 @@
           "position": "WR",
           "name": "Antonio Williams",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 11,
           "points": 43.1,
           "projectedPoints": 49.95,
           "isStarter": true
@@ -12202,7 +12214,7 @@
           "position": "DEF",
           "name": "Pittsburgh Steelers",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 11,
           "points": 153,
           "projectedPoints": 119.7,
           "isStarter": true
@@ -12211,7 +12223,7 @@
           "position": "K",
           "name": "Ka'imi Fairbairn",
           "tag": "waiver",
-          "tagWeek": null,
+          "tagWeek": 8,
           "points": 75,
           "projectedPoints": 88.2,
           "isStarter": true
@@ -12222,12 +12234,16 @@
         "score": 100,
         "letter": "A+",
         "reasons": [
-          "Drafted well, barely touched waivers"
+          "Spent big on waivers and it paid off"
         ]
       },
-      "gradeNote": "Drafted well, barely touched waivers",
-      "faabSpent": 1,
-      "transactions": null,
+      "gradeNote": "Spent big on waivers and it paid off",
+      "faabSpent": 84,
+      "transactions": {
+        "adds": 19,
+        "trades": 0,
+        "total": 19
+      },
       "starterPoints": {
         "pointsFor": 1743.96,
         "pointsAgainst": 1717.58,
@@ -12456,7 +12472,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-29T04:38:29.463Z",
+    "updated": "2026-12-29T04:38:59.073Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
