@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:40:01.979Z",
+  "generatedAt": "2026-12-31T18:55:02.251Z",
   "managers": [
     {
       "name": "Ben",
@@ -11299,7 +11299,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 59.8,
-          "projectedPoints": 89.13,
+          "projectedPoints": 89.18,
           "isStarter": true
         },
         {
@@ -11908,7 +11908,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 200.5,
-          "projectedPoints": 243.7,
+          "projectedPoints": 243.77,
           "isStarter": true
         },
         {
@@ -11935,7 +11935,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 141,
-          "projectedPoints": 123.16,
+          "projectedPoints": 123.12,
           "isStarter": true
         },
         {
@@ -12117,7 +12117,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 160.1,
-          "projectedPoints": 159.9,
+          "projectedPoints": 159.98,
           "isStarter": true
         },
         {
@@ -12144,7 +12144,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 112.8,
-          "projectedPoints": 148.86,
+          "projectedPoints": 148.93,
           "isStarter": true
         },
         {
@@ -12153,7 +12153,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 85.8,
-          "projectedPoints": 127.01,
+          "projectedPoints": 126.97,
           "isStarter": true
         },
         {
@@ -12207,7 +12207,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 228.2,
-          "projectedPoints": 282.93,
+          "projectedPoints": 282.9,
           "isStarter": true
         },
         {
@@ -12308,7 +12308,7 @@
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 3.5 behind Kyle and ends up last in 87% of sims."
+        "text": "is 3.5 behind Kyle and ends up last in 88% of sims."
       },
       {
         "who": "Best way out:",
@@ -12316,7 +12316,7 @@
       },
       {
         "who": "Kyle",
-        "text": "is next man down (12% to finish last)."
+        "text": "is next man down (11% to finish last)."
       }
     ],
     "categories": {
@@ -12408,15 +12408,15 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 74% of sims. If the Bills win the AFC (44%), that goes to 92%."
+            "text": "finishes 1st in the pool (or tied) in 75% of sims. If the Bills win the AFC (47%), that goes to 92%."
           },
           {
             "who": "Kyle",
-            "text": "finishes 1st in the pool (or tied) in 24% of sims. If the Broncos win the AFC (12%), that goes to >99%."
+            "text": "finishes 1st in the pool (or tied) in 23% of sims. If the Broncos win the AFC (11%), that goes to >99%."
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (31%), that goes to 9%."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims."
           },
           {
             "who": "Caleb",
@@ -12430,36 +12430,36 @@
         "Ben": 0,
         "Caleb": 2,
         "Kyle": 2,
-        "Mason": 96
+        "Mason": 97
       },
       "last": {
-        "Ben": 87,
+        "Ben": 88,
         "Caleb": 1,
-        "Kyle": 12,
+        "Kyle": 11,
         "Mason": 0
       },
       "places": {
         "Ben": [
           0,
           0,
-          13,
-          87
+          12,
+          88
         ],
         "Caleb": [
           2,
-          65,
-          32,
+          66,
+          31,
           1
         ],
         "Kyle": [
           2,
           31,
-          55,
-          12
+          56,
+          11
         ],
         "Mason": [
-          96,
-          4,
+          97,
+          3,
           0,
           0
         ]
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-31T18:40:08.755Z",
+    "updated": "2026-12-31T18:55:09.770Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
