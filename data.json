@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:54:36.697Z",
+  "generatedAt": "2026-12-31T21:09:59.240Z",
   "managers": [
     {
       "name": "Ben",
@@ -11553,7 +11553,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 92.6,
-          "projectedPoints": 98.08,
+          "projectedPoints": 98.13,
           "isStarter": true
         },
         {
@@ -11634,7 +11634,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 193.4,
-          "projectedPoints": 203.82,
+          "projectedPoints": 203.88,
           "isStarter": true
         },
         {
@@ -11818,7 +11818,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 265.94,
-          "projectedPoints": 323.96,
+          "projectedPoints": 324.2,
           "isStarter": true
         },
         {
@@ -12135,7 +12135,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 267.8,
-          "projectedPoints": 279.93,
+          "projectedPoints": 280.13,
           "isStarter": true
         },
         {
@@ -12162,7 +12162,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 131.6,
-          "projectedPoints": 195.01,
+          "projectedPoints": 195.06,
           "isStarter": true
         },
         {
@@ -12408,7 +12408,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 75% of sims. If the Bills win the AFC (47%), that goes to 92%."
+            "text": "finishes 1st in the pool (or tied) in 76% of sims. If the Bills win the AFC (46%), that goes to 92%."
           },
           {
             "who": "Kyle",
@@ -12416,7 +12416,7 @@
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (30%), that goes to 8%."
           },
           {
             "who": "Caleb",
@@ -12430,11 +12430,11 @@
         "Ben": 0,
         "Caleb": 2,
         "Kyle": 2,
-        "Mason": 97
+        "Mason": 96
       },
       "last": {
         "Ben": 88,
-        "Caleb": 1,
+        "Caleb": 2,
         "Kyle": 11,
         "Mason": 0
       },
@@ -12447,9 +12447,9 @@
         ],
         "Caleb": [
           2,
-          66,
+          65,
           31,
-          1
+          2
         ],
         "Kyle": [
           2,
@@ -12458,8 +12458,8 @@
           11
         ],
         "Mason": [
-          97,
-          3,
+          96,
+          4,
           0,
           0
         ]
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-31T20:54:41.816Z",
+    "updated": "2026-12-31T21:10:03.875Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
