@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:54:14.363Z",
+  "generatedAt": "2026-12-31T13:54:12.876Z",
   "managers": [
     {
       "name": "Ben",
@@ -11236,7 +11236,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 256.6,
-          "projectedPoints": 293.65,
+          "projectedPoints": 293.73,
           "isStarter": true
         },
         {
@@ -11245,7 +11245,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 252.1,
-          "projectedPoints": 248.19,
+          "projectedPoints": 248.2,
           "isStarter": true
         },
         {
@@ -11254,7 +11254,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 347.2,
-          "projectedPoints": 285.38,
+          "projectedPoints": 285.4,
           "isStarter": true
         },
         {
@@ -11263,7 +11263,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 407.5,
-          "projectedPoints": 402.95,
+          "projectedPoints": 402.94,
           "isStarter": true
         },
         {
@@ -11272,7 +11272,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 184.7,
-          "projectedPoints": 241.43,
+          "projectedPoints": 241.44,
           "isStarter": true
         },
         {
@@ -11286,11 +11286,20 @@
         },
         {
           "position": "WR",
+          "name": "Konata Mumpfield",
+          "tag": "waiver",
+          "tagWeek": 17,
+          "points": 0,
+          "projectedPoints": 22.94,
+          "isStarter": true
+        },
+        {
+          "position": "WR",
           "name": "Omar Cooper",
           "tag": "waiver",
           "tagWeek": 6,
           "points": 59.8,
-          "projectedPoints": 89.11,
+          "projectedPoints": 89.14,
           "isStarter": true
         },
         {
@@ -11326,7 +11335,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 264.86,
-          "projectedPoints": 275,
+          "projectedPoints": 275.39,
           "isStarter": true
         },
         {
@@ -11335,7 +11344,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 142.2,
-          "projectedPoints": 204.32,
+          "projectedPoints": 204.33,
           "isStarter": true
         },
         {
@@ -11344,7 +11353,7 @@
           "tag": "waiver",
           "tagWeek": 16,
           "points": 11,
-          "projectedPoints": 29.11,
+          "projectedPoints": 29.17,
           "isStarter": true
         },
         {
@@ -11354,15 +11363,6 @@
           "tagWeek": 8,
           "points": 73,
           "projectedPoints": 83.5,
-          "isStarter": true
-        },
-        {
-          "position": "DEF",
-          "name": "Tampa Bay Buccaneers",
-          "tag": "waiver",
-          "tagWeek": 12,
-          "points": 39,
-          "projectedPoints": 44.36,
           "isStarter": true
         },
         {
@@ -11384,9 +11384,9 @@
       "gradeNote": "Performance matched the season's standings.",
       "faabSpent": 100,
       "transactions": {
-        "adds": 18,
+        "adds": 19,
         "trades": 0,
-        "total": 18
+        "total": 19
       },
       "starterPoints": {
         "pointsFor": 1927.84,
@@ -11526,7 +11526,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 218.86,
-          "projectedPoints": 229.65,
+          "projectedPoints": 229.98,
           "isStarter": true
         },
         {
@@ -11553,7 +11553,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 92.6,
-          "projectedPoints": 98.06,
+          "projectedPoints": 98.07,
           "isStarter": true
         },
         {
@@ -11562,7 +11562,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 212.38,
-          "projectedPoints": 256.75,
+          "projectedPoints": 256.74,
           "isStarter": true
         },
         {
@@ -11580,7 +11580,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 107.1,
-          "projectedPoints": 167.69,
+          "projectedPoints": 167.54,
           "isStarter": true
         },
         {
@@ -11589,7 +11589,7 @@
           "tag": "waiver",
           "tagWeek": 7,
           "points": 92.2,
-          "projectedPoints": 134.38,
+          "projectedPoints": 134.4,
           "isStarter": true
         },
         {
@@ -11598,7 +11598,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 150.5,
-          "projectedPoints": 180.02,
+          "projectedPoints": 180.04,
           "isStarter": true
         },
         {
@@ -11607,7 +11607,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 289.7,
-          "projectedPoints": 308.44,
+          "projectedPoints": 308.42,
           "isStarter": true
         },
         {
@@ -11625,7 +11625,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 142.2,
-          "projectedPoints": 170.34,
+          "projectedPoints": 170.44,
           "isStarter": true
         },
         {
@@ -11634,7 +11634,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 193.4,
-          "projectedPoints": 203.78,
+          "projectedPoints": 203.84,
           "isStarter": true
         },
         {
@@ -11818,7 +11818,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 265.94,
-          "projectedPoints": 323.85,
+          "projectedPoints": 323.91,
           "isStarter": true
         },
         {
@@ -11836,7 +11836,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 140.4,
-          "projectedPoints": 188.58,
+          "projectedPoints": 188.57,
           "isStarter": true
         },
         {
@@ -11845,7 +11845,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 75.6,
-          "projectedPoints": 79.67,
+          "projectedPoints": 79.63,
           "isStarter": true
         },
         {
@@ -11854,7 +11854,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 322.6,
-          "projectedPoints": 346.03,
+          "projectedPoints": 345.96,
           "isStarter": true
         },
         {
@@ -11881,7 +11881,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 213.7,
-          "projectedPoints": 250.91,
+          "projectedPoints": 250.94,
           "isStarter": true
         },
         {
@@ -11908,7 +11908,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 200.5,
-          "projectedPoints": 243.67,
+          "projectedPoints": 243.71,
           "isStarter": true
         },
         {
@@ -12108,7 +12108,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 223.48,
-          "projectedPoints": 282.48,
+          "projectedPoints": 282.49,
           "isStarter": true
         },
         {
@@ -12117,7 +12117,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 160.1,
-          "projectedPoints": 159.92,
+          "projectedPoints": 159.9,
           "isStarter": true
         },
         {
@@ -12126,7 +12126,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 153.1,
-          "projectedPoints": 200.13,
+          "projectedPoints": 200.22,
           "isStarter": true
         },
         {
@@ -12135,7 +12135,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 267.8,
-          "projectedPoints": 279.87,
+          "projectedPoints": 279.82,
           "isStarter": true
         },
         {
@@ -12144,7 +12144,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 112.8,
-          "projectedPoints": 148.87,
+          "projectedPoints": 148.86,
           "isStarter": true
         },
         {
@@ -12162,7 +12162,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 131.6,
-          "projectedPoints": 194.97,
+          "projectedPoints": 195.02,
           "isStarter": true
         },
         {
@@ -12180,7 +12180,7 @@
           "tag": "waiver",
           "tagWeek": 13,
           "points": 66.4,
-          "projectedPoints": 64.92,
+          "projectedPoints": 64.76,
           "isStarter": true
         },
         {
@@ -12189,7 +12189,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 196.1,
-          "projectedPoints": 225.46,
+          "projectedPoints": 225.47,
           "isStarter": true
         },
         {
@@ -12198,7 +12198,7 @@
           "tag": "waiver",
           "tagWeek": 11,
           "points": 43.1,
-          "projectedPoints": 50.36,
+          "projectedPoints": 50.38,
           "isStarter": true
         },
         {
@@ -12216,7 +12216,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 203.9,
-          "projectedPoints": 229.51,
+          "projectedPoints": 229.6,
           "isStarter": true
         },
         {
@@ -12308,7 +12308,7 @@
     "dogWatch": [
       {
         "who": "Ben",
-        "text": "is 3.5 behind Kyle and ends up last in 87% of sims."
+        "text": "is 3.5 behind Kyle and ends up last in 88% of sims."
       },
       {
         "who": "Best way out:",
@@ -12316,7 +12316,7 @@
       },
       {
         "who": "Kyle",
-        "text": "is next man down (12% to finish last)."
+        "text": "is next man down (11% to finish last)."
       }
     ],
     "categories": {
@@ -12408,7 +12408,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 76% of sims. If the Bills win the AFC (44%), that goes to 92%."
+            "text": "finishes 1st in the pool (or tied) in 76% of sims. If the Bills win the AFC (46%), that goes to 92%."
           },
           {
             "who": "Kyle",
@@ -12416,11 +12416,11 @@
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (31%), that goes to 9%."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims."
           },
           {
             "who": "Caleb",
-            "text": "finishes 1st in the pool (or tied) in 1% of sims."
+            "text": "finishes 1st in the pool (or tied) in <1% of sims."
           }
         ]
       }
@@ -12433,29 +12433,29 @@
         "Mason": 96
       },
       "last": {
-        "Ben": 87,
+        "Ben": 88,
         "Caleb": 1,
-        "Kyle": 12,
+        "Kyle": 11,
         "Mason": 0
       },
       "places": {
         "Ben": [
           0,
           0,
-          13,
-          87
+          12,
+          88
         ],
         "Caleb": [
           2,
-          65,
-          32,
+          66,
+          31,
           1
         ],
         "Kyle": [
           2,
           31,
-          55,
-          12
+          56,
+          11
         ],
         "Mason": [
           96,
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-31T07:54:19.644Z",
+    "updated": "2026-12-31T13:54:16.314Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
