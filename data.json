@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:24:38.720Z",
+  "generatedAt": "2026-12-31T23:39:17.074Z",
   "managers": [
     {
       "name": "Ben",
@@ -11236,7 +11236,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 256.6,
-          "projectedPoints": 293.67,
+          "projectedPoints": 293.34,
           "isStarter": true
         },
         {
@@ -11845,7 +11845,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 75.6,
-          "projectedPoints": 79.66,
+          "projectedPoints": 79.61,
           "isStarter": true
         },
         {
@@ -11854,7 +11854,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 322.6,
-          "projectedPoints": 346.01,
+          "projectedPoints": 345.82,
           "isStarter": true
         },
         {
@@ -12216,7 +12216,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 203.9,
-          "projectedPoints": 229.53,
+          "projectedPoints": 229.37,
           "isStarter": true
         },
         {
@@ -12316,7 +12316,7 @@
       },
       {
         "who": "Kyle",
-        "text": "is next man down (11% to finish last)."
+        "text": "is next man down (12% to finish last)."
       }
     ],
     "categories": {
@@ -12408,19 +12408,19 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 75% of sims. If the Bills win the AFC (46%), that goes to 93%."
+            "text": "finishes 1st in the pool (or tied) in 74% of sims. If the Bills win the AFC (44%), that goes to 91%."
           },
           {
             "who": "Kyle",
-            "text": "finishes 1st in the pool (or tied) in 24% of sims. If the Broncos win the AFC (12%), that goes to >99%."
+            "text": "finishes 1st in the pool (or tied) in 25% of sims. If the Broncos win the AFC (12%), that goes to >99%."
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (30%), that goes to 8%."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (29%), that goes to 8%."
           },
           {
             "who": "Caleb",
-            "text": "finishes 1st in the pool (or tied) in 1% of sims."
+            "text": "finishes 1st in the pool (or tied) in <1% of sims."
           }
         ]
       }
@@ -12434,8 +12434,8 @@
       },
       "last": {
         "Ben": 87,
-        "Caleb": 2,
-        "Kyle": 11,
+        "Caleb": 1,
+        "Kyle": 12,
         "Mason": 0
       },
       "places": {
@@ -12447,15 +12447,15 @@
         ],
         "Caleb": [
           2,
-          64,
+          65,
           32,
-          2
+          1
         ],
         "Kyle": [
           2,
-          32,
+          31,
           55,
-          11
+          12
         ],
         "Mason": [
           96,
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-31T23:24:42.738Z",
+    "updated": "2026-12-31T23:39:20.332Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
