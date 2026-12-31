@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:55:11.637Z",
+  "generatedAt": "2026-12-31T18:09:37.970Z",
   "managers": [
     {
       "name": "Ben",
@@ -11553,7 +11553,7 @@
           "tag": "waiver",
           "tagWeek": 10,
           "points": 92.6,
-          "projectedPoints": 98.07,
+          "projectedPoints": 98.09,
           "isStarter": true
         },
         {
@@ -11580,7 +11580,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 107.1,
-          "projectedPoints": 167.54,
+          "projectedPoints": 167.61,
           "isStarter": true
         },
         {
@@ -11634,7 +11634,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 193.4,
-          "projectedPoints": 203.84,
+          "projectedPoints": 203.89,
           "isStarter": true
         },
         {
@@ -11818,7 +11818,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 265.94,
-          "projectedPoints": 323.92,
+          "projectedPoints": 324.04,
           "isStarter": true
         },
         {
@@ -11863,7 +11863,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 106.2,
-          "projectedPoints": 137.23,
+          "projectedPoints": 137.2,
           "isStarter": true
         },
         {
@@ -12126,7 +12126,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 153.1,
-          "projectedPoints": 200.22,
+          "projectedPoints": 200.27,
           "isStarter": true
         },
         {
@@ -12135,7 +12135,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 267.8,
-          "projectedPoints": 279.81,
+          "projectedPoints": 279.86,
           "isStarter": true
         },
         {
@@ -12162,7 +12162,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 131.6,
-          "projectedPoints": 195.03,
+          "projectedPoints": 195.08,
           "isStarter": true
         },
         {
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2026-12-31T17:55:15.777Z",
+    "updated": "2026-12-31T18:09:42.634Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
