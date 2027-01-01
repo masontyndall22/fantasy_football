@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:09:56.708Z",
+  "generatedAt": "2027-01-01T01:24:49.541Z",
   "managers": [
     {
       "name": "Ben",
@@ -11561,7 +11561,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 212.38,
+          "points": 213.78,
           "projectedPoints": 256.84,
           "isStarter": true
         },
@@ -12316,7 +12316,7 @@
       },
       {
         "who": "Kyle",
-        "text": "is next man down (11% to finish last)."
+        "text": "is next man down (12% to finish last)."
       }
     ],
     "categories": {
@@ -12408,7 +12408,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 76% of sims. If the Bills win the AFC (46%), that goes to 93%."
+            "text": "finishes 1st in the pool (or tied) in 76% of sims. If the Bills win the AFC (45%), that goes to 92%."
           },
           {
             "who": "Kyle",
@@ -12416,11 +12416,11 @@
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (30%), that goes to 9%."
           },
           {
             "who": "Caleb",
-            "text": "finishes 1st in the pool (or tied) in 1% of sims."
+            "text": "finishes 1st in the pool (or tied) in <1% of sims."
           }
         ]
       }
@@ -12434,8 +12434,8 @@
       },
       "last": {
         "Ben": 87,
-        "Caleb": 1,
-        "Kyle": 11,
+        "Caleb": 2,
+        "Kyle": 12,
         "Mason": 0
       },
       "places": {
@@ -12448,14 +12448,14 @@
         "Caleb": [
           2,
           65,
-          32,
-          1
+          31,
+          2
         ],
         "Kyle": [
           2,
           31,
-          56,
-          11
+          55,
+          12
         ],
         "Mason": [
           96,
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-01T01:10:01.097Z",
+    "updated": "2027-01-01T01:24:55.828Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
