@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:24:12.176Z",
+  "generatedAt": "2027-01-01T05:39:47.218Z",
   "managers": [
     {
       "name": "Ben",
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-01T05:24:15.590Z",
+    "updated": "2027-01-01T05:39:53.676Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
