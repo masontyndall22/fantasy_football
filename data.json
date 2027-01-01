@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:11:17.217Z",
+  "generatedAt": "2027-01-01T02:24:25.815Z",
   "managers": [
     {
       "name": "Ben",
@@ -11561,7 +11561,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 222.98,
+          "points": 223.58,
           "projectedPoints": 256.84,
           "isStarter": true
         },
@@ -11606,7 +11606,7 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 298,
+          "points": 299.7,
           "projectedPoints": 308,
           "isStarter": true
         },
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-01T02:11:33.236Z",
+    "updated": "2027-01-01T02:24:29.671Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
