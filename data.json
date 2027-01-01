@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:24:49.541Z",
+  "generatedAt": "2027-01-01T01:39:32.566Z",
   "managers": [
     {
       "name": "Ben",
@@ -11271,7 +11271,7 @@
           "name": "Chase Brown",
           "tag": "kept",
           "tagWeek": null,
-          "points": 184.7,
+          "points": 185,
           "projectedPoints": 241.35,
           "isStarter": true
         },
@@ -11606,7 +11606,7 @@
           "name": "Ja'Marr Chase",
           "tag": "kept",
           "tagWeek": null,
-          "points": 289.7,
+          "points": 298,
           "projectedPoints": 308,
           "isStarter": true
         },
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-01T01:24:55.828Z",
+    "updated": "2027-01-01T01:39:36.126Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
