@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:39:47.605Z",
+  "generatedAt": "2027-01-01T04:54:18.081Z",
   "managers": [
     {
       "name": "Ben",
@@ -11335,7 +11335,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 264.86,
-          "projectedPoints": 275,
+          "projectedPoints": 275.39,
           "isStarter": true
         },
         {
@@ -11526,7 +11526,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 218.86,
-          "projectedPoints": 229.65,
+          "projectedPoints": 229.97,
           "isStarter": true
         },
         {
@@ -11890,7 +11890,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 172.2,
-          "projectedPoints": 175.74,
+          "projectedPoints": 175.73,
           "isStarter": true
         },
         {
@@ -12408,15 +12408,15 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 75% of sims. If the Bills win the AFC (46%), that goes to 91%."
+            "text": "finishes 1st in the pool (or tied) in 76% of sims. If the Bills win the AFC (46%), that goes to 93%."
           },
           {
             "who": "Kyle",
-            "text": "finishes 1st in the pool (or tied) in 23% of sims. If the Broncos win the AFC (11%), that goes to >99%."
+            "text": "finishes 1st in the pool (or tied) in 22% of sims. If the Broncos win the AFC (11%), that goes to >99%."
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (31%), that goes to 8%."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (32%), that goes to 8%."
           },
           {
             "who": "Caleb",
@@ -12430,11 +12430,11 @@
         "Ben": 0,
         "Caleb": 2,
         "Kyle": 2,
-        "Mason": 96
+        "Mason": 97
       },
       "last": {
         "Ben": 86,
-        "Caleb": 2,
+        "Caleb": 1,
         "Kyle": 12,
         "Mason": 0
       },
@@ -12447,19 +12447,19 @@
         ],
         "Caleb": [
           2,
-          64,
-          32,
-          2
+          66,
+          31,
+          1
         ],
         "Kyle": [
           2,
-          32,
-          54,
+          31,
+          55,
           12
         ],
         "Mason": [
-          96,
-          4,
+          97,
+          3,
           0,
           0
         ]
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-01T04:39:53.290Z",
+    "updated": "2027-01-01T04:54:24.028Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
@@ -12518,7 +12518,7 @@
       "Bengals": {
         "conf": "AFC",
         "div": "AFC North",
-        "code": ""
+        "code": "z"
       },
       "Browns": {
         "conf": "AFC",
