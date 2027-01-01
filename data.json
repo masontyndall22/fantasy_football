@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:54:38.473Z",
+  "generatedAt": "2027-01-01T02:11:17.217Z",
   "managers": [
     {
       "name": "Ben",
@@ -11561,7 +11561,7 @@
           "name": "Derrick Henry",
           "tag": "kept",
           "tagWeek": null,
-          "points": 214.28,
+          "points": 222.98,
           "projectedPoints": 256.84,
           "isStarter": true
         },
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-01T01:54:43.883Z",
+    "updated": "2027-01-01T02:11:33.236Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
