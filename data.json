@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T20:23:46.527Z",
+  "generatedAt": "2027-01-02T20:39:29.058Z",
   "managers": [
     {
       "name": "Ben",
@@ -11236,7 +11236,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 256.6,
-          "projectedPoints": 294.69,
+          "projectedPoints": 294.68,
           "isStarter": true
         },
         {
@@ -11299,7 +11299,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 59.8,
-          "projectedPoints": 88.49,
+          "projectedPoints": 88.55,
           "isStarter": true
         },
         {
@@ -11326,7 +11326,7 @@
           "tag": "waiver",
           "tagWeek": 12,
           "points": 68.7,
-          "projectedPoints": 73.51,
+          "projectedPoints": 73.52,
           "isStarter": true
         },
         {
@@ -11335,7 +11335,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 264.86,
-          "projectedPoints": 274.9,
+          "projectedPoints": 274.86,
           "isStarter": true
         },
         {
@@ -11535,7 +11535,7 @@
           "tag": "waiver",
           "tagWeek": 5,
           "points": 218.86,
-          "projectedPoints": 229.49,
+          "projectedPoints": 229.46,
           "isStarter": true
         },
         {
@@ -11598,7 +11598,7 @@
           "tag": "waiver",
           "tagWeek": 7,
           "points": 92.2,
-          "projectedPoints": 134.38,
+          "projectedPoints": 134.39,
           "isStarter": true
         },
         {
@@ -11908,7 +11908,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 200.5,
-          "projectedPoints": 243.66,
+          "projectedPoints": 243.74,
           "isStarter": true
         },
         {
@@ -11935,7 +11935,7 @@
           "tag": "waiver",
           "tagWeek": 2,
           "points": 141,
-          "projectedPoints": 123.03,
+          "projectedPoints": 122.99,
           "isStarter": true
         },
         {
@@ -12117,7 +12117,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 160.1,
-          "projectedPoints": 161.27,
+          "projectedPoints": 161.36,
           "isStarter": true
         },
         {
@@ -12144,7 +12144,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 112.8,
-          "projectedPoints": 147.03,
+          "projectedPoints": 147.1,
           "isStarter": true
         },
         {
@@ -12153,7 +12153,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 85.8,
-          "projectedPoints": 126.9,
+          "projectedPoints": 126.86,
           "isStarter": true
         },
         {
@@ -12207,7 +12207,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 228.2,
-          "projectedPoints": 282.72,
+          "projectedPoints": 282.7,
           "isStarter": true
         },
         {
@@ -12216,7 +12216,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 203.9,
-          "projectedPoints": 229.79,
+          "projectedPoints": 229.78,
           "isStarter": true
         },
         {
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-02T20:23:50.070Z",
+    "updated": "2027-01-02T20:39:34.320Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
