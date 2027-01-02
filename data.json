@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T21:24:30.487Z",
+  "generatedAt": "2027-01-02T21:39:13.676Z",
   "managers": [
     {
       "name": "Ben",
@@ -11361,7 +11361,7 @@
           "name": "Jacksonville Jaguars",
           "tag": "waiver",
           "tagWeek": 8,
-          "points": 73,
+          "points": 83,
           "projectedPoints": 83.41,
           "isStarter": true
         },
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-02T21:24:34.122Z",
+    "updated": "2027-01-02T21:39:16.963Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
