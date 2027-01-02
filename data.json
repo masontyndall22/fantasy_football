@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T20:39:29.058Z",
+  "generatedAt": "2027-01-02T20:54:20.005Z",
   "managers": [
     {
       "name": "Ben",
@@ -11263,7 +11263,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 407.5,
-          "projectedPoints": 401.8,
+          "projectedPoints": 401.81,
           "isStarter": true
         },
         {
@@ -11299,7 +11299,7 @@
           "tag": "waiver",
           "tagWeek": 6,
           "points": 59.8,
-          "projectedPoints": 88.55,
+          "projectedPoints": 88.54,
           "isStarter": true
         },
         {
@@ -11643,7 +11643,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 193.4,
-          "projectedPoints": 205.27,
+          "projectedPoints": 205.26,
           "isStarter": true
         },
         {
@@ -11818,7 +11818,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 265.94,
-          "projectedPoints": 323.89,
+          "projectedPoints": 323.88,
           "isStarter": true
         },
         {
@@ -11908,7 +11908,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 200.5,
-          "projectedPoints": 243.74,
+          "projectedPoints": 243.73,
           "isStarter": true
         },
         {
@@ -12108,7 +12108,7 @@
           "tag": "waiver",
           "tagWeek": 3,
           "points": 223.48,
-          "projectedPoints": 282.01,
+          "projectedPoints": 282,
           "isStarter": true
         },
         {
@@ -12135,7 +12135,7 @@
           "tag": "kept",
           "tagWeek": null,
           "points": 267.8,
-          "projectedPoints": 279.67,
+          "projectedPoints": 279.68,
           "isStarter": true
         },
         {
@@ -12316,7 +12316,7 @@
       },
       {
         "who": "Kyle",
-        "text": "is next man down (11% to finish last)."
+        "text": "is next man down (12% to finish last)."
       }
     ],
     "categories": {
@@ -12408,7 +12408,7 @@
         "lines": [
           {
             "who": "Mason",
-            "text": "finishes 1st in the pool (or tied) in 75% of sims. If the Bills win the AFC (44%), that goes to 92%."
+            "text": "finishes 1st in the pool (or tied) in 76% of sims. If the Bills win the AFC (45%), that goes to 92%."
           },
           {
             "who": "Kyle",
@@ -12416,7 +12416,7 @@
           },
           {
             "who": "Ben",
-            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (32%), that goes to 9%."
+            "text": "finishes 1st in the pool (or tied) in 3% of sims. If the Bengals reach the conference title game (31%), that goes to 9%."
           },
           {
             "who": "Caleb",
@@ -12434,8 +12434,8 @@
       },
       "last": {
         "Ben": 87,
-        "Caleb": 1,
-        "Kyle": 11,
+        "Caleb": 2,
+        "Kyle": 12,
         "Mason": 0
       },
       "places": {
@@ -12448,14 +12448,14 @@
         "Caleb": [
           2,
           65,
-          32,
-          1
+          31,
+          2
         ],
         "Kyle": [
           2,
-          32,
-          55,
-          11
+          30,
+          56,
+          12
         ],
         "Mason": [
           96,
@@ -12493,7 +12493,7 @@
     }
   },
   "nflStatus": {
-    "updated": "2027-01-02T20:39:34.320Z",
+    "updated": "2027-01-02T20:54:24.762Z",
     "teams": {
       "Bills": {
         "conf": "AFC",
